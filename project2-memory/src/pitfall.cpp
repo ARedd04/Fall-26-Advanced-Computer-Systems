@@ -11,8 +11,8 @@
 //          latency  : a SEQUENTIAL 1 GB chain (prefetchers predict it) vs a random one,
 //                     and a random 4 MB chain (fits in L3) mislabelled as DRAM
 // pin  : multi-thread read bandwidth with different thread placement:
-//          one_cpu   every thread on logical CPU 2 (what the original dram.cpp did with
-//                    SetProcessAffinityMask: its threads all time-shared one core)
+//          one_cpu   every thread on logical CPU 2 (what a process-wide
+//                    SetProcessAffinityMask does: all threads time-share one core)
 //          os        no pinning, Windows decides
 //          smt_pairs two threads per physical core (SMT siblings)
 //          spread    one thread per physical core (the setting used elsewhere)
@@ -20,8 +20,8 @@
 //        slices plus an L1 pointer chase in ns. If the clock ramps, latencies in ns taken
 //        without a warm-up are inflated; latencies in cycles are not. (On a "High
 //        performance" power plan there may be no ramp; that is a valid result too.)
-// addr : chase with the ADDRESS of the next node (p = *p) vs its INDEX (i = a[i], the
-//        original chase.cpp idx mode). The index form needs a scaled-index address,
+// addr : chase with the ADDRESS of the next node (p = *p) vs its INDEX (i = a[i]).
+//        The index form needs a scaled-index address,
 //        which on Zen costs an extra cycle per load, so L1 "latency" reads 5 instead of
 //        4 cycles. Same data, different answer.
 #include "common.h"

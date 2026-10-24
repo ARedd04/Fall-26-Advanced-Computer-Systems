@@ -5,7 +5,7 @@
 //   pattern.exe bw   [R] [threads]  > data/raw/pattern_bw.csv     bandwidth: one 8 B read per stride
 //   pattern.exe gran [R] [threads]  > data/raw/pattern_gran.csv   bandwidth: whole blocks of B bytes
 //
-// lat  : the chase from the original chase.cpp "stride" mode. The size knob is the
+// lat  : pointer chase at a fixed stride between nodes. The size knob is the
 //        FOOTPRINT (nodes x 64 B = bytes of lines actually touched), so the cache level
 //        stays the same across strides; the array spans nodes x stride bytes.
 // bw   : same footprint/stride layout, but independent loads (addresses come from a

@@ -40,7 +40,7 @@ constexpr unsigned BASE_SEED = 12345;
 // CPU layout
 // Windows numbers SMT siblings next to each other: logical CPUs 2k and 2k+1 are
 // physical core k (check with sysinfo.exe). The main / latency-probe thread runs
-// on core 1 (logical CPU 2, the same CPU the original chase.cpp used). Worker
+// on core 1 (logical CPU 2). Worker
 // threads get one physical core each, in the order below. On the 2920X, cores
 // 0-5 are die 0 and cores 6-11 are die 1, so more than 4 workers crosses dies.
 // ---------------------------------------------------------------------------

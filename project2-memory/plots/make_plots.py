@@ -504,7 +504,7 @@ def fig_pitfalls(D, P):
 
     pin = summarize(load(D, "pitfall_pin.csv"), ["config"], ["GBps"], "pitfall_pin_summary.csv", P)
     order = ["one_cpu", "smt_pairs", "spread", "os"]
-    names = ["all on 1 CPU\n(old dram.cpp)", "2 per core\n(SMT siblings)", "1 per core\n(pinned)", "Windows\nchooses"]
+    names = ["all on 1 CPU\n(process-wide mask)", "2 per core\n(SMT siblings)", "1 per core\n(pinned)", "Windows\nchooses"]
     ax = axes[0, 2]
     ms = [pin[(o,)]["GBps"][0] for o in order]
     sd = [pin[(o,)]["GBps"][1] for o in order]
