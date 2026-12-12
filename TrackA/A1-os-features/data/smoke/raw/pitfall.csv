@@ -1,0 +1,5 @@
+run,span_kb,page,mode,status,large_frac,alloc_ms,median_ns,min_ns,max_ns,passes,faults,faults_per_access
+1,65536,4K,flawed,ok,0.000,0.0,1240.741,1240.741,1240.741,1,16416,1.0020
+1,65536,4K,corrected,ok,0.000,9.0,3.796,3.558,5.115,3,0,0.0000
+1,65536,2M,flawed,ok,1.000,0.0,9.650,9.650,9.650,1,0,0.0000
+1,65536,2M,corrected,ok,1.000,2.4,1.971,1.697,3.308,3,0,0.0000

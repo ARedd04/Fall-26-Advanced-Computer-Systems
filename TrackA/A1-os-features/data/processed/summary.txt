@@ -1,0 +1,196 @@
+A1 summary generated from C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A1-os-features\data\raw
+
+== Environment (data/raw/env.txt, topo.txt)
+  date: 2026-12-11T18:12:43.2974988-05:00
+  cpu: AMD Ryzen Threadripper 2920X 12-Core Processor, 12 cores / 24 threads, max clock 3500 MHz
+  power plan: Power Scheme GUID: 421aeedd-c60d-4a73-8935-1f2bd679880d  (Ultimate Performance)
+  hypervisor present: False
+  background CPU load before start (3 s average, all CPUs): 3.2 %
+  runs: 10 fresh processes per experiment (c2c: 3), 11 trials x 40 ms per configuration, quick=False
+  measured clock at start: 4.153 GHz
+  g++.exe (Rev6, Built by MSYS2 project) 13.1.0
+  measured clock at end: 4.272 GHz
+  logical CPUs: 24, cores: 12, L3 groups (CCX): 4, NUMA nodes: 1, dies: 2 (inferred: 2 CCX per die (UMA mode))
+  victim CPU: 2 (core 1, L3 group 0, die 0)
+  placement ccx   -> aggressor CPU 4 (core 2, L3 group 0, die 0)
+  placement same  -> aggressor CPU 2 (core 1, L3 group 0, die 0)
+  placement smt   -> aggressor CPU 3 (core 1, L3 group 0, die 0)
+  placement xccx  -> aggressor CPU 6 (core 3, L3 group 1, die 0)
+  placement xdie  -> aggressor CPU 12 (core 6, L3 group 2, die 1)
+  placement os    -> victim and aggressor unpinned (Windows scheduler decides)
+  large pages usable: yes (ok)
+  measured core clock on victim CPU: 4.215 GHz
+
+== Core-to-core one-way latency (c2c.csv), median over pairs of per-pair medians
+  smt  :    16.4 ns  (pairs 12, range 16.2-16.7)
+  ccx  :    37.8 ns  (pairs 48, range 33.9-43.5)
+  xccx :   319.0 ns  (pairs 72, range 244.1-390.6)
+  xdie :   334.9 ns  (pairs 144, range 332.4-355.1)
+
+== Mechanism 1: victim slowdown vs no aggressor (place.csv); median over runs [min-max]
+   chase: ns/hop ratio; bw: bandwidth ratio (alone/with), so >1 = slower in both
+  chase 16 KB: alone 0.93 ns/hop
+    aggr alu  : same=2.18  smt=1.01  ccx=1.01  xccx=1.00  xdie=1.00  os=1.01   | aggressor rate M/s: smt 652 vs xdie 913
+    aggr l2   : same=2.18  smt=1.04  ccx=1.03  xccx=1.02  xdie=1.00  os=1.02   | aggressor rate M/s: smt 252 vs xdie 1696
+    aggr l3   : same=2.18  smt=1.08  ccx=1.02  xccx=1.02  xdie=1.00  os=1.02   | aggressor rate M/s: smt 325 vs xdie 1379
+    aggr dram : same=1.96  smt=1.10  ccx=1.01  xccx=1.00  xdie=1.00  os=1.00   | aggressor rate M/s: smt 190 vs xdie 243
+  chase 256 KB: alone 2.81 ns/hop
+    aggr alu  : same=2.11  smt=1.01  ccx=1.01  xccx=1.01  xdie=1.01  os=1.01   | aggressor rate M/s: smt 631 vs xdie 905
+    aggr l2   : same=2.15  smt=1.02  ccx=1.03  xccx=1.02  xdie=1.00  os=1.01   | aggressor rate M/s: smt 120 vs xdie 1694
+    aggr l3   : same=2.19  smt=1.02  ccx=1.03  xccx=1.02  xdie=1.00  os=1.02   | aggressor rate M/s: smt 132 vs xdie 1384
+    aggr dram : same=2.14  smt=1.02  ccx=1.01  xccx=1.01  xdie=1.00  os=1.01   | aggressor rate M/s: smt 127 vs xdie 244
+  chase 4 MB: alone 7.94 ns/hop
+    aggr alu  : same=2.38  smt=1.00  ccx=1.01  xccx=1.00  xdie=1.00  os=1.01   | aggressor rate M/s: smt 585 vs xdie 912
+    aggr l2   : same=2.38  smt=1.02  ccx=1.02  xccx=1.02  xdie=1.00  os=1.01   | aggressor rate M/s: smt 56 vs xdie 1691
+    aggr l3   : same=2.35  smt=1.02  ccx=10.80  xccx=1.02  xdie=1.00  os=1.01   | aggressor rate M/s: smt 59 vs xdie 1385
+    aggr dram : same=2.45  smt=1.02  ccx=14.98  xccx=1.01  xdie=1.01  os=1.01   | aggressor rate M/s: smt 58 vs xdie 244
+  chase 256 MB: alone 115.91 ns/hop
+    aggr alu  : same=1.89  smt=1.00  ccx=1.01  xccx=1.00  xdie=1.00  os=1.00   | aggressor rate M/s: smt 235 vs xdie 907
+    aggr l2   : same=2.04  smt=1.02  ccx=1.01  xccx=1.01  xdie=1.00  os=1.00   | aggressor rate M/s: smt 11 vs xdie 1690
+    aggr l3   : same=2.16  smt=1.02  ccx=1.02  xccx=1.00  xdie=1.01  os=1.01   | aggressor rate M/s: smt 5 vs xdie 1345
+    aggr dram : same=2.06  smt=1.02  ccx=1.16  xccx=1.10  xdie=1.06  os=1.11   | aggressor rate M/s: smt 5 vs xdie 240
+  bw 256 KB: alone 113.26 GB/s
+    aggr alu  : same=2.08  smt=1.71  ccx=1.02  xccx=1.00  xdie=1.01  os=1.01   | aggressor rate M/s: smt 643 vs xdie 873
+    aggr l2   : same=2.16  smt=2.44  ccx=1.02  xccx=1.00  xdie=1.01  os=1.01   | aggressor rate M/s: smt 690 vs xdie 1661
+    aggr l3   : same=2.06  smt=2.49  ccx=1.02  xccx=1.00  xdie=1.00  os=1.00   | aggressor rate M/s: smt 687 vs xdie 1363
+    aggr dram : same=2.10  smt=3.09  ccx=1.02  xccx=1.01  xdie=1.00  os=1.00   | aggressor rate M/s: smt 207 vs xdie 242
+  bw 4 MB: alone 91.77 GB/s
+    aggr alu  : same=2.08  smt=1.41  ccx=1.02  xccx=1.01  xdie=1.00  os=1.00   | aggressor rate M/s: smt 634 vs xdie 871
+    aggr l2   : same=2.16  smt=1.97  ccx=1.02  xccx=1.01  xdie=1.00  os=1.01   | aggressor rate M/s: smt 686 vs xdie 1649
+    aggr l3   : same=2.03  smt=2.83  ccx=1.02  xccx=1.01  xdie=1.01  os=1.01   | aggressor rate M/s: smt 199 vs xdie 1324
+    aggr dram : same=1.99  smt=2.80  ccx=1.03  xccx=1.01  xdie=1.01  os=1.01   | aggressor rate M/s: smt 195 vs xdie 242
+  bw 256 MB: alone 15.84 GB/s
+    aggr alu  : same=2.14  smt=1.17  ccx=1.00  xccx=1.00  xdie=1.00  os=1.00   | aggressor rate M/s: smt 643 vs xdie 906
+    aggr l2   : same=2.29  smt=1.20  ccx=1.00  xccx=1.00  xdie=1.00  os=1.00   | aggressor rate M/s: smt 496 vs xdie 1689
+    aggr l3   : same=2.35  smt=1.50  ccx=1.38  xccx=1.00  xdie=1.01  os=1.00   | aggressor rate M/s: smt 166 vs xdie 1351
+    aggr dram : same=2.01  smt=1.50  ccx=1.38  xccx=1.14  xdie=1.06  os=1.08   | aggressor rate M/s: smt 164 vs xdie 233
+
+== Mechanism 2: random chase, 4K vs 2M pages (pages.csv); ns/hop median over runs [min-max]
+  layout=line (every line of the span)
+       1 MB: 4K     7.02 [6.93-8.05]  2M     6.92 [6.87-7.38]  4K/2M 1.01x
+       2 MB: 4K     8.38 [7.85-9.31]  2M     7.63 [7.57-9.01]  4K/2M 1.10x
+       4 MB: 4K     9.17 [8.98-33.99]  2M     7.94 [7.92-98.84]  4K/2M 1.14x
+       8 MB: 4K    27.18 [23.14-70.46]  2M    19.69 [17.25-104.05]  4K/2M 1.29x
+      16 MB: 4K    95.00 [93.68-114.69]  2M    93.42 [92.09-101.96]  4K/2M 1.02x
+      32 MB: 4K   109.45 [108.37-112.75]  2M   106.71 [105.68-119.51]  4K/2M 1.02x
+      64 MB: 4K   120.68 [119.62-128.20]  2M   110.39 [109.49-119.21]  4K/2M 1.09x
+     128 MB: 4K   129.31 [128.69-134.07]  2M   114.23 [112.66-118.67]  4K/2M 1.13x
+     256 MB: 4K   147.59 [146.10-169.18]  2M   117.80 [115.19-120.66]  4K/2M 1.27x
+     512 MB: 4K   193.71 [158.51-211.16]  2M   117.21 [116.53-123.50]  4K/2M 1.65x
+  layout=page (one line per 4 KB page)
+       1 MB: 4K     1.90 [1.02-2.49]  2M     1.07 [0.94-1.31]  4K/2M 1.72x
+       2 MB: 4K     2.60 [2.30-3.38]  2M     1.98 [1.88-2.13]  4K/2M 1.33x
+       4 MB: 4K     3.99 [3.86-4.24]  2M     2.82 [2.77-2.91]  4K/2M 1.41x
+       8 MB: 4K     4.34 [4.27-4.42]  2M     2.86 [2.82-2.91]  4K/2M 1.52x
+      16 MB: 4K     4.78 [4.67-4.98]  2M     3.05 [2.95-3.12]  4K/2M 1.57x
+      32 MB: 4K    10.03 [9.90-10.47]  2M     7.58 [7.41-7.87]  4K/2M 1.32x
+      64 MB: 4K    15.29 [15.13-16.33]  2M     8.32 [8.25-8.63]  4K/2M 1.84x
+     128 MB: 4K    24.45 [23.78-34.94]  2M     8.61 [8.44-12.54]  4K/2M 2.85x
+     256 MB: 4K    91.56 [88.20-147.26]  2M    55.34 [51.81-99.72]  4K/2M 1.66x
+     512 MB: 4K   196.12 [167.99-206.65]  2M   117.14 [116.80-121.58]  4K/2M 1.68x
+       1 GB: 4K   206.17 [195.74-224.28]  2M   118.63 [117.74-124.82]  4K/2M 1.72x
+       2 GB: 4K   214.81 [195.52-223.63]  2M   119.39 [117.77-125.68]  4K/2M 1.78x
+       4 GB: 4K   224.38 [219.94-237.14]  2M   119.95 [119.67-124.83]  4K/2M 1.87x
+
+== Interaction: page size x SMT-sibling aggressor (inter.csv); ns/hop median over runs
+   benefit = t(4K) - t(2M); interaction = benefit(state) - benefit(alone) (>0: large pages help MORE)
+  victim span 2 MB (one line per 4 KB page):
+    alone                        4K    2.20  2M    1.98  benefit    0.22 ns  interaction   +0.00 [+0.00,+0.00]  slowdown 4K 1.00x 2M 1.00x
+    SMT: ALU                     4K    2.86  2M    2.60  benefit    0.25 ns  interaction   +0.02 [-0.06,+0.39]  slowdown 4K 1.32x 2M 1.30x
+    SMT: cache (1 MB dense)      4K    7.36  2M    6.80  benefit    0.51 ns  interaction   +0.31 [-0.64,+0.56]  slowdown 4K 3.39x 2M 3.46x
+    SMT: spread 2M pages         4K    8.34  2M    7.90  benefit    0.42 ns  interaction   +0.18 [-0.08,+0.50]  slowdown 4K 3.78x 2M 4.01x
+    SMT: TLB thrash 4K pages     4K   14.99  2M   14.34  benefit    0.61 ns  interaction   +0.40 [-0.60,+0.81]  slowdown 4K 6.74x 2M 7.35x
+    core: cache                  4K    2.21  2M    1.98  benefit    0.22 ns  interaction   +0.00 [-0.01,+0.47]  slowdown 4K 1.01x 2M 1.00x
+    core: TLB thrash 4K          4K    2.21  2M    1.98  benefit    0.22 ns  interaction   +0.00 [-0.04,+0.05]  slowdown 4K 1.00x 2M 1.00x
+  victim span 16 MB (one line per 4 KB page):
+    alone                        4K    4.71  2M    3.03  benefit    1.68 ns  interaction   +0.00 [+0.00,+0.00]  slowdown 4K 1.00x 2M 1.00x
+    SMT: ALU                     4K    4.80  2M    3.08  benefit    1.74 ns  interaction   +0.05 [-0.11,+0.15]  slowdown 4K 1.02x 2M 1.01x
+    SMT: cache (1 MB dense)      4K    9.99  2M    7.95  benefit    1.99 ns  interaction   +0.24 [-0.12,+0.46]  slowdown 4K 2.08x 2M 2.63x
+    SMT: spread 2M pages         4K    9.97  2M    8.25  benefit    1.69 ns  interaction   +0.02 [-0.21,+0.08]  slowdown 4K 2.12x 2M 2.74x
+    SMT: TLB thrash 4K pages     4K   18.29  2M   14.85  benefit    3.43 ns  interaction   +1.77 [+0.80,+2.66]  slowdown 4K 3.87x 2M 4.89x
+    core: cache                  4K    4.76  2M    3.04  benefit    1.70 ns  interaction   +0.01 [-0.08,+0.11]  slowdown 4K 1.00x 2M 1.00x
+    core: TLB thrash 4K          4K    4.75  2M    3.04  benefit    1.72 ns  interaction   +0.02 [-0.12,+0.15]  slowdown 4K 1.01x 2M 1.00x
+  victim span 128 MB (one line per 4 KB page):
+    alone                        4K   24.54  2M    8.54  benefit   15.92 ns  interaction   +0.00 [+0.00,+0.00]  slowdown 4K 1.00x 2M 1.00x
+    SMT: ALU                     4K   24.90  2M    8.59  benefit   16.22 ns  interaction   +0.37 [-1.55,+3.80]  slowdown 4K 1.02x 2M 1.01x
+    SMT: cache (1 MB dense)      4K   29.78  2M   11.32  benefit   18.13 ns  interaction   +2.17 [-4.48,+6.66]  slowdown 4K 1.21x 2M 1.31x
+    SMT: spread 2M pages         4K   40.03  2M   20.96  benefit   18.56 ns  interaction   +3.27 [-8.49,+8.28]  slowdown 4K 1.63x 2M 2.46x
+    SMT: TLB thrash 4K pages     4K   44.89  2M   24.46  benefit   20.68 ns  interaction   +4.87 [-0.87,+13.42]  slowdown 4K 1.83x 2M 2.82x
+    core: cache                  4K   27.91  2M    9.48  benefit   18.34 ns  interaction   +2.72 [+2.07,+5.24]  slowdown 4K 1.13x 2M 1.10x
+    core: TLB thrash 4K          4K   39.36  2M   18.70  benefit   20.68 ns  interaction   +4.70 [+1.16,+31.78]  slowdown 4K 1.60x 2M 2.16x
+  victim span 1 GB (one line per 4 KB page):
+    alone                        4K  205.63  2M  118.36  benefit   85.57 ns  interaction   +0.00 [+0.00,+0.00]  slowdown 4K 1.00x 2M 1.00x
+    SMT: ALU                     4K     nan  2M  119.08  benefit     nan ns  interaction    +nan [+nan,+nan]  slowdown 4K nanx 2M 1.00x
+    SMT: cache (1 MB dense)      4K  209.80  2M  118.59  benefit   91.11 ns  interaction   +3.22 [-1.49,+9.88]  slowdown 4K 1.02x 2M 1.00x
+    SMT: spread 2M pages         4K  208.76  2M  118.89  benefit   90.07 ns  interaction   +5.79 [-1.30,+7.29]  slowdown 4K 1.03x 2M 1.00x
+    SMT: TLB thrash 4K pages     4K  214.53  2M  119.49  benefit   95.57 ns  interaction   +5.97 [+1.09,+18.05]  slowdown 4K 1.03x 2M 1.01x
+    core: cache                  4K  208.79  2M  121.44  benefit   86.88 ns  interaction   +0.81 [-0.93,+3.54]  slowdown 4K 1.02x 2M 1.03x
+    core: TLB thrash 4K          4K  218.50  2M  121.15  benefit   96.78 ns  interaction   +8.33 [+3.74,+13.67]  slowdown 4K 1.05x 2M 1.02x
+
+== AI-resilience checkpoint: first-touch timing (pitfall.csv); ns per access, median over runs
+   64 MB flawed   : 4K   1031.02  2M     8.36  'large-page speedup'   123.3x  faults/access 4K 1.002
+   64 MB corrected: 4K      2.82  2M     1.01  'large-page speedup'     2.8x  faults/access 4K 0.000
+    1 GB flawed   : 4K   1020.31  2M    11.22  'large-page speedup'    90.9x  faults/access 4K 1.002
+    1 GB corrected: 4K     51.81  2M    10.77  'large-page speedup'     4.8x  faults/access 4K 0.000
+  second flawed design (place.csv): victim cpu_share and within-process max/min trial spread by placement
+    same : cpu_share 0.49   trial max/min 2.21
+    smt  : cpu_share 1.00   trial max/min 1.02
+    ccx  : cpu_share 1.00   trial max/min 1.02
+    xccx : cpu_share 1.00   trial max/min 1.02
+    xdie : cpu_share 1.00   trial max/min 1.02
+    os   : cpu_share 1.00   trial max/min 1.02
+
+== Hardware counters on the victim CPU (counters.csv, AMDuProfPcm), per victim hop, median over runs
+   16 MB 2M cache@smt: ns    8.50  L1TLBmiss 0.003  L2TLBmiss 0.000  walks 0.000  L2miss 1.013  DRAM 0.000
+   16 MB 2M none @-  : ns    3.11  L1TLBmiss 0.001  L2TLBmiss 0.000  walks 0.000  L2miss 0.043  DRAM 0.000
+   16 MB 2M tlb2m@smt: ns    8.68  L1TLBmiss 0.002  L2TLBmiss 0.000  walks 0.000  L2miss 1.001  DRAM 0.000
+   16 MB 2M tlb4k@ccx: ns    3.14  L1TLBmiss 0.001  L2TLBmiss 0.000  walks 0.000  L2miss 0.048  DRAM 0.000
+   16 MB 2M tlb4k@smt: ns   14.95  L1TLBmiss 0.002  L2TLBmiss 0.001  walks 0.001  L2miss 1.063  DRAM 0.000
+   16 MB 4K cache@smt: ns   10.14  L1TLBmiss 1.039  L2TLBmiss 0.018  walks 0.018  L2miss 1.033  DRAM 0.000
+   16 MB 4K none @-  : ns    4.74  L1TLBmiss 0.995  L2TLBmiss 0.001  walks 0.001  L2miss 0.042  DRAM 0.000
+   16 MB 4K tlb2m@smt: ns    9.98  L1TLBmiss 1.028  L2TLBmiss 0.003  walks 0.003  L2miss 1.046  DRAM 0.000
+   16 MB 4K tlb4k@ccx: ns    4.95  L1TLBmiss 0.971  L2TLBmiss 0.001  walks 0.001  L2miss 0.054  DRAM 0.000
+   16 MB 4K tlb4k@smt: ns   19.59  L1TLBmiss 1.051  L2TLBmiss 0.136  walks 0.136  L2miss 1.147  DRAM 0.000
+  128 MB 2M cache@smt: ns   11.60  L1TLBmiss 0.484  L2TLBmiss 0.000  walks 0.000  L2miss 1.097  DRAM 0.023
+  128 MB 2M none @-  : ns    9.02  L1TLBmiss 0.004  L2TLBmiss 0.001  walks 0.001  L2miss 1.079  DRAM 0.006
+  128 MB 2M tlb2m@smt: ns   21.74  L1TLBmiss 0.444  L2TLBmiss 0.000  walks 0.000  L2miss 1.111  DRAM 0.120
+  128 MB 2M tlb4k@ccx: ns   19.86  L1TLBmiss 0.005  L2TLBmiss 0.000  walks 0.000  L2miss 1.065  DRAM 0.111
+  128 MB 2M tlb4k@smt: ns   25.35  L1TLBmiss 0.622  L2TLBmiss 0.003  walks 0.003  L2miss 1.107  DRAM 0.149
+  128 MB 4K cache@smt: ns   29.64  L1TLBmiss 1.070  L2TLBmiss 0.755  walks 0.755  L2miss 1.795  DRAM 0.084
+  128 MB 4K none @-  : ns   25.67  L1TLBmiss 1.053  L2TLBmiss 0.734  walks 0.734  L2miss 1.745  DRAM 0.043
+  128 MB 4K tlb2m@smt: ns   40.03  L1TLBmiss 1.087  L2TLBmiss 0.763  walks 0.763  L2miss 1.821  DRAM 0.182
+  128 MB 4K tlb4k@ccx: ns   44.10  L1TLBmiss 1.046  L2TLBmiss 0.731  walks 0.731  L2miss 1.763  DRAM 0.204
+  128 MB 4K tlb4k@smt: ns   46.66  L1TLBmiss 1.074  L2TLBmiss 0.910  walks 0.910  L2miss 1.909  DRAM 0.221
+    1 GB 2M cache@smt: ns  119.64  L1TLBmiss 1.005  L2TLBmiss 0.001  walks 0.001  L2miss 1.097  DRAM 1.089
+    1 GB 2M none @-  : ns  119.22  L1TLBmiss 0.960  L2TLBmiss 0.002  walks 0.002  L2miss 1.106  DRAM 1.094
+    1 GB 2M tlb2m@smt: ns  119.95  L1TLBmiss 1.002  L2TLBmiss 0.001  walks 0.001  L2miss 1.099  DRAM 1.089
+    1 GB 2M tlb4k@ccx: ns  121.48  L1TLBmiss 0.966  L2TLBmiss 0.005  walks 0.005  L2miss 1.118  DRAM 1.098
+    1 GB 2M tlb4k@smt: ns  126.62  L1TLBmiss 1.026  L2TLBmiss 0.117  walks 0.117  L2miss 1.089  DRAM 1.054
+    1 GB 4K cache@smt: ns  228.31  L1TLBmiss 1.122  L2TLBmiss 1.084  walks 1.084  L2miss 2.214  DRAM 1.114
+    1 GB 4K none @-  : ns  216.03  L1TLBmiss 1.104  L2TLBmiss 1.073  walks 1.073  L2miss 2.182  DRAM 1.103
+    1 GB 4K tlb2m@smt: ns  226.80  L1TLBmiss 1.107  L2TLBmiss 1.074  walks 1.074  L2miss 2.188  DRAM 1.105
+    1 GB 4K tlb4k@ccx: ns  227.40  L1TLBmiss 1.100  L2TLBmiss 1.069  walks 1.069  L2miss 2.178  DRAM 1.098
+    1 GB 4K tlb4k@smt: ns  224.57  L1TLBmiss 1.114  L2TLBmiss 1.094  walks 1.094  L2miss 2.200  DRAM 1.110
+
+== Sanity checks
+  [PASS] c2c: SMT sibling < same CCX < other CCX (confirms the SMT pairs and L3 groups Windows reported): smt 16 ns, ccx 38 ns, xccx 319 ns, xdie 335 ns
+  [INFO] c2c: other CCX same die 319 ns vs other die 335 ns -> the inferred die split is supported (cross-die slower)
+  [PASS] place: 0 of 1750 rows dropped because another process shared the victim CPU (victim or aggressor CPU share < 0.9 after 0 automatic re-measurements)
+  [PASS] place: all victim chains verified as one full cycle (1750 rows, 0 bad)
+  [PASS] place: victim buffers really on 2M pages when reported (QueryWorkingSetEx), 0 bad rows
+  [PASS] place: pinned victim got >=95% of its CPU in 1189/1190 rows (cpu_share)
+  [PASS] place: 'same lCPU' placement time-slices the victim (median cpu_share 0.49)
+  [PASS] place: pinning held (aggressor on victim core: smt 100%, other placements 0%)
+  [PASS] place: no page faults in timed windows (10 of 1750 rows had any)
+  [PASS] place: 16 KB chase alone = 3.99 cycles/hop (Zen L1 load-to-use = 4)
+  [INFO] place: unpinned (os) runs: aggressor shared the victim's core in 0.0% of samples; victim visited median 1 CPUs per config
+  [PASS] pages: 0 of 460 rows dropped because another process shared the victim CPU (victim or aggressor CPU share < 0.9 after 1 automatic re-measurements)
+  [PASS] pages: every 2M buffer verified as large pages and every 4K buffer as small pages (0 mismatches)
+  [FAIL] pages: no page faults inside timed windows (5 rows had any)
+  [INFO] clock across processes (pages.csv): 4.055-4.255 GHz
+  [PASS] inter: 10 of 560 rows dropped because another process shared the victim CPU (victim or aggressor CPU share < 0.9 after 20 automatic re-measurements)
+  [PASS] inter: no page faults inside timed windows (0 of 550 rows had any)
+  [PASS] inter: page size verified for every victim buffer (0 bad rows)
+  [PASS] pitfall: corrected mode has zero page faults in the timed window (0 bad rows)
+  [PASS] pitfall: flawed 4K mode takes ~1 fault per first touch (1.002/access)
+  [FAIL] counters (PCM counts everything that runs on the victim CPU): 7 of 60 rows dropped because another process shared the victim CPU (victim or aggressor CPU share < 0.9 after 0 automatic re-measurements)

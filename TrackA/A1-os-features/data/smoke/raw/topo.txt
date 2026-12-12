@@ -1,0 +1,26 @@
+logical CPUs: 24, cores: 12, L3 groups (CCX): 4, NUMA nodes: 1, dies: 2 (inferred: 2 CCX per die (UMA mode))
+cache sizes: L1d 32 KB, L2 512 KB, L3 8192 KB (per group)
+core  0: CPUs 0,1    L3 group 0  die 0  NUMA 0
+core  1: CPUs 2,3    L3 group 0  die 0  NUMA 0
+core  2: CPUs 4,5    L3 group 0  die 0  NUMA 0
+core  3: CPUs 6,7    L3 group 1  die 0  NUMA 0
+core  4: CPUs 8,9    L3 group 1  die 0  NUMA 0
+core  5: CPUs 10,11  L3 group 1  die 0  NUMA 0
+core  6: CPUs 12,13  L3 group 2  die 1  NUMA 0
+core  7: CPUs 14,15  L3 group 2  die 1  NUMA 0
+core  8: CPUs 16,17  L3 group 2  die 1  NUMA 0
+core  9: CPUs 18,19  L3 group 3  die 1  NUMA 0
+core 10: CPUs 20,21  L3 group 3  die 1  NUMA 0
+core 11: CPUs 22,23  L3 group 3  die 1  NUMA 0
+victim CPU: 14 (core 7, L3 group 2, die 1)
+placement ccx   -> aggressor CPU 12 (core 6, L3 group 2, die 1)
+placement same  -> aggressor CPU 14 (core 7, L3 group 2, die 1)
+placement smt   -> aggressor CPU 15 (core 7, L3 group 2, die 1)
+placement xccx  -> aggressor CPU 18 (core 9, L3 group 3, die 1)
+placement xdie  -> aggressor CPU 2 (core 1, L3 group 0, die 0)
+placement os    -> victim and aggressor unpinned (Windows scheduler decides)
+large page minimum: 2048 KB
+large pages usable: yes (ok)
+physical memory: 65420 MB total, 46684 MB available
+TSC rate: 3.4934 GHz (unit of QueryThreadCycleTime)
+measured core clock on victim CPU: 4.085 GHz

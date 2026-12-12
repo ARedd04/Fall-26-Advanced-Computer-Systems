@@ -1,0 +1,2 @@
+READY
+RESULT,page,4K,span_kb,131072,aggr,tlb4k,place,ccx,victim_cpu,2,aggr_cpu,4,hops,123797504,ns_per_hop,48.4714,aggr_rate_M,62.745,large_frac,0.000,ghz,4.2479,cpu_share,0.967

@@ -1,0 +1,30 @@
+{
+    "aggregate-level": [
+        "system"
+    ],
+    "boostfrequency": 3493.0,
+    "collectCommand": "AMDuProfPcm -i C:\\Users\\ReddA\\Desktop\\Advanced Comp Sys\\TrackA\\A1-os-features\\tools\\pcm_events.conf -c core=2 -d 3 -C -q -O C:\\Users\\ReddA\\Desktop\\Advanced Comp Sys\\TrackA\\A1-os-features\\data\\pcm\\c_128MB_2m_tlb2m_smt_r1",
+    "elapsedTime": 3279,
+    "is-cumulative": true,
+    "is-kpi-report": false,
+    "is-profile": false,
+    "is-roofline": false,
+    "is-roofline-collected": false,
+    "is-timeseries": false,
+    "maxMemoryBandwidth": 0.0,
+    "metric": [
+        "default",
+        "tlb"
+    ],
+    "nbrMemChannels": 8,
+    "outputDirectory": "C:\\Users\\ReddA\\Desktop\\Advanced Comp Sys\\TrackA\\A1-os-features\\data\\pcm\\c_128MB_2m_tlb2m_smt_r1\\AMDuProfPcm-Cumulative_Dec-11-2026_18-41-15\\",
+    "p0frequency": 3500.0,
+    "packageCount": 1,
+    "percentile": 95.0,
+    "precision": 2,
+    "profile-end-time": "11-Dec-2026 18:41:19",
+    "profile-start-time": "11-Dec-2026 18:41:16",
+    "psi-data-available": false,
+    "sessionVersion": "1.1",
+    "tool": "AMDuProfPcm"
+}

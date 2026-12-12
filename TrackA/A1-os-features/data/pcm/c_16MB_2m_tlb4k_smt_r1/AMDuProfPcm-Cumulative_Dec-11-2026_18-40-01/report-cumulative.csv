@@ -1,0 +1,42 @@
+
+AMDuProfPcm Report
+
+Processor Name:,AMD Ryzen Threadripper 2920X 12-Core Processor 
+System:,Family(0x17) Model(0x08) Stepping(0x2)
+Number of Sockets :,1
+Number of CCDs :,2
+Number of Core Complexes(CCX) :,4
+Number of Cores :,12
+Number of Threads :,24
+SMT Enabled in HW:,True
+
+Core P0 state frequency (MHz):,3500.000000
+Multiplex interval (ms):,100
+Data Collection Driver:,MSR Driver
+Version:,5.3.521.0 (Public)
+
+Hypervisor Info:
+Hypervisor Enabled:,False
+Command:,"AMDuProfPcm -i C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A1-os-features\tools\pcm_events.conf -c core=2 -d 3 -C -q -O C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A1-os-features\data\pcm\c_16MB_2m_tlb4k_smt_r1"
+
+Abbreviation :
+IPC    : Instructions Per CPU Cycle
+CPI    : CPU Cycles Per Instructions
+pti    : Per Thousand Instructions
+ptc    : Per Thousand CPU Cycles
+pto    : Per Thousand Operations
+
+Profile Time: 2026/12/11 18:40:02:550
+CORE METRICS
+Metric,System (Aggregated)
+Retired Instructions,486549330.00
+Retired Macro Ops,441182238.00
+Cycles Not in Halt,13239233182.00
+l1d_refills_from_dram,347658.00
+cycles,13164770560.00
+l1_dtlb_misses,3238690.00
+l2_dtlb_misses,1261532.00
+dc_page_walks,1262736.00
+l2_misses_from_l1d,160153454.00
+
+
