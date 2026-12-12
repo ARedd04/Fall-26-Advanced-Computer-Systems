@@ -251,9 +251,9 @@ Identical victim layout across page sizes; identical aggressor data footprint (1
 
 Configurations: 16 MB, 128 MB and 1 GB spans; 4K and 2M; states `none`, `cache@smt`, `tlb4k@smt`, `tlb2m@smt`, `tlb4k@ccx`; 2 runs.
 
-![Counters](plots/07_counters.png)
+![Hardware counters per victim hop](plots/07_counters.png)
 
-*Figure 7. Per-hop counter values on the victim CPU.*
+*Figure 7. Per-hop counter values on the victim CPU, median over runs. Rows are the five counters and columns are the victim spans (16 MB, 128 MB, 1 GB). In each panel, the groups are the sibling states (idle = no aggressor; `cache`, `tlb4k`, `tlb2m` on the SMT sibling; `tlb4k` on a same-CCX core), with the 4K-page victim (orange) next to the 2M-page victim (blue). Each row shares one y-axis.*
 
 - `TODO(final run): counters_summary.csv - L2 DTLB misses/hop and walks/hop of the 4K victim at 16 MB, alone vs tlb4k@smt; same for the 2M victim. This is the direct test of the mechanism behind hypothesis 5.`
 - `TODO(final run): L2-miss and DRAM-refill per hop under tlb4k@smt vs alone, i.e. how much of the slowdown is cache rather than TLB.`

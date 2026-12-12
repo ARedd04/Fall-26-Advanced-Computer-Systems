@@ -621,18 +621,39 @@ def counters_section():
     say()
     write_csv("counters_summary.csv", ["span_kb", "page", "aggr", "place", "ns_per_hop", "l1_dtlb_miss_per_hop",
                                         "l2_dtlb_miss_per_hop", "dc_walks_per_hop", "l2_miss_per_hop", "dram_refill_per_hop"], out)
-    keys = sorted(d)
-    metrics = [("l1_dtlb_misses_per_hop", "L1 DTLB misses"), ("l2_dtlb_misses_per_hop", "L2 DTLB misses"),
-               ("dc_page_walks_per_hop", "page-table walks"), ("l2_misses_from_l1d_per_hop", "L2 cache misses"),
-               ("l1d_refills_from_dram_per_hop", "L1d refills from DRAM")]
-    fig, axes = plt.subplots(1, 5, figsize=(18, 3.8))
-    labels = [f"{fmt_kb(k[0])} {k[1]}\n{k[2]}@{k[3]}" for k in keys]
-    for ax, (m, title) in zip(axes, metrics):
-        med = [agg(d[k][m])["median"] for k in keys]
-        ax.bar(range(len(keys)), med, color=[PAGE_COL.get(k[1], C[0]) for k in keys])
-        ax.set_xticks(range(len(keys)), labels, rotation=90, fontsize=6.5)
-        ax.set_title(f"{title} per victim hop")
-    fig.suptitle("Victim-CPU hardware counters (AMDuProfPcm): blue = victim on 2M pages, orange = 4K", fontweight="bold")
+    # Grid: one row per counter, one column per victim span. Inside a panel, one group per
+    # sibling state with the 4K and 2M victim side by side, so tick labels stay short.
+    metrics = [("l1_dtlb_misses_per_hop", "L1 DTLB\nmisses"), ("l2_dtlb_misses_per_hop", "L2 DTLB\nmisses"),
+               ("dc_page_walks_per_hop", "page-table\nwalks"), ("l2_misses_from_l1d_per_hop", "L2 cache\nmisses"),
+               ("l1d_refills_from_dram_per_hop", "L1d refills\nfrom DRAM")]
+    state_order = [("none", "-"), ("cache", "smt"), ("tlb4k", "smt"), ("tlb2m", "smt"), ("tlb4k", "ccx")]
+    state_label = {("none", "-"): "idle", ("cache", "smt"): "cache\nSMT", ("tlb4k", "smt"): "tlb4k\nSMT",
+                   ("tlb2m", "smt"): "tlb2m\nSMT", ("tlb4k", "ccx"): "tlb4k\nCCX"}
+    spans = sorted({k[0] for k in d})
+    states = [s for s in state_order if any((k[2], k[3]) == s for k in d)]
+    states += sorted({(k[2], k[3]) for k in d} - set(states))     # any state not in the fixed order
+    pages = [p for p in ("4K", "2M") if any(k[1] == p for k in d)]
+    x = np.arange(len(states))
+    w = 0.8 / len(pages)
+    fig, axes = plt.subplots(len(metrics), len(spans), figsize=(3.4 * len(spans) + 1, 1.9 * len(metrics) + 1),
+                             sharex=True, sharey="row", squeeze=False)
+    for i, (m, title) in enumerate(metrics):
+        for j, span in enumerate(spans):
+            ax = axes[i][j]
+            for pi, pg in enumerate(pages):
+                med = [agg(d[(span, pg, s[0], s[1])][m])["median"] if (span, pg, s[0], s[1]) in d else np.nan
+                       for s in states]
+                ax.bar(x + (pi - (len(pages) - 1) / 2) * w, med, w, color=PAGE_COL.get(pg, C[0]),
+                       label=f"victim on {pg} pages")
+            if i == 0:
+                ax.set_title(f"victim span {fmt_kb(span)}")
+            if j == 0:
+                ax.set_ylabel(f"{title}\nper hop")
+            ax.set_xticks(x, [state_label.get(s, f"{s[0]}\n{s[1]}") for s in states], fontsize=8)
+    axes[0][-1].legend(loc="upper left", bbox_to_anchor=(1.02, 1.0))
+    fig.supxlabel("aggressor on the victim's SMT sibling or a same-CCX core (idle = no aggressor)", fontsize=9)
+    fig.suptitle("Victim-CPU hardware counters (AMDuProfPcm), median over runs", fontweight="bold")
+    fig.tight_layout()
     save(fig, "07_counters.png")
 
 
