@@ -1,0 +1,3 @@
+READY
+exp,tag,run,layout,op,threads,placement,smt,ccx_used,cpus,trials,ms,minc_s,minc_s_min,minc_s_max,ns_per_inc_per_thread,check,tsc_ghz
+counters,fs_packed_T12,1,packed,store,12,compact,0,4,0;2;4;6;8;10;12;14;16;18;20;22,1,9000,405.274,405.274,405.274,29.610,ok,3.4934

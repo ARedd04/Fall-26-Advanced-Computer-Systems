@@ -1,0 +1,4 @@
+SMOKE-TEST DATA ONLY - do not use for the report.
+Produced by `run_all.ps1 -Quick` (1 run, small sizes) followed by `plots\make_plots.py`
+during development, while other heavy programs (other benchmarks, a game) were running.
+It only demonstrates that the pipeline works end to end. The final data goes to data\raw\.

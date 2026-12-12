@@ -1,0 +1,47 @@
+PASS  12-bit packed array round trip  mismatches=0
+PASS  bbloom-t5: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  bbloom-t5: FPR within bound of theory  measured=0.048770 theory=0.049102 tol=0.005674
+PASS  bbloom-t1: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  bbloom-t1: FPR within bound of theory  measured=0.010003 theory=0.009974 tol=0.001349
+PASS  bbloom-t0.1: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  bbloom-t0.1: FPR within bound of theory  measured=0.000974 theory=0.000995 tol=0.000211
+PASS  bbloom-c10: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  bbloom-c10: FPR within bound of theory  measured=0.009773 theory=0.009563 tol=0.001300
+PASS  sbloom-t1: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  sbloom-t1: FPR within bound of theory  measured=0.009983 theory=0.010038 tol=0.001356
+PASS  sbloom-t0.1: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  sbloom-t0.1: FPR within bound of theory  measured=0.001025 theory=0.001000 tol=0.000212
+PASS  xor8: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  xor8: FPR within bound of theory  measured=0.003839 theory=0.003906 tol=0.000611
+PASS  xor12: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  xor12: FPR within bound of theory  measured=0.000246 theory=0.000244 tol=0.000080
+PASS  xor16: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  xor16: FPR within bound of theory  measured=0.000019 theory=0.000015 tol=0.000015
+PASS  cuckoo8: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  cuckoo8: FPR within bound of theory  measured=0.029354 theory=0.029421 tol=0.005011
+PASS  cuckoo12: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  cuckoo12: FPR within bound of theory  measured=0.001837 theory=0.001854 tol=0.000430
+PASS  cuckoo16: no false negatives  fn=0 insert_fail=0 retries=0
+PASS  cuckoo16: FPR within bound of theory  measured=0.000115 theory=0.000116 tol=0.000055
+PASS  blocked Bloom FPR > standard Bloom FPR at 10 bits/key  blocked=0.00971 standard=0.00820
+PASS  blocked Bloom needs more bits/key for 1% FPR  blocked=9.90 (k=6) standard=9.59
+PASS  cuckoo8 pow2: delete half, other half still present  delete_fail=0 fn=0 size=117964
+PASS  cuckoo8 pow2: deleted keys report absent (up to FPR)  still_present_rate=0.01362 theory_fpr_now=0.01405
+PASS  cuckoo12 pow2: delete half, other half still present  delete_fail=0 fn=0 size=117964
+PASS  cuckoo12 pow2: deleted keys report absent (up to FPR)  still_present_rate=0.00088 theory_fpr_now=0.00088
+PASS  cuckoo16 pow2: delete half, other half still present  delete_fail=0 fn=0 size=117964
+PASS  cuckoo16 pow2: deleted keys report absent (up to FPR)  still_present_rate=0.00004 theory_fpr_now=0.00005
+PASS  cuckoo12 non-pow2: delete half, other half still present  delete_fail=0 fn=0 size=90037
+PASS  cuckoo12 non-pow2: deleted keys report absent (up to FPR)  still_present_rate=0.00077 theory_fpr_now=0.00088
+PASS  cuckoo16 pow2: 300k interleaved ops vs unordered_multiset  errors=0 deletes=44503 final_load=0.202
+PASS  cuckoo12 non-pow2: 300k interleaved ops vs unordered_multiset  errors=0 deletes=43597 final_load=0.172
+PASS  cuckoo8 pow2: 300k interleaved ops vs unordered_multiset  errors=0 deletes=42767 final_load=0.173
+PASS  cuckoo: same key inserted 9 times fills both buckets + stash  stored=9
+PASS  cuckoo: all 9 copies can be deleted again  removed=9
+PASS  xor8: same seed -> identical filter
+PASS  xor8: different seed -> different filter
+PASS  xor8: capacity 1.0n fails, retries counted  retries=5
+PASS  xor8: one duplicate key -> build fails without dedup  retries=6
+PASS  xor8: dedup -> build succeeds, no false negatives
+PASS  xor8: n=10k builds at 1.23n+32 rarely retry  retries over 20 builds=1
+46 passed, 0 failed (1.2 s)

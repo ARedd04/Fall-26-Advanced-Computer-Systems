@@ -1,0 +1,2 @@
+READY
+RESULT,filter,sbloom-t1,n,10000000,neg_share,50,bits_per_entry,9.5851,ns_per_query,61.5303,queries_total,115343360

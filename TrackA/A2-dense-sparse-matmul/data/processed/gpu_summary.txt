@@ -1,0 +1,86 @@
+A2 GPU part - key numbers (median over 3 fresh-process run(s); see gpu_summary.csv)
+  gpu: NVIDIA GeForce RTX 3060 Ti, 38 SMs, compute 8.6, 8.0 GiB, L2 3.0 MiB, smem/block 48 KiB, bus 256 bit
+  cuda driver: 13040, runtime (CuPy): 13020, nvrtc: 13.5
+  state before (util %, temp C, power W, SM MHz, mem MHz, pstate, PCIe gen, width): 4 %, 51, 13.69 W, 1665 MHz, 7001 MHz, P0, 3, 16
+  gpu utilization before start (%): 0
+  wall time: 5.1 min, failed processes: 0
+
+[1. GPU roofline ceilings: best run (median over runs in brackets)]
+  FP32 FMA peak   17860.5 GFLOP/s  [13224.6]
+  bw_read        419.1 GB/s  [323.4]
+  bw_copy        403.0 GB/s  [351.9]
+  h2d_pinned      13.1 GB/s  [13.1]
+  d2h_pinned       4.7 GB/s  [4.6]
+  ridge point 42.6 FLOP/byte (FMA peak / DRAM read)
+
+[2. correctness: err_ratio = max |C - C_fp64| / (gamma_K * |A||B|), <= 1 is correct]
+  verify cases: 380 (odd sizes, N=1..300, all structures, d=0..1, every kernel)
+  checked rows: 1139, max err_ratio 0.03095, failures: 0
+
+[3. kernels at M=K=4096, N=256, uniform, d=1% (GFLOP/s = useful FLOPs; dense = 2MKN)]
+  csr_rowthread      2.407 ms       35.8 GFLOP/s  (   3569.3 dense-equiv)
+  csr_scalar         0.179 ms      481.2 GFLOP/s  (  47970.1 dense-equiv)
+  csr_warp           0.149 ms      577.2 GFLOP/s  (  57547.6 dense-equiv)
+  cusparse           0.164 ms      524.1 GFLOP/s  (  52247.2 dense-equiv)
+  gemm_naive         8.188 ms     1049.1 GFLOP/s  (   1049.1 dense-equiv)
+  gemm_tiled         1.342 ms     6402.3 GFLOP/s  (   6402.3 dense-equiv)
+  cublas             0.878 ms     9785.2 GFLOP/s  (   9785.2 dense-equiv)
+  our tiled GEMM = 65% of cuBLAS speed; naive = 11%
+  our CSR warp kernel = 110% of cuSPARSE speed
+
+[4. break-even density on the GPU vs the CPU (12 threads, simd), M=K=4096, N=256]
+  ours = faster of our CSR kernels vs our tiled GEMM; library = cuSPARSE vs cuBLAS
+  uniform          GPU ours     crossover 11.9% (between 10% and 20%)
+  uniform          GPU library  crossover 6.2% (between 5% and 10%)
+  uniform          CPU T=12     crossover 37.4% (between 30% and 50%)
+  banded           GPU ours     crossover 21.8% (between 20% and 30%)
+  banded           GPU library  crossover 7.75% (between 5% and 10%)
+  banded           CPU T=12     crossover 74.7% (between 70% and 100%)
+  block            GPU ours     crossover 21% (between 20% and 30%)
+  block            GPU library  crossover 7.49% (between 5% and 10%)
+  block            CPU T=12     crossover 70.1% (between 70% and 100%)
+  powerlaw         GPU ours     crossover 6.05% (between 5% and 10%)
+  powerlaw         GPU library  crossover 5.95% (between 5% and 10%)
+  powerlaw         CPU T=12     crossover 49.5% (between 30% and 50%)
+  powerlaw_sorted  GPU ours     crossover 7.78% (between 5% and 10%)
+  powerlaw_sorted  GPU library  crossover 5.97% (between 5% and 10%)
+  powerlaw_sorted  CPU T=12     crossover 38.2% (between 30% and 50%)
+
+[5. roofline points (AI_min = FLOPs / compulsory bytes, A + B + C each moved once)]
+  csr_warp     d=0.1%   AI    1.01     189.7 GFLOP/s  =  44.9% of roof
+  csr_warp     d=1%     AI    8.84     577.2 GFLOP/s  =  15.6% of roof
+  csr_warp     d=10%    AI   39.35     659.0 GFLOP/s  =   4.0% of roof
+  csr_warp     d=100%   AI   60.23    1376.8 GFLOP/s  =   7.7% of roof
+  gemm_naive   dense      AI  113.78    1049.1 GFLOP/s  =   5.9% of roof
+  gemm_tiled   dense      AI  113.78    6402.3 GFLOP/s  =  35.8% of roof
+  cublas       dense      AI  113.78    9785.2 GFLOP/s  =  54.8% of roof
+
+[6. GPU vs CPU (12 threads), uniform, M=K=4096, N=256; 'e2e' adds PCIe: A + B to GPU, C back]
+  d=0.1%   CPU best    0.098 ms | GPU kernel    0.045 ms (   2.2x) | GPU e2e    1.507 ms (  0.07x)
+  d=1%     CPU best    0.386 ms | GPU kernel    0.149 ms (   2.6x) | GPU e2e    1.705 ms (  0.23x)
+  d=10%    CPU best    3.807 ms | GPU kernel    1.303 ms (   2.9x) | GPU e2e    3.803 ms (  1.00x)
+  d=50%    CPU best   18.015 ms | GPU kernel    1.342 ms (  13.4x) | GPU e2e    7.812 ms (  2.31x)
+  d=100%   CPU best   18.015 ms | GPU kernel    1.342 ms (  13.4x) | GPU e2e    7.819 ms (  2.30x)
+  PCIe share of GPU e2e time at d=1%: 91%
+  d=1%: per-multiply GPU cost with B/C transfers (1.469 ms) >= CPU (0.386 ms): the GPU only wins if B and C also stay on the GPU
+
+[7. PCIe and conversion (uniform, M=K=4096)]
+  d=0.1%   H2D CSR   0.142 ms  H2D dense   5.150 ms  GPU dense->CSR   1.087 ms  (CPU 12T   2.559 ms)
+  d=1%     H2D CSR   0.236 ms  H2D dense   5.156 ms  GPU dense->CSR   1.110 ms  (CPU 12T   2.675 ms)
+  d=10%    H2D CSR   1.181 ms  H2D dense   5.168 ms  GPU dense->CSR   1.235 ms  (CPU 12T   3.539 ms)
+  d=50%    H2D CSR   5.262 ms  H2D dense   5.151 ms  GPU dense->CSR   1.835 ms  (CPU 12T   8.173 ms)
+  d=100%   H2D CSR  10.369 ms  H2D dense   5.158 ms  GPU dense->CSR   3.152 ms  (CPU 12T   8.051 ms)
+  CSR transfer = dense transfer at density 48.9% (between 30% and 50%) (8 bytes per nonzero vs 4 per entry -> ~50% expected)
+
+[8. N sweep (d=1%, M=K=4096): GFLOP/s useful]
+  csr_scalar   N=1: 18  N=4: 70  N=16: 281  N=64: 541  N=256: 502  N=1024: 230
+  csr_warp     N=1: 6  N=4: 23  N=16: 88  N=64: 334  N=256: 581  N=1024: 292
+  cusparse     N=1: 17  N=4: 31  N=16: 120  N=64: 419  N=256: 523  N=1024: 550
+  gemm_tiled   N=1: 81  N=4: 323  N=16: 1284  N=64: 4996  N=256: 6424  N=1024: 6921
+  cublas       N=1: 199  N=4: 685  N=16: 2653  N=64: 7377  N=256: 9753  N=1024: 9852
+
+[9. working-set sweep (d=1%, N=256, uniform): GFLOP/s useful vs working set]
+  csr_warp     M=256(0.5MB): 34  M=512(1.0MB): 140  M=1024(2.1MB): 473  M=2048(4.3MB): 542  M=4096(9.3MB): 622  M=8192(21.2MB): 393  M=16384(52.5MB): 253
+  cusparse     M=256(0.5MB): 17  M=512(1.0MB): 69  M=1024(2.1MB): 270  M=2048(4.3MB): 454  M=4096(9.3MB): 522  M=8192(21.2MB): 487  M=16384(52.5MB): 279
+  gemm_tiled   M=256(0.8MB): 1823  M=512(2.0MB): 4137  M=1024(6.0MB): 4993  M=2048(20.0MB): 5207  M=4096(72.0MB): 6754  M=8192(272.0MB): 6652
+  cublas       M=256(0.8MB): 1111  M=512(2.0MB): 4228  M=1024(6.0MB): 6152  M=2048(20.0MB): 8689  M=4096(72.0MB): 9825  M=8192(272.0MB): 9415

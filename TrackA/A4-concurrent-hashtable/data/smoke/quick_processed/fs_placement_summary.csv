@@ -1,0 +1,7 @@
+layout,threads,placement,minc_s_median,minc_s_min,minc_s_max,n_runs
+packed,3,compact,143.392,143.392,143.392,1
+packed,3,smtpack,179.452,179.452,179.452,1
+packed,3,spread,314.872,314.872,314.872,1
+shared,3,compact,101.508,101.508,101.508,1
+shared,3,smtpack,114.295,114.295,114.295,1
+shared,3,spread,121.458,121.458,121.458,1

@@ -1,0 +1,8 @@
+Smoke-test data from development (run_all.ps1 -Quick: 1 run, 1 trial of 50 ms, threads 1/4/12/24),
+collected while three other benchmark jobs were running on the same machine. NOISY - for checking
+that the pipeline works, not for the report.
+  quick_raw/        run_all.ps1 -Quick output, plus counters.ps1 -Quick (counters.csv, pcm/)
+  quick_processed/  make_plots.py output on quick_raw (summary.txt, fits.csv, *_summary.csv)
+  quick_plots/      the figures for quick_raw
+  race/             race_check.ps1 output (TSan in WSL, Dr. Memory, MinGW TSan error, rwlock repro)
+Regenerate the plots: py -3.12 plots\make_plots.py --data data\smoke\quick_raw --out-plots data\smoke\quick_plots --out-proc data\smoke\quick_processed

@@ -1,0 +1,2 @@
+READY
+RESULT,filter,xor8,n,10000000,neg_share,50,bits_per_entry,9.8400,ns_per_query,30.0054,queries_total,234881024

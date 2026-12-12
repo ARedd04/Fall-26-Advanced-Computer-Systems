@@ -1,0 +1,2 @@
+READY
+RESULT,filter,cuckoo12,n,1000000,neg_share,50,bits_per_entry,12.6316,ns_per_query,7.3833,queries_total,950009856

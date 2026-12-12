@@ -1,0 +1,47 @@
+==================
+WARNING: ThreadSanitizer: data race (pid=225)
+  Read of size 8 at 0x7fffd2f04b80 by thread T2:
+    #0 ht::Table<ht::LockSrw, false, 64ul, (ht::Variant)2>::insert(unsigned long, ht::Value const&, int) src/hashtable.h:330 (stress_tsan_linux+0x5929a)
+    #1 operator() src/stress.cpp:229 (stress_tsan_linux+0x3abca)
+    #2 operator() src/stress.cpp:95 (stress_tsan_linux+0x3abca)
+    #3 __invoke_impl<void, (anonymous namespace)::run_threads<(anonymous namespace)::test_hot<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> >(const (anonymous namespace)::Cfg&, size_t)::<lambda(int)> >(int, (anonymous namespace)::test_hot<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> >(const (anonymous namespace)::Cfg&, size_t)::<lambda(int)>&&)::<lambda()> > /usr/include/c++/11/bits/invoke.h:61 (stress_tsan_linux+0x3abca)
+    #4 __invoke<(anonymous namespace)::run_threads<(anonymous namespace)::test_hot<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> >(const (anonymous namespace)::Cfg&, size_t)::<lambda(int)> >(int, (anonymous namespace)::test_hot<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> >(const (anonymous namespace)::Cfg&, size_t)::<lambda(int)>&&)::<lambda()> > /usr/include/c++/11/bits/invoke.h:96 (stress_tsan_linux+0x3abca)
+    #5 _M_invoke<0> /usr/include/c++/11/bits/std_thread.h:259 (stress_tsan_linux+0x3abca)
+    #6 operator() /usr/include/c++/11/bits/std_thread.h:266 (stress_tsan_linux+0x3abca)
+    #7 _M_run /usr/include/c++/11/bits/std_thread.h:211 (stress_tsan_linux+0x3abca)
+    #8 <null> <null> (libstdc++.so.6+0xdc252)
+
+  Previous write of size 8 at 0x7fffd2f04b80 by thread T4:
+    #0 ht::Table<ht::LockSrw, false, 64ul, (ht::Variant)2>::erase(unsigned long, int) src/hashtable.h:361 (stress_tsan_linux+0x3b248)
+    #1 operator() src/stress.cpp:231 (stress_tsan_linux+0x3b248)
+    #2 operator() src/stress.cpp:95 (stress_tsan_linux+0x3b248)
+    #3 __invoke_impl<void, (anonymous namespace)::run_threads<(anonymous namespace)::test_hot<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> >(const (anonymous namespace)::Cfg&, size_t)::<lambda(int)> >(int, (anonymous namespace)::test_hot<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> >(const (anonymous namespace)::Cfg&, size_t)::<lambda(int)>&&)::<lambda()> > /usr/include/c++/11/bits/invoke.h:61 (stress_tsan_linux+0x3b248)
+    #4 __invoke<(anonymous namespace)::run_threads<(anonymous namespace)::test_hot<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> >(const (anonymous namespace)::Cfg&, size_t)::<lambda(int)> >(int, (anonymous namespace)::test_hot<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> >(const (anonymous namespace)::Cfg&, size_t)::<lambda(int)>&&)::<lambda()> > /usr/include/c++/11/bits/invoke.h:96 (stress_tsan_linux+0x3b248)
+    #5 _M_invoke<0> /usr/include/c++/11/bits/std_thread.h:259 (stress_tsan_linux+0x3b248)
+    #6 operator() /usr/include/c++/11/bits/std_thread.h:266 (stress_tsan_linux+0x3b248)
+    #7 _M_run /usr/include/c++/11/bits/std_thread.h:211 (stress_tsan_linux+0x3b248)
+    #8 <null> <null> (libstdc++.so.6+0xdc252)
+
+  Location is stack of main thread.
+
+  Location is global '<null>' at 0x000000000000 ([stack]+0x0000007feb80)
+
+  Thread T2 (tid=228, running) created by main thread at:
+    #0 pthread_create ../../../../src/libsanitizer/tsan/tsan_interceptors_posix.cpp:969 (libtsan.so.0+0x605b8)
+    #1 std::thread::_M_start_thread(std::unique_ptr<std::thread::_State, std::default_delete<std::thread::_State> >, void (*)()) <null> (libstdc++.so.6+0xdc328)
+    #2 bug<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> > src/stress.cpp:430 (stress_tsan_linux+0x9292)
+    #3 main src/stress.cpp:477 (stress_tsan_linux+0x9292)
+
+  Thread T4 (tid=230, running) created by main thread at:
+    #0 pthread_create ../../../../src/libsanitizer/tsan/tsan_interceptors_posix.cpp:969 (libtsan.so.0+0x605b8)
+    #1 std::thread::_M_start_thread(std::unique_ptr<std::thread::_State, std::default_delete<std::thread::_State> >, void (*)()) <null> (libstdc++.so.6+0xdc328)
+    #2 bug<ht::Table<ht::LockSrw, false, 64, (ht::Variant)2> > src/stress.cpp:430 (stress_tsan_linux+0x9292)
+    #3 main src/stress.cpp:477 (stress_tsan_linux+0x9292)
+
+SUMMARY: ThreadSanitizer: data race src/hashtable.h:330 in ht::Table<ht::LockSrw, false, 64ul, (ht::Variant)2>::insert(unsigned long, ht::Value const&, int)
+==================
+stress: threads=4 ops/thread=20000 seed=12345  (srw lock = srw(shared_mutex fallback))
+CAUGHT  bug_racy_size-S16        hot       T=4  ops=80000       0.66 s  (attempt 1) size() = 6 but table holds 7
+CAUGHT  bug_racy_size-S16        race      T=4  ops=102400      0.18 s  (attempt 1) 0 keys inserted != once, 0 erased != once, 372 wrong size() checks
+ThreadSanitizer: reported 1 warnings
+summary: 0 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected

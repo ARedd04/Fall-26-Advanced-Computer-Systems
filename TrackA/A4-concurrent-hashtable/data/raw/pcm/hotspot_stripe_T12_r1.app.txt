@@ -1,0 +1,3 @@
+READY
+exp,tag,run,strategy,lock,stripes,pad,sizectr,stripe_bytes,buckets,workload,dist,theta,keys,threads,placement,smt,ccx_used,cpus,trials,ms,mops,mops_min,mops_max,ops_total,succ_rate,fair_min_max,lat_p50_ns,lat_p95_ns,lat_p99_ns,lat_p999_ns,lat_samples,prefill,final_size,check,tsc_ghz,sink
+counters,hotspot_stripe_T12,1,striped,srw,1024,64,stripe,64,1048576,erase,uniform,0,1000000,12,compact,0,4,0;2;4;6;8;10;12;14;16;18;20;22,1,9000,52.6314,52.6314,52.6314,473683904,0.4999,0.977,280.5,671.3,1583.0,2955.5,7615354,500000,501007,ok,3.4934,0

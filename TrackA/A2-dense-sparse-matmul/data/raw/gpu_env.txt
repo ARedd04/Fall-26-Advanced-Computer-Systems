@@ -1,0 +1,14 @@
+﻿date: 2026-12-11T21:06:18.7813873-05:00
+gpu: NVIDIA GeForce RTX 3060 Ti, 38 SMs, compute 8.6, 8.0 GiB, L2 3.0 MiB, smem/block 48 KiB, bus 256 bit
+cuda driver: 13040, runtime (CuPy): 13020, nvrtc: 13.5
+cupy 14.2.0, numpy 2.5.5, python 3.12.10
+compile: NVRTC via cupy.RawModule, options -std=c++17 -lineinfo (no fast-math)
+driver (nvidia-smi): 616.64
+state before (util %, temp C, power W, SM MHz, mem MHz, pstate, PCIe gen, width): 4 %, 51, 13.69 W, 1665 MHz, 7001 MHz, P0, 3, 16
+gpu utilization before start (%): 0
+other GPU-heavy processes: steamwebhelper
+runs: 3 fresh processes x 5 trials; trial >= 30 ms of back-to-back launches (300 ms for peaks); CUDA-event timing; ~2 s GPU warm-up per process
+note: consumer GeForce cards run CUDA work in P2 (memory clock below the P0 gaming clock); the GPU also drives the display (WDDM)
+quick: False
+state after: 98 %, 65, 64.93 W, 1905 MHz, 6801 MHz, P2, 3, 16
+wall time: 5.1 min, failed processes: 0

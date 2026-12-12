@@ -1,0 +1,10 @@
+tag,threads,placement,mops_median,mops_min,mops_max,n_runs
+coarse_update_1e4,3,compact,37.2519,37.2519,37.2519,1
+coarse_update_1e4,3,smtpack,38.9809,38.9809,38.9809,1
+coarse_update_1e4,3,spread,9.6031,9.6031,9.6031,1
+striped_lookup_1e6,3,compact,17.608,17.608,17.608,1
+striped_lookup_1e6,3,smtpack,11.7336,11.7336,11.7336,1
+striped_lookup_1e6,3,spread,15.8488,15.8488,15.8488,1
+striped_update_zipf1.2_1e4,3,compact,45.697,45.697,45.697,1
+striped_update_zipf1.2_1e4,3,smtpack,46.7243,46.7243,46.7243,1
+striped_update_zipf1.2_1e4,3,spread,9.7146,9.7146,9.7146,1

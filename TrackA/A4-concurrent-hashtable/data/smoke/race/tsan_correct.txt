@@ -1,0 +1,52 @@
+stress: threads=4 ops/thread=20000 seed=12345  (srw lock = srw(shared_mutex fallback))
+PASS    coarse-std               seq       T=4  ops=40000       0.04 s  
+PASS    coarse-std               disjoint  T=4  ops=80000       0.43 s  
+PASS    coarse-std               hot       T=4  ops=80000       0.30 s  
+PASS    coarse-std               race      T=4  ops=102400      0.37 s  200 rounds
+PASS    coarse-std               snapshot  T=4  ops=60000       0.61 s  813 concurrent snapshots
+PASS    striped-std-S16          seq       T=4  ops=40000       0.04 s  
+PASS    striped-std-S16          disjoint  T=4  ops=80000       0.12 s  
+PASS    striped-std-S16          hot       T=4  ops=80000       0.10 s  
+PASS    striped-std-S16          race      T=4  ops=102400      0.16 s  200 rounds
+PASS    striped-std-S16          snapshot  T=4  ops=60000       0.19 s  233 concurrent snapshots
+PASS    rw-std-S16               seq       T=4  ops=40000       0.07 s  
+PASS    rw-std-S16               disjoint  T=4  ops=80000       0.12 s  
+PASS    rw-std-S16               hot       T=4  ops=80000       0.12 s  
+PASS    rw-std-S16               race      T=4  ops=102400      0.15 s  200 rounds
+PASS    rw-std-S16               snapshot  T=4  ops=60000       0.22 s  236 concurrent snapshots
+PASS    coarse-srw               seq       T=4  ops=40000       0.04 s  
+PASS    coarse-srw               disjoint  T=4  ops=80000       0.42 s  
+PASS    coarse-srw               hot       T=4  ops=80000       0.32 s  
+PASS    coarse-srw               race      T=4  ops=102400      0.36 s  200 rounds
+PASS    coarse-srw               snapshot  T=4  ops=60000       0.57 s  775 concurrent snapshots
+PASS    striped-srw-S16          seq       T=4  ops=40000       0.04 s  
+PASS    striped-srw-S16          disjoint  T=4  ops=80000       0.12 s  
+PASS    striped-srw-S16          hot       T=4  ops=80000       0.10 s  
+PASS    striped-srw-S16          race      T=4  ops=102400      0.16 s  200 rounds
+PASS    striped-srw-S16          snapshot  T=4  ops=60000       0.19 s  223 concurrent snapshots
+PASS    striped-srw-packed-S16   seq       T=4  ops=40000       0.04 s  
+PASS    striped-srw-packed-S16   disjoint  T=4  ops=80000       0.12 s  
+PASS    striped-srw-packed-S16   hot       T=4  ops=80000       0.11 s  
+PASS    striped-srw-packed-S16   race      T=4  ops=102400      0.15 s  200 rounds
+PASS    striped-srw-packed-S16   snapshot  T=4  ops=60000       0.22 s  227 concurrent snapshots
+PASS    striped-srw-pad128-S16   seq       T=4  ops=40000       0.04 s  
+PASS    striped-srw-pad128-S16   disjoint  T=4  ops=80000       0.12 s  
+PASS    striped-srw-pad128-S16   hot       T=4  ops=80000       0.10 s  
+PASS    striped-srw-pad128-S16   race      T=4  ops=102400      0.15 s  200 rounds
+PASS    striped-srw-pad128-S16   snapshot  T=4  ops=60000       0.21 s  234 concurrent snapshots
+PASS    rw-srw-S16               seq       T=4  ops=40000       0.06 s  
+PASS    rw-srw-S16               disjoint  T=4  ops=80000       0.15 s  
+PASS    rw-srw-S16               hot       T=4  ops=80000       0.12 s  
+PASS    rw-srw-S16               race      T=4  ops=102400      0.16 s  200 rounds
+PASS    rw-srw-S16               snapshot  T=4  ops=60000       0.22 s  242 concurrent snapshots
+PASS    rw-srw-S1                seq       T=4  ops=40000       0.04 s  
+PASS    rw-srw-S1                disjoint  T=4  ops=80000       0.54 s  
+PASS    rw-srw-S1                hot       T=4  ops=80000       0.35 s  
+PASS    rw-srw-S1                race      T=4  ops=102400      0.37 s  200 rounds
+PASS    rw-srw-S1                snapshot  T=4  ops=60000       0.66 s  843 concurrent snapshots
+PASS    atomic-size-S16          seq       T=4  ops=40000       0.06 s  
+PASS    atomic-size-S16          disjoint  T=4  ops=80000       0.15 s  
+PASS    atomic-size-S16          hot       T=4  ops=80000       0.12 s  
+PASS    atomic-size-S16          race      T=4  ops=102400      0.15 s  200 rounds
+PASS    atomic-size-S16          snapshot  T=4  ops=60000       0.20 s  234 concurrent snapshots
+summary: 50 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected

@@ -1,0 +1,1545 @@
+src\kernels.cpp:61:9: missed: couldn't vectorize loop
+src\kernels.cpp:61:9: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:61:27: missed: couldn't vectorize loop
+src\kernels.cpp:61:27: missed: not vectorized: control flow in loop.
+src\kernels.cpp:72:33: missed: couldn't vectorize loop
+src\kernels.cpp:72:33: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:75:27: missed: couldn't vectorize loop
+src\kernels.cpp:79:46: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:74:42: missed: statement clobbers memory: __builtin_memset (c_34, 0, _112);
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:48: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:57: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:140:27: missed: couldn't vectorize loop
+src\kernels.cpp:141:41: missed: not vectorized: no vectype for stmt: _16 = c[i_176][0];
+ scalar_type: const __m256
+src\kernels.cpp:113:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _117 = __builtin_ia32_vbroadcastss256 (_2); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _114 = __builtin_ia32_vbroadcastss256 (_3); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _111 = __builtin_ia32_vbroadcastss256 (_4); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _108 = __builtin_ia32_vbroadcastss256 (_5); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _105 = __builtin_ia32_vbroadcastss256 (_6); [return slot optimization]
+src\kernels.cpp:195:13: missed: couldn't vectorize loop
+src\kernels.cpp:195:13: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:196:33: missed: couldn't vectorize loop
+src\kernels.cpp:196:33: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:191:9: missed: couldn't vectorize loop
+src\kernels.cpp:191:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:202:51: missed: couldn't vectorize loop
+src\kernels.cpp:202:51: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:205:39: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:208:45: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:87:25: missed: couldn't vectorize loop
+src\kernels.cpp:87:25: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_1209 = *_1208;
+ scalar_type: const float
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_209 = *_208;
+ scalar_type: const float
+src\kernels.cpp:199:48: missed: couldn't vectorize loop
+src\kernels.cpp:199:48: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:98:23: missed: couldn't vectorize loop
+src\kernels.cpp:100:71: missed: not vectorized: no vectype for stmt: iftmp.36_300 = *_299;
+ scalar_type: const float
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_barrier ();
+src\kernels.cpp:191:9: missed: statement clobbers memory: _68 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nblk_20, 1, 1, &.istart0.30, &.iend0.31);
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:191:9: missed: statement clobbers memory: _91 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.30, &.iend0.31);
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_loop_end ();
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _4 = *_3;
+ scalar_type: const float
+src\kernels.cpp:369:28: missed: couldn't vectorize loop
+src\kernels.cpp:369:28: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:373:31: missed: couldn't vectorize loop
+src\kernels.cpp:373:31: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:376:17: missed: statement clobbers memory: __builtin_memset (&D.75517, 0, 32);
+src\kernels.cpp:391:9: missed: couldn't vectorize loop
+src\kernels.cpp:391:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:392:38: missed: couldn't vectorize loop
+src\kernels.cpp:392:38: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:395:27: missed: couldn't vectorize loop
+src\kernels.cpp:395:27: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:397:41: missed: couldn't vectorize loop
+src\kernels.cpp:401:48: missed: failed: evolution of base is not affine.
+src\kernels.cpp:394:27: missed: couldn't vectorize loop
+src\kernels.cpp:394:27: missed: not vectorized: latch block not empty.
+src\kernels.cpp:391:9: missed: statement clobbers memory: _22 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_15, 1, 1, &.istart0.84, &.iend0.85);
+src\kernels.cpp:394:48: missed: statement clobbers memory: memset (_80, 0, _71);
+src\kernels.cpp:391:9: missed: statement clobbers memory: _37 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.84, &.iend0.85);
+src\kernels.cpp:391:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:419:33: missed: couldn't vectorize loop
+src\kernels.cpp:419:33: missed: not vectorized: control flow in loop.
+src\kernels.cpp:431:33: missed: couldn't vectorize loop
+src\kernels.cpp:436:24: missed: not vectorized: data ref analysis failed: .MASK_STORE (_39, 32B, _76, k_51);
+src\kernels.cpp:434:27: missed: couldn't vectorize loop
+src\kernels.cpp:435:20: missed: not vectorized: no vectype for stmt: _59 = *_60;
+ scalar_type: const float
+src\kernels.cpp:506:57: missed: couldn't vectorize loop
+src\kernels.cpp:506:9: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:514:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:905:10: missed: not vectorized: no vectype for stmt: _30 = MEM[(__m256_u * {ref-all})_63];
+ scalar_type: __m256_u
+src\kernels.cpp:506:9: missed: statement clobbers memory: _48 = __atomic_load_8 (_45, 0);
+src\kernels.cpp:506:9: missed: statement clobbers memory: _54 = .ATOMIC_COMPARE_EXCHANGE (_45, _8, _52, 8, 0, 0);
+src\kernels.cpp:299:24: missed: couldn't vectorize loop
+src\kernels.cpp:299:24: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:312:35: missed: couldn't vectorize loop
+src\kernels.cpp:316:64: missed: failed: evolution of base is not affine.
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _112 = acc[j_387];
+ scalar_type: float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _78 = *_77;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _208 = acc[j_546];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _143 = *_142;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _172 = *_171;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _304 = acc[j_276];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _239 = *_238;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _268 = *_267;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _400 = acc[j_263];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _335 = *_334;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _364 = *_363;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _465 = acc[j_182];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _431 = *_430;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1090, &acc, _1092);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1047, &acc, _979);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_925, &acc, _927);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1305, &acc, _1293);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1046, &acc, _1036);
+src\kernels.cpp:311:50: missed: statement clobbers memory: __builtin_memset (c_46, 0, _473);
+src\kernels.cpp:342:9: missed: couldn't vectorize loop
+src\kernels.cpp:342:9: missed: not vectorized: control flow in loop.
+src\kernels.cpp:343:42: missed: couldn't vectorize loop
+src\kernels.cpp:343:42: missed: not vectorized: control flow in loop.
+src\kernels.cpp:342:9: missed: statement clobbers memory: _13 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_7, 1, 1, &.istart0.56, &.iend0.57);
+src\kernels.cpp:343:50: missed: statement clobbers memory: csr_rows (_22, N_11, B_10, C_9, _21, prephitmp_41, tile_8);
+src\kernels.cpp:342:9: missed: statement clobbers memory: _26 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.56, &.iend0.57);
+src\kernels.cpp:342:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:357:17: missed: statement clobbers memory: csr_rows (pretmp_91, N_9, B_8, C_7, r0_1, r1_2, tile_6);
+src\kernels.cpp:58:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_naiveiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.3, threads.6_15, 0);
+src\kernels.cpp:70:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8gemm_ikjiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.11, threads.14_15, 0);
+src\kernels.cpp:217:19: missed: couldn't vectorize loop
+src\kernels.cpp:217:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:188:20: missed: couldn't vectorize loop
+src\kernels.cpp:188:20: missed: not vectorized: control flow in loop.
+src\kernels.cpp:174:15: missed: splitting region at control altering definition _100 = _aligned_malloc (iftmp.45_99, 64);
+src\kernels.h:20:64: missed: statement clobbers memory: _49 = _aligned_malloc (iftmp.45_69, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _124 = operator new (_123);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_125, 0, _147);
+src\kernels.h:20:64: missed: not vectorized: statement can throw an exception: _100 = _aligned_malloc (iftmp.45_99, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb22
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb18
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb35
+src\kernels.cpp:174:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_tilediiiPKfS0_Pf12GemmBlockingi._omp_fn.0, &.omp_data_o.29, threads.35_66, 0);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (p_76);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (_49);
+src\kernels.cpp:191:9: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_144, _149);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb41
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_135, _140);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb42
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb11
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb4
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb32
+src\kernels.cpp:178:20: missed: statement clobbers memory: memset (C_53(D), 0, _8);
+src\kernels.cpp:178:20: missed: splitting region at dominance boundary bb33
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.1, &.omp_data_o.55, _36, 0);
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.0, &.omp_data_o.54, _36, 0);
+src\kernels.cpp:363:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z13spmm_csr_bcolRK3CSRiPKfPfi._omp_fn.0, &.omp_data_o.68, threads.69_13, 0);
+src\kernels.cpp:387:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_cscRK3CSCiPKfPfi._omp_fn.0, &.omp_data_o.83, threads.87_28, 0);
+src\kernels.cpp:445:23: missed: couldn't vectorize loop
+src\kernels.cpp:445:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:446:37: missed: couldn't vectorize loop
+src\kernels.cpp:446:93: missed: not vectorized: no vectype for stmt: _9 = *_40;
+ scalar_type: const value_type
+src\kernels.cpp:444:16: missed: statement clobbers memory: memset (out_28(D), 0, _6);
+src\kernels.cpp:483:23: missed: couldn't vectorize loop
+src\kernels.cpp:483:51: missed: not vectorized: no vectype for stmt: _4 = x[i_45];
+ scalar_type: __m256
+src\kernels.cpp:478:26: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/fmaintrin.h:65:10: missed: not vectorized: unsupported use in stmt.
+src\kernels.cpp:477:23: missed: couldn't vectorize loop
+src\kernels.cpp:477:39: missed: not vectorized: no vectype for stmt: x[i_69] = _35;
+ scalar_type: __m256
+src\kernels.cpp:486:21: missed: not vectorized: volatile type: g_kernel_sink.138_7 ={v} g_kernel_sink;
+src\kernels.cpp:486:19: missed: not vectorized: volatile type: g_kernel_sink ={v} _10;
+src\kernels.cpp:504:17: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z11stream_readPKfyi._omp_fn.0, &.omp_data_o.141, threads.142_8, 0);
+src\kernels.cpp:541:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12stream_triadPfPKfS1_fyi._omp_fn.0, &.omp_data_o.147, threads.148_13, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _81 = operator new (_80);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_20, _82);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+src\kernels.cpp:458:23: missed: couldn't vectorize loop
+src\kernels.cpp:458:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:459:37: missed: couldn't vectorize loop
+src\kernels.cpp:459:37: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:454:23: missed: couldn't vectorize loop
+src\kernels.cpp:454:23: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:453:20: missed: couldn't vectorize loop
+src\kernels.cpp:453:20: missed: possible alias involving gather/scatter between *SR.448_50 and *_52
+src\kernels.cpp:449:15: missed: splitting region at control altering definition _146 = operator new (_133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_3, _5, &D.71508);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_16, _125);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_17, _117);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: not vectorized: statement can throw an exception: _146 = operator new (_133);
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb30
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:437:23: missed: statement clobbers memory: __builtin_memmove (_146, _81, _133);
+src\kernels.cpp:458:23: missed: splitting region at dominance boundary bb27
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb36
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb37
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (iftmp.105_104, _133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: splitting region at dominance boundary bb38
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb39
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb19
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: not vectorized: statement can throw an exception: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb40
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb41
+src\kernels.cpp:425:23: missed: couldn't vectorize loop
+src\kernels.cpp:425:50: missed: not vectorized, possible dependence between data-refs *_10 and *_7
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_1, _3, &D.71463);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.0, &.omp_data_o.93, threads.101_38, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_13, _69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_18, _61);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.1, &.omp_data_o.95, threads.101_38, 0);
+src\kernels.cpp:430:9: missed: not vectorized: vectorization is not profitable.
+src\kernels.cpp:61:9: missed: couldn't vectorize loop
+src\kernels.cpp:61:9: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:61:27: missed: couldn't vectorize loop
+src\kernels.cpp:61:27: missed: not vectorized: control flow in loop.
+src\kernels.cpp:72:33: missed: couldn't vectorize loop
+src\kernels.cpp:72:33: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:75:27: missed: couldn't vectorize loop
+src\kernels.cpp:79:46: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:74:42: missed: statement clobbers memory: __builtin_memset (c_34, 0, _112);
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:48: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:57: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:140:27: missed: couldn't vectorize loop
+src\kernels.cpp:141:41: missed: not vectorized: no vectype for stmt: _16 = c[i_176][0];
+ scalar_type: const __m256
+src\kernels.cpp:113:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _117 = __builtin_ia32_vbroadcastss256 (_2); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _114 = __builtin_ia32_vbroadcastss256 (_3); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _111 = __builtin_ia32_vbroadcastss256 (_4); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _108 = __builtin_ia32_vbroadcastss256 (_5); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _105 = __builtin_ia32_vbroadcastss256 (_6); [return slot optimization]
+src\kernels.cpp:195:13: missed: couldn't vectorize loop
+src\kernels.cpp:195:13: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:196:33: missed: couldn't vectorize loop
+src\kernels.cpp:196:33: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:191:9: missed: couldn't vectorize loop
+src\kernels.cpp:191:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:202:51: missed: couldn't vectorize loop
+src\kernels.cpp:202:51: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:205:39: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:208:45: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:87:25: missed: couldn't vectorize loop
+src\kernels.cpp:87:25: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_1209 = *_1208;
+ scalar_type: const float
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_209 = *_208;
+ scalar_type: const float
+src\kernels.cpp:199:48: missed: couldn't vectorize loop
+src\kernels.cpp:199:48: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:98:23: missed: couldn't vectorize loop
+src\kernels.cpp:100:71: missed: not vectorized: no vectype for stmt: iftmp.36_300 = *_299;
+ scalar_type: const float
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_barrier ();
+src\kernels.cpp:191:9: missed: statement clobbers memory: _68 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nblk_20, 1, 1, &.istart0.30, &.iend0.31);
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:191:9: missed: statement clobbers memory: _91 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.30, &.iend0.31);
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_loop_end ();
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _4 = *_3;
+ scalar_type: const float
+src\kernels.cpp:369:28: missed: couldn't vectorize loop
+src\kernels.cpp:369:28: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:373:31: missed: couldn't vectorize loop
+src\kernels.cpp:373:31: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:376:17: missed: statement clobbers memory: __builtin_memset (&D.75517, 0, 32);
+src\kernels.cpp:391:9: missed: couldn't vectorize loop
+src\kernels.cpp:391:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:392:38: missed: couldn't vectorize loop
+src\kernels.cpp:392:38: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:395:27: missed: couldn't vectorize loop
+src\kernels.cpp:395:27: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:397:41: missed: couldn't vectorize loop
+src\kernels.cpp:401:48: missed: failed: evolution of base is not affine.
+src\kernels.cpp:394:27: missed: couldn't vectorize loop
+src\kernels.cpp:394:27: missed: not vectorized: latch block not empty.
+src\kernels.cpp:391:9: missed: statement clobbers memory: _22 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_15, 1, 1, &.istart0.84, &.iend0.85);
+src\kernels.cpp:394:48: missed: statement clobbers memory: memset (_80, 0, _71);
+src\kernels.cpp:391:9: missed: statement clobbers memory: _37 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.84, &.iend0.85);
+src\kernels.cpp:391:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:419:33: missed: couldn't vectorize loop
+src\kernels.cpp:419:33: missed: not vectorized: control flow in loop.
+src\kernels.cpp:431:33: missed: couldn't vectorize loop
+src\kernels.cpp:436:24: missed: not vectorized: data ref analysis failed: .MASK_STORE (_39, 32B, _76, k_51);
+src\kernels.cpp:434:27: missed: couldn't vectorize loop
+src\kernels.cpp:435:20: missed: not vectorized: no vectype for stmt: _59 = *_60;
+ scalar_type: const float
+src\kernels.cpp:506:57: missed: couldn't vectorize loop
+src\kernels.cpp:506:9: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:514:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:905:10: missed: not vectorized: no vectype for stmt: _30 = MEM[(__m256_u * {ref-all})_63];
+ scalar_type: __m256_u
+src\kernels.cpp:506:9: missed: statement clobbers memory: _48 = __atomic_load_8 (_45, 0);
+src\kernels.cpp:506:9: missed: statement clobbers memory: _54 = .ATOMIC_COMPARE_EXCHANGE (_45, _8, _52, 8, 0, 0);
+src\kernels.cpp:299:24: missed: couldn't vectorize loop
+src\kernels.cpp:299:24: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:312:35: missed: couldn't vectorize loop
+src\kernels.cpp:316:64: missed: failed: evolution of base is not affine.
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _112 = acc[j_387];
+ scalar_type: float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _78 = *_77;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _208 = acc[j_546];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _143 = *_142;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _172 = *_171;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _304 = acc[j_276];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _239 = *_238;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _268 = *_267;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _400 = acc[j_263];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _335 = *_334;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _364 = *_363;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _465 = acc[j_182];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _431 = *_430;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1090, &acc, _1092);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1047, &acc, _979);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_925, &acc, _927);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1305, &acc, _1293);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1046, &acc, _1036);
+src\kernels.cpp:311:50: missed: statement clobbers memory: __builtin_memset (c_46, 0, _473);
+src\kernels.cpp:342:9: missed: couldn't vectorize loop
+src\kernels.cpp:342:9: missed: not vectorized: control flow in loop.
+src\kernels.cpp:343:42: missed: couldn't vectorize loop
+src\kernels.cpp:343:42: missed: not vectorized: control flow in loop.
+src\kernels.cpp:342:9: missed: statement clobbers memory: _13 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_7, 1, 1, &.istart0.56, &.iend0.57);
+src\kernels.cpp:343:50: missed: statement clobbers memory: csr_rows (_22, N_11, B_10, C_9, _21, prephitmp_41, tile_8);
+src\kernels.cpp:342:9: missed: statement clobbers memory: _26 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.56, &.iend0.57);
+src\kernels.cpp:342:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:357:17: missed: statement clobbers memory: csr_rows (pretmp_91, N_9, B_8, C_7, r0_1, r1_2, tile_6);
+src\kernels.cpp:58:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_naiveiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.3, threads.6_15, 0);
+src\kernels.cpp:70:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8gemm_ikjiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.11, threads.14_15, 0);
+src\kernels.cpp:217:19: missed: couldn't vectorize loop
+src\kernels.cpp:217:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:188:20: missed: couldn't vectorize loop
+src\kernels.cpp:188:20: missed: not vectorized: control flow in loop.
+src\kernels.cpp:174:15: missed: splitting region at control altering definition _100 = _aligned_malloc (iftmp.45_99, 64);
+src\kernels.h:20:64: missed: statement clobbers memory: _49 = _aligned_malloc (iftmp.45_69, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _124 = operator new (_123);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_125, 0, _147);
+src\kernels.h:20:64: missed: not vectorized: statement can throw an exception: _100 = _aligned_malloc (iftmp.45_99, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb22
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb18
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb35
+src\kernels.cpp:174:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_tilediiiPKfS0_Pf12GemmBlockingi._omp_fn.0, &.omp_data_o.29, threads.35_66, 0);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (p_76);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (_49);
+src\kernels.cpp:191:9: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_144, _149);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb41
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_135, _140);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb42
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb11
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb4
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb32
+src\kernels.cpp:178:20: missed: statement clobbers memory: memset (C_53(D), 0, _8);
+src\kernels.cpp:178:20: missed: splitting region at dominance boundary bb33
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.1, &.omp_data_o.55, _36, 0);
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.0, &.omp_data_o.54, _36, 0);
+src\kernels.cpp:363:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z13spmm_csr_bcolRK3CSRiPKfPfi._omp_fn.0, &.omp_data_o.68, threads.69_13, 0);
+src\kernels.cpp:387:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_cscRK3CSCiPKfPfi._omp_fn.0, &.omp_data_o.83, threads.87_28, 0);
+src\kernels.cpp:445:23: missed: couldn't vectorize loop
+src\kernels.cpp:445:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:446:37: missed: couldn't vectorize loop
+src\kernels.cpp:446:93: missed: not vectorized: no vectype for stmt: _9 = *_40;
+ scalar_type: const value_type
+src\kernels.cpp:444:16: missed: statement clobbers memory: memset (out_28(D), 0, _6);
+src\kernels.cpp:483:23: missed: couldn't vectorize loop
+src\kernels.cpp:483:51: missed: not vectorized: no vectype for stmt: _4 = x[i_45];
+ scalar_type: __m256
+src\kernels.cpp:478:26: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/fmaintrin.h:65:10: missed: not vectorized: unsupported use in stmt.
+src\kernels.cpp:477:23: missed: couldn't vectorize loop
+src\kernels.cpp:477:39: missed: not vectorized: no vectype for stmt: x[i_69] = _35;
+ scalar_type: __m256
+src\kernels.cpp:486:21: missed: not vectorized: volatile type: g_kernel_sink.138_7 ={v} g_kernel_sink;
+src\kernels.cpp:486:19: missed: not vectorized: volatile type: g_kernel_sink ={v} _10;
+src\kernels.cpp:504:17: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z11stream_readPKfyi._omp_fn.0, &.omp_data_o.141, threads.142_8, 0);
+src\kernels.cpp:541:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12stream_triadPfPKfS1_fyi._omp_fn.0, &.omp_data_o.147, threads.148_13, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _81 = operator new (_80);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_20, _82);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+src\kernels.cpp:458:23: missed: couldn't vectorize loop
+src\kernels.cpp:458:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:459:37: missed: couldn't vectorize loop
+src\kernels.cpp:459:37: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:454:23: missed: couldn't vectorize loop
+src\kernels.cpp:454:23: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:453:20: missed: couldn't vectorize loop
+src\kernels.cpp:453:20: missed: possible alias involving gather/scatter between *SR.448_50 and *_52
+src\kernels.cpp:449:15: missed: splitting region at control altering definition _146 = operator new (_133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_3, _5, &D.71508);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_16, _125);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_17, _117);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: not vectorized: statement can throw an exception: _146 = operator new (_133);
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb30
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:437:23: missed: statement clobbers memory: __builtin_memmove (_146, _81, _133);
+src\kernels.cpp:458:23: missed: splitting region at dominance boundary bb27
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb36
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb37
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (iftmp.105_104, _133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: splitting region at dominance boundary bb38
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb39
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb19
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: not vectorized: statement can throw an exception: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb40
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb41
+src\kernels.cpp:425:23: missed: couldn't vectorize loop
+src\kernels.cpp:425:50: missed: not vectorized, possible dependence between data-refs *_10 and *_7
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_1, _3, &D.71463);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.0, &.omp_data_o.93, threads.101_38, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_13, _69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_18, _61);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.1, &.omp_data_o.95, threads.101_38, 0);
+src\kernels.cpp:430:9: missed: not vectorized: vectorization is not profitable.
+src\kernels.cpp:61:9: missed: couldn't vectorize loop
+src\kernels.cpp:61:9: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:61:27: missed: couldn't vectorize loop
+src\kernels.cpp:61:27: missed: not vectorized: control flow in loop.
+src\kernels.cpp:72:33: missed: couldn't vectorize loop
+src\kernels.cpp:72:33: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:75:27: missed: couldn't vectorize loop
+src\kernels.cpp:79:46: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:74:42: missed: statement clobbers memory: __builtin_memset (c_34, 0, _112);
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:48: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:57: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:140:27: missed: couldn't vectorize loop
+src\kernels.cpp:141:41: missed: not vectorized: no vectype for stmt: _16 = c[i_176][0];
+ scalar_type: const __m256
+src\kernels.cpp:113:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _117 = __builtin_ia32_vbroadcastss256 (_2); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _114 = __builtin_ia32_vbroadcastss256 (_3); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _111 = __builtin_ia32_vbroadcastss256 (_4); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _108 = __builtin_ia32_vbroadcastss256 (_5); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _105 = __builtin_ia32_vbroadcastss256 (_6); [return slot optimization]
+src\kernels.cpp:195:13: missed: couldn't vectorize loop
+src\kernels.cpp:195:13: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:196:33: missed: couldn't vectorize loop
+src\kernels.cpp:196:33: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:191:9: missed: couldn't vectorize loop
+src\kernels.cpp:191:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:202:51: missed: couldn't vectorize loop
+src\kernels.cpp:202:51: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:205:39: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:208:45: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:87:25: missed: couldn't vectorize loop
+src\kernels.cpp:87:25: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_1209 = *_1208;
+ scalar_type: const float
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_209 = *_208;
+ scalar_type: const float
+src\kernels.cpp:199:48: missed: couldn't vectorize loop
+src\kernels.cpp:199:48: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:98:23: missed: couldn't vectorize loop
+src\kernels.cpp:100:71: missed: not vectorized: no vectype for stmt: iftmp.36_300 = *_299;
+ scalar_type: const float
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_barrier ();
+src\kernels.cpp:191:9: missed: statement clobbers memory: _68 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nblk_20, 1, 1, &.istart0.30, &.iend0.31);
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:191:9: missed: statement clobbers memory: _91 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.30, &.iend0.31);
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_loop_end ();
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _4 = *_3;
+ scalar_type: const float
+src\kernels.cpp:369:28: missed: couldn't vectorize loop
+src\kernels.cpp:369:28: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:373:31: missed: couldn't vectorize loop
+src\kernels.cpp:373:31: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:376:17: missed: statement clobbers memory: __builtin_memset (&D.75531, 0, 32);
+src\kernels.cpp:391:9: missed: couldn't vectorize loop
+src\kernels.cpp:391:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:392:38: missed: couldn't vectorize loop
+src\kernels.cpp:392:38: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:395:27: missed: couldn't vectorize loop
+src\kernels.cpp:395:27: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:397:41: missed: couldn't vectorize loop
+src\kernels.cpp:401:48: missed: failed: evolution of base is not affine.
+src\kernels.cpp:394:27: missed: couldn't vectorize loop
+src\kernels.cpp:394:27: missed: not vectorized: latch block not empty.
+src\kernels.cpp:391:9: missed: statement clobbers memory: _22 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_15, 1, 1, &.istart0.84, &.iend0.85);
+src\kernels.cpp:394:48: missed: statement clobbers memory: memset (_80, 0, _71);
+src\kernels.cpp:391:9: missed: statement clobbers memory: _37 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.84, &.iend0.85);
+src\kernels.cpp:391:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:419:33: missed: couldn't vectorize loop
+src\kernels.cpp:419:33: missed: not vectorized: control flow in loop.
+src\kernels.cpp:431:33: missed: couldn't vectorize loop
+src\kernels.cpp:436:24: missed: not vectorized: data ref analysis failed: .MASK_STORE (_39, 32B, _76, k_51);
+src\kernels.cpp:434:27: missed: couldn't vectorize loop
+src\kernels.cpp:435:20: missed: not vectorized: no vectype for stmt: _59 = *_60;
+ scalar_type: const float
+src\kernels.cpp:506:57: missed: couldn't vectorize loop
+src\kernels.cpp:506:9: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:510:27: missed: couldn't vectorize loop
+src\kernels.cpp:510:27: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:515:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:905:10: missed: not vectorized: no vectype for stmt: _49 = MEM[(__m256_u * {ref-all})_70];
+ scalar_type: __m256_u
+src\kernels.cpp:506:9: missed: statement clobbers memory: _34 = __atomic_load_8 (_31, 0);
+src\kernels.cpp:506:9: missed: statement clobbers memory: _40 = .ATOMIC_COMPARE_EXCHANGE (_31, _3, _38, 8, 0, 0);
+src\kernels.cpp:548:27: missed: couldn't vectorize loop
+src\kernels.cpp:548:27: missed: not vectorized: control flow in loop.
+src\kernels.cpp:551:13: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+src\kernels.cpp:299:24: missed: couldn't vectorize loop
+src\kernels.cpp:299:24: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:312:35: missed: couldn't vectorize loop
+src\kernels.cpp:316:64: missed: failed: evolution of base is not affine.
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _112 = acc[j_387];
+ scalar_type: float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _78 = *_77;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _208 = acc[j_546];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _143 = *_142;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _172 = *_171;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _304 = acc[j_276];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _239 = *_238;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _268 = *_267;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _400 = acc[j_263];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _335 = *_334;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _364 = *_363;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _465 = acc[j_182];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _431 = *_430;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1090, &acc, _1092);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1047, &acc, _979);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_925, &acc, _927);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1305, &acc, _1293);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1046, &acc, _1036);
+src\kernels.cpp:311:50: missed: statement clobbers memory: __builtin_memset (c_46, 0, _473);
+src\kernels.cpp:342:9: missed: couldn't vectorize loop
+src\kernels.cpp:342:9: missed: not vectorized: control flow in loop.
+src\kernels.cpp:343:42: missed: couldn't vectorize loop
+src\kernels.cpp:343:42: missed: not vectorized: control flow in loop.
+src\kernels.cpp:342:9: missed: statement clobbers memory: _13 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_7, 1, 1, &.istart0.56, &.iend0.57);
+src\kernels.cpp:343:50: missed: statement clobbers memory: csr_rows (_22, N_11, B_10, C_9, _21, prephitmp_41, tile_8);
+src\kernels.cpp:342:9: missed: statement clobbers memory: _26 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.56, &.iend0.57);
+src\kernels.cpp:342:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:357:17: missed: statement clobbers memory: csr_rows (pretmp_91, N_9, B_8, C_7, r0_1, r1_2, tile_6);
+src\kernels.cpp:58:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_naiveiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.3, threads.6_15, 0);
+src\kernels.cpp:70:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8gemm_ikjiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.11, threads.14_15, 0);
+src\kernels.cpp:217:19: missed: couldn't vectorize loop
+src\kernels.cpp:217:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:188:20: missed: couldn't vectorize loop
+src\kernels.cpp:188:20: missed: not vectorized: control flow in loop.
+src\kernels.cpp:174:15: missed: splitting region at control altering definition _100 = _aligned_malloc (iftmp.45_99, 64);
+src\kernels.h:20:64: missed: statement clobbers memory: _49 = _aligned_malloc (iftmp.45_69, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _124 = operator new (_123);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_125, 0, _147);
+src\kernels.h:20:64: missed: not vectorized: statement can throw an exception: _100 = _aligned_malloc (iftmp.45_99, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb22
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb18
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb35
+src\kernels.cpp:174:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_tilediiiPKfS0_Pf12GemmBlockingi._omp_fn.0, &.omp_data_o.29, threads.35_66, 0);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (p_76);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (_49);
+src\kernels.cpp:191:9: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_144, _149);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb41
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_135, _140);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb42
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb11
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb4
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb32
+src\kernels.cpp:178:20: missed: statement clobbers memory: memset (C_53(D), 0, _8);
+src\kernels.cpp:178:20: missed: splitting region at dominance boundary bb33
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.1, &.omp_data_o.55, _36, 0);
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.0, &.omp_data_o.54, _36, 0);
+src\kernels.cpp:363:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z13spmm_csr_bcolRK3CSRiPKfPfi._omp_fn.0, &.omp_data_o.68, threads.69_13, 0);
+src\kernels.cpp:387:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_cscRK3CSCiPKfPfi._omp_fn.0, &.omp_data_o.83, threads.87_28, 0);
+src\kernels.cpp:445:23: missed: couldn't vectorize loop
+src\kernels.cpp:445:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:446:37: missed: couldn't vectorize loop
+src\kernels.cpp:446:93: missed: not vectorized: no vectype for stmt: _9 = *_40;
+ scalar_type: const value_type
+src\kernels.cpp:444:16: missed: statement clobbers memory: memset (out_28(D), 0, _6);
+src\kernels.cpp:483:23: missed: couldn't vectorize loop
+src\kernels.cpp:483:51: missed: not vectorized: no vectype for stmt: _4 = x[i_45];
+ scalar_type: __m256
+src\kernels.cpp:478:26: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/fmaintrin.h:65:10: missed: not vectorized: unsupported use in stmt.
+src\kernels.cpp:477:23: missed: couldn't vectorize loop
+src\kernels.cpp:477:39: missed: not vectorized: no vectype for stmt: x[i_69] = _35;
+ scalar_type: __m256
+src\kernels.cpp:486:21: missed: not vectorized: volatile type: g_kernel_sink.138_7 ={v} g_kernel_sink;
+src\kernels.cpp:486:19: missed: not vectorized: volatile type: g_kernel_sink ={v} _10;
+src\kernels.cpp:504:17: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z11stream_readPKfyii._omp_fn.0, &.omp_data_o.141, threads.142_10, 0);
+src\kernels.cpp:543:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12stream_triadPfPKfS1_fyii._omp_fn.0, &.omp_data_o.147, threads.148_15, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _81 = operator new (_80);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_20, _82);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+src\kernels.cpp:458:23: missed: couldn't vectorize loop
+src\kernels.cpp:458:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:459:37: missed: couldn't vectorize loop
+src\kernels.cpp:459:37: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:454:23: missed: couldn't vectorize loop
+src\kernels.cpp:454:23: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:453:20: missed: couldn't vectorize loop
+src\kernels.cpp:453:20: missed: possible alias involving gather/scatter between *SR.448_50 and *_52
+src\kernels.cpp:449:15: missed: splitting region at control altering definition _146 = operator new (_133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_3, _5, &D.71510);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_16, _125);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_17, _117);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: not vectorized: statement can throw an exception: _146 = operator new (_133);
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb30
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:437:23: missed: statement clobbers memory: __builtin_memmove (_146, _81, _133);
+src\kernels.cpp:458:23: missed: splitting region at dominance boundary bb27
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb36
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb37
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (iftmp.105_104, _133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: splitting region at dominance boundary bb38
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb39
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb19
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: not vectorized: statement can throw an exception: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb40
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb41
+src\kernels.cpp:425:23: missed: couldn't vectorize loop
+src\kernels.cpp:425:50: missed: not vectorized, possible dependence between data-refs *_10 and *_7
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_1, _3, &D.71465);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.0, &.omp_data_o.93, threads.101_38, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_13, _69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_18, _61);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.1, &.omp_data_o.95, threads.101_38, 0);
+src\kernels.cpp:430:9: missed: not vectorized: vectorization is not profitable.
+src\kernels.cpp:61:9: missed: couldn't vectorize loop
+src\kernels.cpp:61:9: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:61:27: missed: couldn't vectorize loop
+src\kernels.cpp:61:27: missed: not vectorized: control flow in loop.
+src\kernels.cpp:72:33: missed: couldn't vectorize loop
+src\kernels.cpp:72:33: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:75:27: missed: couldn't vectorize loop
+src\kernels.cpp:79:46: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:74:42: missed: statement clobbers memory: __builtin_memset (c_34, 0, _112);
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:48: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:57: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:140:27: missed: couldn't vectorize loop
+src\kernels.cpp:141:41: missed: not vectorized: no vectype for stmt: _16 = c[i_176][0];
+ scalar_type: const __m256
+src\kernels.cpp:113:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _117 = __builtin_ia32_vbroadcastss256 (_2); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _114 = __builtin_ia32_vbroadcastss256 (_3); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _111 = __builtin_ia32_vbroadcastss256 (_4); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _108 = __builtin_ia32_vbroadcastss256 (_5); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _105 = __builtin_ia32_vbroadcastss256 (_6); [return slot optimization]
+src\kernels.cpp:195:13: missed: couldn't vectorize loop
+src\kernels.cpp:195:13: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:196:33: missed: couldn't vectorize loop
+src\kernels.cpp:196:33: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:191:9: missed: couldn't vectorize loop
+src\kernels.cpp:191:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:202:51: missed: couldn't vectorize loop
+src\kernels.cpp:202:51: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:205:39: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:208:45: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:87:25: missed: couldn't vectorize loop
+src\kernels.cpp:87:25: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_1209 = *_1208;
+ scalar_type: const float
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_209 = *_208;
+ scalar_type: const float
+src\kernels.cpp:199:48: missed: couldn't vectorize loop
+src\kernels.cpp:199:48: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:98:23: missed: couldn't vectorize loop
+src\kernels.cpp:100:71: missed: not vectorized: no vectype for stmt: iftmp.36_300 = *_299;
+ scalar_type: const float
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_barrier ();
+src\kernels.cpp:191:9: missed: statement clobbers memory: _68 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nblk_20, 1, 1, &.istart0.30, &.iend0.31);
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:191:9: missed: statement clobbers memory: _91 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.30, &.iend0.31);
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_loop_end ();
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _4 = *_3;
+ scalar_type: const float
+src\kernels.cpp:369:28: missed: couldn't vectorize loop
+src\kernels.cpp:369:28: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:373:31: missed: couldn't vectorize loop
+src\kernels.cpp:373:31: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:376:17: missed: statement clobbers memory: __builtin_memset (&D.75531, 0, 32);
+src\kernels.cpp:391:9: missed: couldn't vectorize loop
+src\kernels.cpp:391:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:392:38: missed: couldn't vectorize loop
+src\kernels.cpp:392:38: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:395:27: missed: couldn't vectorize loop
+src\kernels.cpp:395:27: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:397:41: missed: couldn't vectorize loop
+src\kernels.cpp:401:48: missed: failed: evolution of base is not affine.
+src\kernels.cpp:394:27: missed: couldn't vectorize loop
+src\kernels.cpp:394:27: missed: not vectorized: latch block not empty.
+src\kernels.cpp:391:9: missed: statement clobbers memory: _22 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_15, 1, 1, &.istart0.84, &.iend0.85);
+src\kernels.cpp:394:48: missed: statement clobbers memory: memset (_80, 0, _71);
+src\kernels.cpp:391:9: missed: statement clobbers memory: _37 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.84, &.iend0.85);
+src\kernels.cpp:391:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:419:33: missed: couldn't vectorize loop
+src\kernels.cpp:419:33: missed: not vectorized: control flow in loop.
+src\kernels.cpp:431:33: missed: couldn't vectorize loop
+src\kernels.cpp:436:24: missed: not vectorized: data ref analysis failed: .MASK_STORE (_39, 32B, _76, k_51);
+src\kernels.cpp:434:27: missed: couldn't vectorize loop
+src\kernels.cpp:435:20: missed: not vectorized: no vectype for stmt: _59 = *_60;
+ scalar_type: const float
+src\kernels.cpp:506:57: missed: couldn't vectorize loop
+src\kernels.cpp:506:9: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:510:27: missed: couldn't vectorize loop
+src\kernels.cpp:510:27: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:515:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:905:10: missed: not vectorized: no vectype for stmt: _49 = MEM[(__m256_u * {ref-all})_70];
+ scalar_type: __m256_u
+src\kernels.cpp:506:9: missed: statement clobbers memory: _34 = __atomic_load_8 (_31, 0);
+src\kernels.cpp:506:9: missed: statement clobbers memory: _40 = .ATOMIC_COMPARE_EXCHANGE (_31, _3, _38, 8, 0, 0);
+src\kernels.cpp:548:27: missed: couldn't vectorize loop
+src\kernels.cpp:548:27: missed: not vectorized: control flow in loop.
+src\kernels.cpp:551:13: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+src\kernels.cpp:299:24: missed: couldn't vectorize loop
+src\kernels.cpp:299:24: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:312:35: missed: couldn't vectorize loop
+src\kernels.cpp:316:64: missed: failed: evolution of base is not affine.
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _112 = acc[j_387];
+ scalar_type: float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _78 = *_77;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _208 = acc[j_546];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _143 = *_142;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _172 = *_171;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _304 = acc[j_276];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _239 = *_238;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _268 = *_267;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _400 = acc[j_263];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _335 = *_334;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _364 = *_363;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _465 = acc[j_182];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _431 = *_430;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1090, &acc, _1092);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1047, &acc, _979);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_925, &acc, _927);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1305, &acc, _1293);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1046, &acc, _1036);
+src\kernels.cpp:311:50: missed: statement clobbers memory: __builtin_memset (c_46, 0, _473);
+src\kernels.cpp:342:9: missed: couldn't vectorize loop
+src\kernels.cpp:342:9: missed: not vectorized: control flow in loop.
+src\kernels.cpp:343:42: missed: couldn't vectorize loop
+src\kernels.cpp:343:42: missed: not vectorized: control flow in loop.
+src\kernels.cpp:342:9: missed: statement clobbers memory: _13 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_7, 1, 1, &.istart0.56, &.iend0.57);
+src\kernels.cpp:343:50: missed: statement clobbers memory: csr_rows (_22, N_11, B_10, C_9, _21, prephitmp_41, tile_8);
+src\kernels.cpp:342:9: missed: statement clobbers memory: _26 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.56, &.iend0.57);
+src\kernels.cpp:342:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:357:17: missed: statement clobbers memory: csr_rows (pretmp_91, N_9, B_8, C_7, r0_1, r1_2, tile_6);
+src\kernels.cpp:58:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_naiveiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.3, threads.6_15, 0);
+src\kernels.cpp:70:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8gemm_ikjiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.11, threads.14_15, 0);
+src\kernels.cpp:217:19: missed: couldn't vectorize loop
+src\kernels.cpp:217:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:188:20: missed: couldn't vectorize loop
+src\kernels.cpp:188:20: missed: not vectorized: control flow in loop.
+src\kernels.cpp:174:15: missed: splitting region at control altering definition _100 = _aligned_malloc (iftmp.45_99, 64);
+src\kernels.h:20:64: missed: statement clobbers memory: _49 = _aligned_malloc (iftmp.45_69, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _124 = operator new (_123);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_125, 0, _147);
+src\kernels.h:20:64: missed: not vectorized: statement can throw an exception: _100 = _aligned_malloc (iftmp.45_99, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb22
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb18
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb35
+src\kernels.cpp:174:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_tilediiiPKfS0_Pf12GemmBlockingi._omp_fn.0, &.omp_data_o.29, threads.35_66, 0);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (p_76);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (_49);
+src\kernels.cpp:191:9: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_144, _149);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb41
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_135, _140);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb42
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb11
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb4
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb32
+src\kernels.cpp:178:20: missed: statement clobbers memory: memset (C_53(D), 0, _8);
+src\kernels.cpp:178:20: missed: splitting region at dominance boundary bb33
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.1, &.omp_data_o.55, _36, 0);
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.0, &.omp_data_o.54, _36, 0);
+src\kernels.cpp:363:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z13spmm_csr_bcolRK3CSRiPKfPfi._omp_fn.0, &.omp_data_o.68, threads.69_13, 0);
+src\kernels.cpp:387:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_cscRK3CSCiPKfPfi._omp_fn.0, &.omp_data_o.83, threads.87_28, 0);
+src\kernels.cpp:445:23: missed: couldn't vectorize loop
+src\kernels.cpp:445:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:446:37: missed: couldn't vectorize loop
+src\kernels.cpp:446:93: missed: not vectorized: no vectype for stmt: _9 = *_40;
+ scalar_type: const value_type
+src\kernels.cpp:444:16: missed: statement clobbers memory: memset (out_28(D), 0, _6);
+src\kernels.cpp:483:23: missed: couldn't vectorize loop
+src\kernels.cpp:483:51: missed: not vectorized: no vectype for stmt: _4 = x[i_45];
+ scalar_type: __m256
+src\kernels.cpp:478:26: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/fmaintrin.h:65:10: missed: not vectorized: unsupported use in stmt.
+src\kernels.cpp:477:23: missed: couldn't vectorize loop
+src\kernels.cpp:477:39: missed: not vectorized: no vectype for stmt: x[i_69] = _35;
+ scalar_type: __m256
+src\kernels.cpp:486:21: missed: not vectorized: volatile type: g_kernel_sink.138_7 ={v} g_kernel_sink;
+src\kernels.cpp:486:19: missed: not vectorized: volatile type: g_kernel_sink ={v} _10;
+src\kernels.cpp:504:17: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z11stream_readPKfyii._omp_fn.0, &.omp_data_o.141, threads.142_10, 0);
+src\kernels.cpp:543:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12stream_triadPfPKfS1_fyii._omp_fn.0, &.omp_data_o.147, threads.148_15, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _81 = operator new (_80);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_20, _82);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+src\kernels.cpp:458:23: missed: couldn't vectorize loop
+src\kernels.cpp:458:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:459:37: missed: couldn't vectorize loop
+src\kernels.cpp:459:37: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:454:23: missed: couldn't vectorize loop
+src\kernels.cpp:454:23: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:453:20: missed: couldn't vectorize loop
+src\kernels.cpp:453:20: missed: possible alias involving gather/scatter between *SR.448_50 and *_52
+src\kernels.cpp:449:15: missed: splitting region at control altering definition _146 = operator new (_133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_3, _5, &D.71510);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_16, _125);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_17, _117);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: not vectorized: statement can throw an exception: _146 = operator new (_133);
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb30
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:437:23: missed: statement clobbers memory: __builtin_memmove (_146, _81, _133);
+src\kernels.cpp:458:23: missed: splitting region at dominance boundary bb27
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb36
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb37
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (iftmp.105_104, _133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: splitting region at dominance boundary bb38
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb39
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb19
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: not vectorized: statement can throw an exception: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb40
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb41
+src\kernels.cpp:425:23: missed: couldn't vectorize loop
+src\kernels.cpp:425:50: missed: not vectorized, possible dependence between data-refs *_10 and *_7
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_1, _3, &D.71465);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.0, &.omp_data_o.93, threads.101_38, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_13, _69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_18, _61);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.1, &.omp_data_o.95, threads.101_38, 0);
+src\kernels.cpp:430:9: missed: not vectorized: vectorization is not profitable.
+src\kernels.cpp:61:9: missed: couldn't vectorize loop
+src\kernels.cpp:61:9: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:61:27: missed: couldn't vectorize loop
+src\kernels.cpp:61:27: missed: not vectorized: control flow in loop.
+src\kernels.cpp:72:33: missed: couldn't vectorize loop
+src\kernels.cpp:72:33: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:75:27: missed: couldn't vectorize loop
+src\kernels.cpp:79:46: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:74:42: missed: statement clobbers memory: __builtin_memset (c_34, 0, _112);
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:48: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:144:27: missed: couldn't vectorize loop
+src\kernels.cpp:146:57: missed: not vectorized: complicated access pattern.
+src\kernels.cpp:140:27: missed: couldn't vectorize loop
+src\kernels.cpp:141:41: missed: not vectorized: no vectype for stmt: _16 = c[i_176][0];
+ scalar_type: const __m256
+src\kernels.cpp:113:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _102 = __builtin_ia32_vbroadcastss256 (Ap_15); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _117 = __builtin_ia32_vbroadcastss256 (_2); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _114 = __builtin_ia32_vbroadcastss256 (_3); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _111 = __builtin_ia32_vbroadcastss256 (_4); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _108 = __builtin_ia32_vbroadcastss256 (_5); [return slot optimization]
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:742:10: missed: statement clobbers memory: _105 = __builtin_ia32_vbroadcastss256 (_6); [return slot optimization]
+src\kernels.cpp:195:13: missed: couldn't vectorize loop
+src\kernels.cpp:195:13: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:196:33: missed: couldn't vectorize loop
+src\kernels.cpp:196:33: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:191:9: missed: couldn't vectorize loop
+src\kernels.cpp:191:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:202:51: missed: couldn't vectorize loop
+src\kernels.cpp:202:51: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:205:39: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:208:45: missed: couldn't vectorize loop
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:87:25: missed: couldn't vectorize loop
+src\kernels.cpp:87:25: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_1209 = *_1208;
+ scalar_type: const float
+src\kernels.cpp:89:27: missed: couldn't vectorize loop
+src\kernels.cpp:90:57: missed: not vectorized: no vectype for stmt: iftmp.37_209 = *_208;
+ scalar_type: const float
+src\kernels.cpp:199:48: missed: couldn't vectorize loop
+src\kernels.cpp:199:48: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:98:23: missed: couldn't vectorize loop
+src\kernels.cpp:100:71: missed: not vectorized: no vectype for stmt: iftmp.36_300 = *_299;
+ scalar_type: const float
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_barrier ();
+src\kernels.cpp:191:9: missed: statement clobbers memory: _68 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nblk_20, 1, 1, &.istart0.30, &.iend0.31);
+src\kernels.cpp:209:34: missed: statement clobbers memory: micro (prephitmp_701, _123, bs_102, _119, N_25, _493, _125, _799);
+src\kernels.cpp:191:9: missed: statement clobbers memory: _91 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.30, &.iend0.31);
+src\kernels.cpp:191:9: missed: statement clobbers memory: __builtin_GOMP_loop_end ();
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _4 = *_3;
+ scalar_type: const float
+src\kernels.cpp:369:28: missed: couldn't vectorize loop
+src\kernels.cpp:369:28: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:373:31: missed: couldn't vectorize loop
+src\kernels.cpp:373:31: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:376:17: missed: statement clobbers memory: __builtin_memset (&D.75531, 0, 32);
+src\kernels.cpp:391:9: missed: couldn't vectorize loop
+src\kernels.cpp:391:9: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:392:38: missed: couldn't vectorize loop
+src\kernels.cpp:392:38: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:395:27: missed: couldn't vectorize loop
+src\kernels.cpp:395:27: missed: not vectorized: multiple nested loops.
+src\kernels.cpp:397:41: missed: couldn't vectorize loop
+src\kernels.cpp:401:48: missed: failed: evolution of base is not affine.
+src\kernels.cpp:394:27: missed: couldn't vectorize loop
+src\kernels.cpp:394:27: missed: not vectorized: latch block not empty.
+src\kernels.cpp:391:9: missed: statement clobbers memory: _22 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_15, 1, 1, &.istart0.84, &.iend0.85);
+src\kernels.cpp:394:48: missed: statement clobbers memory: memset (_80, 0, _71);
+src\kernels.cpp:391:9: missed: statement clobbers memory: _37 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.84, &.iend0.85);
+src\kernels.cpp:391:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:419:33: missed: couldn't vectorize loop
+src\kernels.cpp:419:33: missed: not vectorized: control flow in loop.
+src\kernels.cpp:431:33: missed: couldn't vectorize loop
+src\kernels.cpp:436:24: missed: not vectorized: data ref analysis failed: .MASK_STORE (_39, 32B, _76, k_51);
+src\kernels.cpp:434:27: missed: couldn't vectorize loop
+src\kernels.cpp:435:20: missed: not vectorized: no vectype for stmt: _59 = *_60;
+ scalar_type: const float
+src\kernels.cpp:506:57: missed: couldn't vectorize loop
+src\kernels.cpp:506:9: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:510:27: missed: couldn't vectorize loop
+src\kernels.cpp:510:27: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:515:23: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/avxintrin.h:905:10: missed: not vectorized: no vectype for stmt: _49 = MEM[(__m256_u * {ref-all})_70];
+ scalar_type: __m256_u
+src\kernels.cpp:506:9: missed: statement clobbers memory: _34 = __atomic_load_8 (_31, 0);
+src\kernels.cpp:506:9: missed: statement clobbers memory: _40 = .ATOMIC_COMPARE_EXCHANGE (_31, _3, _38, 8, 0, 0);
+src\kernels.cpp:548:27: missed: couldn't vectorize loop
+src\kernels.cpp:548:27: missed: not vectorized: control flow in loop.
+src\kernels.cpp:551:13: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+src\kernels.cpp:299:24: missed: couldn't vectorize loop
+src\kernels.cpp:299:24: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\kernels.cpp:312:35: missed: couldn't vectorize loop
+src\kernels.cpp:316:64: missed: failed: evolution of base is not affine.
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _112 = acc[j_387];
+ scalar_type: float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _78 = *_77;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _208 = acc[j_546];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _143 = *_142;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _172 = *_171;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _304 = acc[j_276];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _239 = *_238;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _268 = *_267;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _400 = acc[j_263];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _335 = *_334;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _364 = *_363;
+ scalar_type: const float
+src\kernels.cpp:279:23: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:280:9: missed: couldn't vectorize loop
+src\kernels.cpp:282:54: missed: failed: evolution of base is not affine.
+src\kernels.cpp:282:27: missed: couldn't vectorize loop
+src\kernels.cpp:282:42: missed: not vectorized: no vectype for stmt: _465 = acc[j_182];
+ scalar_type: float
+src\kernels.cpp:291:19: missed: couldn't vectorize loop
+src\kernels.cpp:291:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:234:23: missed: couldn't vectorize loop
+src\kernels.cpp:235:40: missed: not vectorized: no vectype for stmt: _431 = *_430;
+ scalar_type: const float
+src\kernels.cpp:290:19: missed: couldn't vectorize loop
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:290:45: missed: statement clobbers memory: row_tile<128> (cp_42, vp_43, len_41, _420, N_44(D), _419);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1090, &acc, _1092);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1047, &acc, _979);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_925, &acc, _927);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1305, &acc, _1293);
+src\kernels.cpp:284:38: missed: statement clobbers memory: __builtin_memcpy (_1046, &acc, _1036);
+src\kernels.cpp:311:50: missed: statement clobbers memory: __builtin_memset (c_46, 0, _473);
+src\kernels.cpp:342:9: missed: couldn't vectorize loop
+src\kernels.cpp:342:9: missed: not vectorized: control flow in loop.
+src\kernels.cpp:343:42: missed: couldn't vectorize loop
+src\kernels.cpp:343:42: missed: not vectorized: control flow in loop.
+src\kernels.cpp:342:9: missed: statement clobbers memory: _13 = __builtin_GOMP_loop_nonmonotonic_dynamic_start (0, nch_7, 1, 1, &.istart0.56, &.iend0.57);
+src\kernels.cpp:343:50: missed: statement clobbers memory: csr_rows (_22, N_11, B_10, C_9, _21, prephitmp_41, tile_8);
+src\kernels.cpp:342:9: missed: statement clobbers memory: _26 = __builtin_GOMP_loop_nonmonotonic_dynamic_next (&.istart0.56, &.iend0.57);
+src\kernels.cpp:342:9: missed: statement clobbers memory: __builtin_GOMP_loop_end_nowait ();
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: unsupported outerloop form.
+src\kernels.cpp:329:15: missed: couldn't vectorize loop
+src\kernels.cpp:329:15: missed: not vectorized: control flow in loop.
+src\kernels.cpp:357:17: missed: statement clobbers memory: csr_rows (pretmp_91, N_9, B_8, C_7, r0_1, r1_2, tile_6);
+src\kernels.cpp:58:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_naiveiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.3, threads.6_15, 0);
+src\kernels.cpp:70:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8gemm_ikjiiiPKfS0_Pfi._omp_fn.0, &.omp_data_o.11, threads.14_15, 0);
+src\kernels.cpp:217:19: missed: couldn't vectorize loop
+src\kernels.cpp:217:19: missed: not vectorized: control flow in loop.
+src\kernels.cpp:188:20: missed: couldn't vectorize loop
+src\kernels.cpp:188:20: missed: not vectorized: control flow in loop.
+src\kernels.cpp:174:15: missed: splitting region at control altering definition _100 = _aligned_malloc (iftmp.45_99, 64);
+src\kernels.h:20:64: missed: statement clobbers memory: _49 = _aligned_malloc (iftmp.45_69, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _124 = operator new (_123);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_125, 0, _147);
+src\kernels.h:20:64: missed: not vectorized: statement can throw an exception: _100 = _aligned_malloc (iftmp.45_99, 64);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb22
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: missed: splitting region at dominance boundary bb18
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:188:20: missed: splitting region at dominance boundary bb35
+src\kernels.cpp:174:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z10gemm_tilediiiPKfS0_Pf12GemmBlockingi._omp_fn.0, &.omp_data_o.29, threads.35_66, 0);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (p_76);
+src\kernels.h:21:44: missed: not vectorized: statement can throw an exception: _aligned_free (_49);
+src\kernels.cpp:191:9: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_144, _149);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb41
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_135, _140);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb42
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb11
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:733:7: missed: splitting region at dominance boundary bb4
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb32
+src\kernels.cpp:178:20: missed: statement clobbers memory: memset (C_53(D), 0, _8);
+src\kernels.cpp:178:20: missed: splitting region at dominance boundary bb33
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.1, &.omp_data_o.55, _36, 0);
+src\kernels.cpp:337:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_csrRK3CSRiPKfPfi5Schedi._omp_fn.0, &.omp_data_o.54, _36, 0);
+src\kernels.cpp:363:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z13spmm_csr_bcolRK3CSRiPKfPfi._omp_fn.0, &.omp_data_o.68, threads.69_13, 0);
+src\kernels.cpp:387:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z8spmm_cscRK3CSCiPKfPfi._omp_fn.0, &.omp_data_o.83, threads.87_28, 0);
+src\kernels.cpp:445:23: missed: couldn't vectorize loop
+src\kernels.cpp:445:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:446:37: missed: couldn't vectorize loop
+src\kernels.cpp:446:93: missed: not vectorized: no vectype for stmt: _9 = *_40;
+ scalar_type: const value_type
+src\kernels.cpp:444:16: missed: statement clobbers memory: memset (out_28(D), 0, _6);
+src\kernels.cpp:483:23: missed: couldn't vectorize loop
+src\kernels.cpp:483:51: missed: not vectorized: no vectype for stmt: _4 = x[i_45];
+ scalar_type: __m256
+src\kernels.cpp:478:26: missed: couldn't vectorize loop
+C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/fmaintrin.h:65:10: missed: not vectorized: unsupported use in stmt.
+src\kernels.cpp:477:23: missed: couldn't vectorize loop
+src\kernels.cpp:477:39: missed: not vectorized: no vectype for stmt: x[i_69] = _35;
+ scalar_type: __m256
+src\kernels.cpp:486:21: missed: not vectorized: volatile type: g_kernel_sink.138_7 ={v} g_kernel_sink;
+src\kernels.cpp:486:19: missed: not vectorized: volatile type: g_kernel_sink ={v} _10;
+src\kernels.cpp:504:17: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z11stream_readPKfyii._omp_fn.0, &.omp_data_o.141, threads.142_10, 0);
+src\kernels.cpp:543:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12stream_triadPfPKfS1_fyii._omp_fn.0, &.omp_data_o.147, threads.148_15, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _81 = operator new (_80);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_20, _82);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _55 = operator new (_86);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: statement clobbers memory: _70 = operator new (_69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_45, 0, _91);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_uninitialized.h:1126:21: missed: statement clobbers memory: __builtin_memmove (_35, _25, _39);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (_25, _78);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1894:24: missed: statement clobbers memory: std::__throw_length_error ("vector::_M_default_append");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:931:11: missed: statement clobbers memory: __builtin_memset (__first_47, 0, _72);
+src\kernels.cpp:458:23: missed: couldn't vectorize loop
+src\kernels.cpp:458:23: missed: not vectorized: control flow in loop.
+src\kernels.cpp:459:37: missed: couldn't vectorize loop
+src\kernels.cpp:459:37: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:454:23: missed: couldn't vectorize loop
+src\kernels.cpp:454:23: missed: not vectorized: number of iterations cannot be computed.
+src\kernels.cpp:453:20: missed: couldn't vectorize loop
+src\kernels.cpp:453:20: missed: possible alias involving gather/scatter between *SR.448_50 and *_52
+src\kernels.cpp:449:15: missed: splitting region at control altering definition _146 = operator new (_133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_3, _5, &D.71510);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_16, _125);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_17, _117);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:147:48: missed: not vectorized: statement can throw an exception: _146 = operator new (_133);
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb23
+src\kernels.cpp:450:11: missed: splitting region at dominance boundary bb30
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:437:23: missed: statement clobbers memory: __builtin_memmove (_146, _81, _133);
+src\kernels.cpp:458:23: missed: splitting region at dominance boundary bb27
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb36
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:386:2: missed: splitting region at dominance boundary bb37
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: statement clobbers memory: operator delete (iftmp.105_104, _133);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/new_allocator.h:168:26: missed: splitting region at dominance boundary bb38
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb39
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb19
+src\kernels.cpp:464:1: missed: splitting region at dominance boundary bb29
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: not vectorized: statement can throw an exception: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb40
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1905:24: missed: splitting region at dominance boundary bb41
+src\kernels.cpp:425:23: missed: couldn't vectorize loop
+src\kernels.cpp:425:50: missed: not vectorized, possible dependence between data-refs *_10 and *_7
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:804:23: missed: statement clobbers memory: std::vector<int>::_M_fill_assign (_1, _3, &D.71465);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.0, &.omp_data_o.93, threads.101_38, 0);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<int>::_M_default_append (_13, _69);
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:1011:21: missed: statement clobbers memory: std::vector<float>::_M_default_append (_18, _61);
+src\kernels.cpp:413:15: missed: statement clobbers memory: __builtin_GOMP_parallel (_Z12dense_to_csriiPKfR3CSRi._omp_fn.1, &.omp_data_o.95, threads.101_38, 0);
+src\kernels.cpp:430:9: missed: not vectorized: vectorization is not profitable.

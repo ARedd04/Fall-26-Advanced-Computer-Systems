@@ -1,0 +1,77 @@
+source: data\raw | date: 2026-12-11T15:29:47.4921254-05:00 | measured core clock at start: 4.0865 GHz (dependent-add calibration on CPU 2) | runs: 1 fresh process(es) per experiment/size; quick mode: True | measured core clock at end: 4.0762 GHz
+[space] n = 1M
+  target 5%: bbloom=6.35 bpe (bbloom-t5, fpr 0.04920); sbloom=6.24 bpe (sbloom-t5, fpr 0.05052); xor=9.84 bpe (xor8, fpr 0.00393); cuckoo=8.42 bpe (cuckoo8, fpr 0.02942)
+  target 1%: bbloom=9.90 bpe (bbloom-t1, fpr 0.01013); sbloom=9.59 bpe (sbloom-t1, fpr 0.00992); xor=9.84 bpe (xor8, fpr 0.00393); cuckoo=12.63 bpe (cuckoo12, fpr 0.00183)
+  target 0.1%: bbloom=15.50 bpe (bbloom-t0.1, fpr 0.00104); sbloom=14.38 bpe (sbloom-t0.1, fpr 0.00103); xor=14.76 bpe (xor12, fpr 0.00025); cuckoo=16.84 bpe (cuckoo16, fpr 0.00012)
+  bbloom-t0.1  bpe  15.50  fpr 0.001043  theory 0.000995  build 55.4 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  bbloom-t1    bpe   9.90  fpr 0.010132  theory 0.009983  build 69.1 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  bbloom-t5    bpe   6.35  fpr 0.049198  theory 0.049124  build 78.9 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  cuckoo12     bpe  12.63  fpr 0.001832  theory 0.001854  build 29.3 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  cuckoo16     bpe  16.84  fpr 0.000119  theory 0.000116  build 29.7 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  cuckoo8      bpe   8.42  fpr 0.029419  theory 0.029421  build 31.3 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  sbloom-t0.1  bpe  14.38  fpr 0.001027  theory 0.001000  build 27.3 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  sbloom-t1    bpe   9.59  fpr 0.009923  theory 0.010039  build 39.2 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  sbloom-t5    bpe   6.24  fpr 0.050521  theory 0.050269  build 60.1 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  xor12        bpe  14.76  fpr 0.000250  theory 0.000244  build 7.1 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  xor16        bpe  19.68  fpr 0.000017  theory 0.000015  build 7.4 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  xor8         bpe   9.84  fpr 0.003927  theory 0.003906  build 7.5 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  false negatives over all space rows: 0
+  blocked-Bloom penalty at 5%: +0.12 bits/entry (+1.8%)
+  blocked-Bloom penalty at 1%: +0.31 bits/entry (+3.3%)
+  blocked-Bloom penalty at 0.1%: +1.12 bits/entry (+7.8%)
+[lookup] median Mops/s at negative share 0% / 50% / 90%, and p50/p99 ns at 50%
+  n=1M   bbloom-t1     86.6 /    87.7 /    85.9 Mops/s   p50   40.1  p99   50.1  p99.9  190.4 ns  batched  11.40 ns/q
+  n=1M   sbloom-t1     82.6 /    63.4 /    51.8 Mops/s   p50   40.1  p99   60.1  p99.9  180.3 ns  batched  15.77 ns/q
+  n=1M   xor8         237.1 /   244.2 /   243.5 Mops/s   p50   40.1  p99   40.1  p99.9  120.2 ns  batched   4.10 ns/q
+  n=1M   cuckoo12     130.5 /   130.6 /   127.8 Mops/s   p50   40.1  p99   50.1  p99.9  180.3 ns  batched   7.66 ns/q
+  timer overhead (empty RDTSC pair) p50 20.0 ns, p99 30.1 ns
+  rows where a positive query was missed (fn_ok=0): 0
+[dynamic] cuckoo, per table size and fingerprint width (median of runs)
+  262.144k slots, 8-bit: @0.50: ins 46.3 M/s, kicks/ins 0.02, del 115.0 M/s | @0.90: ins 20.2 M/s, kicks/ins 3.02, del 62.4 M/s | @0.95: ins 5.3 M/s, kicks/ins 19.71, del 63.5 M/s | first failure at load 0.9634
+  262.144k slots, 12-bit: @0.50: ins 42.2 M/s, kicks/ins 0.02, del 107.0 M/s | @0.90: ins 17.4 M/s, kicks/ins 3.18, del 59.6 M/s | @0.95: ins 4.4 M/s, kicks/ins 20.55, del 61.1 M/s | first failure at load 0.9637
+  262.144k slots, 16-bit: @0.50: ins 42.7 M/s, kicks/ins 0.02, del 105.3 M/s | @0.90: ins 16.6 M/s, kicks/ins 3.17, del 58.2 M/s | @0.95: ins 4.4 M/s, kicks/ins 19.72, del 58.1 M/s | first failure at load 0.9647
+  delete failures (deleting present keys): 0; positives missing in lookups: 0
+[maxload] load at first failure (median), by slots / fp bits / max kicks
+  262.144k slots pow2=1 f= 8 kicks=   50: 0.8952  (0.33 kicks/insert overall)
+  262.144k slots pow2=1 f= 8 kicks=  500: 0.9603  (1.27 kicks/insert overall)
+  262.144k slots pow2=1 f=12 kicks=   50: 0.8806  (0.27 kicks/insert overall)
+  262.144k slots pow2=1 f=12 kicks=  500: 0.9601  (1.24 kicks/insert overall)
+  262.144k slots pow2=1 f=16 kicks=   50: 0.8923  (0.31 kicks/insert overall)
+  262.144k slots pow2=1 f=16 kicks=  500: 0.9650  (1.56 kicks/insert overall)
+[threads] aggregate Mops/s at 1 / 12 / max threads (speedup at 12, at max)
+  n=1M   bbloom-t1      88.0 /      nan /    328.6 (T=4)  speedup nanx @12, 3.73x @4
+  n=1M   xor8          244.2 /      nan /    947.9 (T=4)  speedup nanx @12, 3.88x @4
+[xorbuild] success rate by n and capacity factor
+  n=10k   factor 1.15: success   0.0%  mean retries 11.00
+  n=10k   factor 1.20: success   0.0%  mean retries 11.00
+  n=10k   factor 1.22: success 100.0%  mean retries 2.00
+  n=10k   factor 1.23: success 100.0%  mean retries 0.00
+  n=10k   factor 1.25: success 100.0%  mean retries 0.00
+  n=10k   factor 1.30: success 100.0%  mean retries 0.00
+  n=100k  factor 1.15: success   0.0%  mean retries 11.00
+  n=100k  factor 1.20: success   0.0%  mean retries 11.00
+  n=100k  factor 1.22: success  50.0%  mean retries 10.00
+  n=100k  factor 1.23: success 100.0%  mean retries 0.00
+  n=100k  factor 1.25: success 100.0%  mean retries 0.00
+  n=100k  factor 1.30: success 100.0%  mean retries 0.00
+[pitfalls]
+  overlap bbloom-t1: naive FPR 0.01993 vs true 0.01006 (contamination 0.0101)
+  overlap xor8: naive FPR 0.01395 vs true 0.00394 (contamination 0.0101)
+  bad delete cuckoo16: 99 of 1M bogus deletes 'succeeded', 99 inserted keys lost (0.010%)
+  bad delete cuckoo8: 27441 of 1M bogus deletes 'succeeded', 27046 inserted keys lost (2.705%)
+  duplicates: cuckoo12 accepts 9 copies of one key; xor8 with 0.1% duplicates build_ok=0 (retries 21); with dedup build_ok=1
+  timer: TSC median step 35 ticks = 10.0 ns; empty RDTSC pair p50 20.0 ns; QPC distinct lookup values 48; lookup p50 rdtsc 130.2 / qpc 100.0 ns vs batched 62.0 ns/query
+  hash bbloom-t1/identity/random        build_ok 1  fpr 0.01001  insert_fail 0  fn 0
+  hash bbloom-t1/identity/sequential    build_ok 1  fpr 1.00000  insert_fail 0  fn 0
+  hash bbloom-t1/mix64/random           build_ok 1  fpr 0.01003  insert_fail 0  fn 0
+  hash bbloom-t1/mix64/sequential       build_ok 1  fpr 0.01004  insert_fail 0  fn 0
+  hash cuckoo12/identity/random         build_ok 1  fpr 0.00188  insert_fail 0  fn 0
+  hash cuckoo12/identity/sequential     build_ok 1  fpr 1.00000  insert_fail 999992  fn 0
+  hash cuckoo12/mix64/random            build_ok 1  fpr 0.00184  insert_fail 0  fn 0
+  hash cuckoo12/mix64/sequential        build_ok 1  fpr 0.00185  insert_fail 0  fn 0
+  hash xor8/identity/random             build_ok 1  fpr 0.00396  insert_fail 0  fn 0
+  hash xor8/identity/sequential         build_ok 0  fpr nan  insert_fail 0  fn 0
+  hash xor8/mix64/random                build_ok 1  fpr 0.00399  insert_fail 0  fn 0
+  hash xor8/mix64/sequential            build_ok 1  fpr 0.00390  insert_fail 0  fn 0
+[counters] per lookup (uProf PCM, 50% negatives)
+  n=1M   xor8       ns/lookup   4.32  L1D refills 3.834  L2 misses 2.385  refills from L3/other CCX 2.359  L2 DTLB misses 0.000  IPC 2.23

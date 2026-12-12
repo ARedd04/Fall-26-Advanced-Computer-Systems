@@ -1,0 +1,143 @@
+Project A2 summary (data: data\smoke\raw)
+  date: 2026-12-11T15:33:18.5033379-05:00
+  cpu: AMD Ryzen Threadripper 2920X 12-Core Processor, 12 cores / 24 threads
+  placement: spread (one thread per physical core via SetThreadAffinityMask; 24 = SMT siblings); HIGH priority
+  problem P0: M=1024 K=1024 N=128 fp32
+  runs: 1 fresh processes x 3 trials, batches >= 10 ms; quick=True
+  power plan: Power Scheme GUID: 421aeedd-c60d-4a73-8935-1f2bd679880d  (Ultimate Performance)
+  measured clock at start: 4.0273 GHz
+  measured clock at end: 4.0822 GHz
+
+[correctness]
+  rows: 292; bench rows checked against the double reference: 224; flagged (err_ratio>1 or pin_ok=0): 0
+  max err_ratio (error / fp32 bound gamma_K*sum|a||b|): 0.00672
+  test_scalar.txt: ALL TESTS PASSED (15422 checks)
+  test_simd.txt: ALL TESTS PASSED (15422 checks)
+
+[roofline ceilings, measured in this run]
+  T= 1: peak simd    65.3 GFLOP/s, peak scalar   16.4 GFLOP/s, DRAM read  14.4 GB/s, DRAM triad  15.1 GB/s, L2 read  106.4 GB/s
+  T=12: peak simd   703.1 GFLOP/s, peak scalar  168.0 GFLOP/s, DRAM read  37.9 GB/s, DRAM triad  32.7 GB/s, L2 read  387.9 GB/s
+  SMT (24 threads) peak simd: 745.8 GFLOP/s
+  ridge point T=1: 4.54 FLOP/byte (simd peak / DRAM read)
+  ridge point T=12: 18.54 FLOP/byte (simd peak / DRAM read)
+
+[1. single-thread baseline, useful GFLOP/s: scalar build -> simd build (SIMD-only speedup)]
+  dense_naive                     2.65 ->    2.70  (1.02x)
+  dense_ikj                       4.85 ->   15.21  (3.14x)
+  dense_tiled                     9.43 ->   50.95  (5.40x)
+  csr tile64 d=1%                 7.11 ->   24.90  (3.50x)
+  csr untiled d=1%                3.14 ->   14.96  (4.77x)
+  csc d=1%                        4.10 ->   13.28  (3.24x)
+  csr, B col-major d=1%           2.80 ->    2.02  (0.72x)
+  csr tile64 d=10%                5.11 ->   23.60  (4.62x)
+  csr untiled d=10%               3.29 ->   16.45  (5.00x)
+  csc d=10%                       4.29 ->   14.86  (3.46x)
+  csr, B col-major d=10%          2.84 ->    3.96  (1.39x)
+
+[2. speedup over scalar 1-thread: SIMD-only (simd,1T) / MT-only (scalar,12T) / combined (simd,12T)]
+  dense_tiled              SIMD-only  5.48x  MT-only  7.55x  combined  17.91x  (product of parts  41.39x; simd 1T 51.8, simd 12T 169.4 GFLOP/s)
+  csr uniform d=1%         SIMD-only  3.52x  MT-only  2.61x  combined   3.92x  (product of parts   9.20x; simd 1T 26.4, simd 12T 29.3 GFLOP/s)
+  csr uniform d=10%        SIMD-only  4.68x  MT-only  7.67x  combined  24.77x  (product of parts  35.95x; simd 1T 24.3, simd 12T 128.6 GFLOP/s)
+
+[7. load balance: simd build, csr d=1%, GFLOP/s at 12 threads by schedule]
+  powerlaw         static      27.3 GFLOP/s
+  powerlaw         dynamic     26.7 GFLOP/s
+  powerlaw         nnzbal      28.7 GFLOP/s
+  powerlaw_sorted  static      19.7 GFLOP/s
+  powerlaw_sorted  dynamic     25.9 GFLOP/s
+  powerlaw_sorted  nnzbal      28.4 GFLOP/s
+
+[3. break-even density (CSR SpMM time = dense tiled GEMM time), P0 = (1024, 1024, 128)]
+  simd   T= 1 uniform          crossover 49.9% (between 19.9% and 49.9%)
+  simd   T= 1 powerlaw_sorted  crossover 49.7% (between 20% and 50%)
+  simd   T=12 uniform          crossover sparse faster at every density tested (<= 100%)
+  simd   T=12 powerlaw_sorted  crossover sparse faster at every density tested (<= 100%)
+  scalar T= 1 uniform          crossover 72.4% (between 49.9% and 100%)
+  scalar T= 1 powerlaw_sorted  crossover 78% (between 50% and 100%)
+  scalar T=12 uniform          crossover sparse faster at every density tested (<= 100%)
+  scalar T=12 powerlaw_sorted  crossover 98% (between 50% and 100%)
+  rate model simd T=1: dense 53.3 GFLOP/s; CSR uniform useful GFLOP/s by density: 0.1%:10.7, 1%:18.4, 5%:22.5, 20%:25.2, 50%:26.6, 100%:26.5
+  rate model simd T=12: dense 172.0 GFLOP/s; CSR uniform useful GFLOP/s by density: 0.1%:2.6, 1%:25.2, 5%:88.4, 20%:148.4, 50%:204.1, 100%:195.9
+
+[4. working-set sweep (simd build): useful GFLOP/s by working set (A + B + C bytes)]
+  T= 1 csr uniform : M=K=256:17.0, M=K=2048:26.9, M=K=8192:20.3
+  T= 1 csr banded  : M=K=256:20.8, M=K=2048:35.8, M=K=8192:27.0
+  T= 1 dense tiled : M=K=256:28.9, M=K=1024:53.1
+  T=12 csr uniform : M=K=256:1.9, M=K=2048:78.1, M=K=8192:171.9
+  T=12 csr banded  : M=K=256:2.6, M=K=2048:78.3, M=K=8192:235.7
+  T=12 dense tiled : M=K=256:31.6, M=K=1024:194.1
+
+[5. roofline points (simd build): AI_min = FLOPs / compulsory bytes (each of A, B, C moved once); AI_noreuse = B row re-read for every nonzero]
+  T= 1 dense tiled                AI_min    51.20                     achieved    53.3 GFLOP/s =  81.7% of DRAM roof at AI_min (implied traffic at AI_min    1.0 GB/s; >100% = data served from cache)
+  T= 1 csr uniform 0.1%           AI_min     0.25  AI_noreuse 0.247  achieved    10.7 GFLOP/s = 301.9% of DRAM roof at AI_min (implied traffic at AI_min   43.4 GB/s; >100% = data served from cache)
+  T= 1 csr uniform 1%             AI_min     2.37  AI_noreuse 0.449  achieved    18.4 GFLOP/s =  53.9% of DRAM roof at AI_min (implied traffic at AI_min    7.8 GB/s; >100% = data served from cache)
+  T= 1 csr uniform 50%            AI_min    25.57  AI_noreuse 0.491  achieved    26.6 GFLOP/s =  40.8% of DRAM roof at AI_min (implied traffic at AI_min    1.0 GB/s; >100% = data served from cache)
+  T= 1 csr uniform 100%           AI_min    28.43  AI_noreuse 0.492  achieved    26.5 GFLOP/s =  40.6% of DRAM roof at AI_min (implied traffic at AI_min    0.9 GB/s; >100% = data served from cache)
+  T= 1 csr powerlaw_sorted 0.1%   AI_min     0.25  AI_noreuse 0.249  achieved     6.8 GFLOP/s = 188.3% of DRAM roof at AI_min (implied traffic at AI_min   27.1 GB/s; >100% = data served from cache)
+  T= 1 csr powerlaw_sorted 1%     AI_min     2.36  AI_noreuse 0.449  achieved    23.2 GFLOP/s =  68.5% of DRAM roof at AI_min (implied traffic at AI_min    9.9 GB/s; >100% = data served from cache)
+  T= 1 csr powerlaw_sorted 50%    AI_min    25.58  AI_noreuse 0.491  achieved    26.5 GFLOP/s =  40.6% of DRAM roof at AI_min (implied traffic at AI_min    1.0 GB/s; >100% = data served from cache)
+  T= 1 csr powerlaw_sorted 100%   AI_min    28.43  AI_noreuse 0.492  achieved    26.6 GFLOP/s =  40.7% of DRAM roof at AI_min (implied traffic at AI_min    0.9 GB/s; >100% = data served from cache)
+  T=12 dense tiled                AI_min    51.20                     achieved   172.0 GFLOP/s =  24.5% of DRAM roof at AI_min (implied traffic at AI_min    3.4 GB/s; >100% = data served from cache)
+  T=12 csr uniform 0.1%           AI_min     0.25  AI_noreuse 0.247  achieved     2.6 GFLOP/s =  27.8% of DRAM roof at AI_min (implied traffic at AI_min   10.5 GB/s; >100% = data served from cache)
+  T=12 csr uniform 1%             AI_min     2.37  AI_noreuse 0.449  achieved    25.2 GFLOP/s =  28.1% of DRAM roof at AI_min (implied traffic at AI_min   10.6 GB/s; >100% = data served from cache)
+  T=12 csr uniform 50%            AI_min    25.57  AI_noreuse 0.491  achieved   204.1 GFLOP/s =  29.0% of DRAM roof at AI_min (implied traffic at AI_min    8.0 GB/s; >100% = data served from cache)
+  T=12 csr uniform 100%           AI_min    28.43  AI_noreuse 0.492  achieved   195.9 GFLOP/s =  27.9% of DRAM roof at AI_min (implied traffic at AI_min    6.9 GB/s; >100% = data served from cache)
+  T=12 csr powerlaw_sorted 0.1%   AI_min     0.25  AI_noreuse 0.249  achieved     3.1 GFLOP/s =  32.6% of DRAM roof at AI_min (implied traffic at AI_min   12.4 GB/s; >100% = data served from cache)
+  T=12 csr powerlaw_sorted 1%     AI_min     2.36  AI_noreuse 0.449  achieved    24.6 GFLOP/s =  27.5% of DRAM roof at AI_min (implied traffic at AI_min   10.4 GB/s; >100% = data served from cache)
+  T=12 csr powerlaw_sorted 50%    AI_min    25.58  AI_noreuse 0.491  achieved   198.8 GFLOP/s =  28.3% of DRAM roof at AI_min (implied traffic at AI_min    7.8 GB/s; >100% = data served from cache)
+  T=12 csr powerlaw_sorted 100%   AI_min    28.43  AI_noreuse 0.492  achieved   194.0 GFLOP/s =  27.6% of DRAM roof at AI_min (implied traffic at AI_min    6.8 GB/s; >100% = data served from cache)
+
+[6. layout / tiling (P0)]
+  csr tile sweep simd T=1 d=1%: 0:15.0, 8:17.5, 16:24.3, 32:26.8, 64:25.5, 128:20.6  -> best tile 32
+  csr tile sweep simd T=12 d=1%: 0:26.6, 8:26.6, 16:29.3, 32:31.5, 64:24.5, 128:25.3  -> best tile 32
+  csr tile sweep simd T=1 d=10%: 0:16.5, 8:13.7, 16:19.0, 32:21.4, 64:17.2, 128:23.9  -> best tile 128
+  csr tile sweep simd T=12 d=10%: 0:84.1, 8:87.9, 16:102.9, 32:119.6, 64:132.6, 128:120.9  -> best tile 64
+  csr tile sweep scalar T=1 d=1%: 0:3.2, 8:8.0, 64:7.3  -> best tile 8
+  csr tile sweep scalar T=1 d=10%: 0:3.3, 8:5.5, 64:5.2  -> best tile 8
+  csr_bcol T= 1 d=1%   :     2.1 GFLOP/s = 0.08x CSR(B row-major)
+  csc      T= 1 d=1%   :    13.3 GFLOP/s = 0.52x CSR(B row-major)
+  csr_bcol T=12 d=1%   :     9.9 GFLOP/s = 0.40x CSR(B row-major)
+  csc      T=12 d=1%   :     5.5 GFLOP/s = 0.23x CSR(B row-major)
+  csr_bcol T= 1 d=10%  :     4.0 GFLOP/s = 0.23x CSR(B row-major)
+  csc      T= 1 d=10%  :    15.1 GFLOP/s = 0.87x CSR(B row-major)
+  csr_bcol T=12 d=10%  :    25.7 GFLOP/s = 0.19x CSR(B row-major)
+  csc      T=12 d=10%  :    10.6 GFLOP/s = 0.08x CSR(B row-major)
+  dense T= 1: ikj:15.5, 480:256:4096:51.3, 48:2048:4096:54.4, 48:256:4096:50.5, 48:64:4096:54.1, 6:16:16:22.6, 96:256:4096:52.4
+  dense T=12: ikj:111.8, 480:256:4096:58.8, 48:2048:4096:158.7, 48:256:4096:168.2, 48:64:4096:87.5, 6:16:16:3.2, 96:256:4096:131.7
+
+[8. conversion cost (uniform, P0) and amortization: n* = t_convert / (t_dense - t_csr)]
+  T= 1 d=0.1%   convert    0.631 ms, dense    5.037 ms, csr    0.024 ms -> break-even after   0.13 multiplies (conversion = 25.8 sparse multiplies)
+  T= 1 d=1%     convert    0.719 ms, dense    5.037 ms, csr    0.147 ms -> break-even after   0.15 multiplies (conversion = 4.9 sparse multiplies)
+  T= 1 d=5%     convert    1.055 ms, dense    5.037 ms, csr    0.592 ms -> break-even after   0.24 multiplies (conversion = 1.8 sparse multiplies)
+  T= 1 d=20%    convert    2.355 ms, dense    5.037 ms, csr    2.122 ms -> break-even after   0.81 multiplies (conversion = 1.1 sparse multiplies)
+  T= 1 d=50%    convert    4.921 ms; CSR not faster than dense -> never amortized
+  T= 1 d=100%   convert    1.113 ms; CSR not faster than dense -> never amortized
+  T=12 d=0.1%   convert    0.238 ms, dense    1.561 ms, csr    0.101 ms -> break-even after   0.16 multiplies (conversion = 2.4 sparse multiplies)
+  T=12 d=1%     convert    0.244 ms, dense    1.561 ms, csr    0.107 ms -> break-even after   0.17 multiplies (conversion = 2.3 sparse multiplies)
+  T=12 d=5%     convert    0.275 ms, dense    1.561 ms, csr    0.151 ms -> break-even after   0.20 multiplies (conversion = 1.8 sparse multiplies)
+  T=12 d=20%    convert    0.365 ms, dense    1.561 ms, csr    0.361 ms -> break-even after   0.30 multiplies (conversion = 1.0 sparse multiplies)
+  T=12 d=50%    convert    0.606 ms, dense    1.561 ms, csr    0.657 ms -> break-even after   0.67 multiplies (conversion = 0.9 sparse multiplies)
+  T=12 d=100%   convert    0.327 ms, dense    1.561 ms, csr    1.370 ms -> break-even after   1.71 multiplies (conversion = 0.2 sparse multiplies)
+
+[9. shapes (simd build): useful GFLOP/s]
+  N sweep csr         T= 1: N=1:0.7, N=64:24.5, N=256:28.4
+  N sweep dense_tiled T= 1: N=1:2.4, N=64:50.1, N=256:54.3
+  N sweep csr         T=12: N=1:0.2, N=64:12.4, N=256:42.5
+  N sweep dense_tiled T=12: N=1:2.2, N=64:90.2, N=256:215.4
+  rect M=256 K=4096 N=128 csr         d=1%    T= 1:    24.2 GFLOP/s useful,    0.112 ms
+  rect M=256 K=4096 N=128 csr         d=1%    T=12:    31.2 GFLOP/s useful,    0.087 ms
+  rect M=256 K=4096 N=128 csr         d=10%   T= 1:    23.2 GFLOP/s useful,    1.157 ms
+  rect M=256 K=4096 N=128 csr         d=10%   T=12:   112.1 GFLOP/s useful,    0.240 ms
+  rect M=256 K=4096 N=128 dense_tiled d=1%    T= 1:    47.5 GFLOP/s useful,    5.655 ms
+  rect M=256 K=4096 N=128 dense_tiled d=1%    T=12:    61.3 GFLOP/s useful,    4.377 ms
+  rect M=256 K=4096 N=128 dense_tiled d=10%   T= 1:    46.8 GFLOP/s useful,    5.736 ms
+  rect M=256 K=4096 N=128 dense_tiled d=10%   T=12:    61.0 GFLOP/s useful,    4.398 ms
+  rect M=4096 K=256 N=128 csr         d=1%    T= 1:    22.1 GFLOP/s useful,    0.122 ms
+  rect M=4096 K=256 N=128 csr         d=1%    T=12:    23.5 GFLOP/s useful,    0.115 ms
+  rect M=4096 K=256 N=128 csr         d=10%   T= 1:    30.6 GFLOP/s useful,    0.869 ms
+  rect M=4096 K=256 N=128 csr         d=10%   T=12:   123.0 GFLOP/s useful,    0.217 ms
+  rect M=4096 K=256 N=128 dense_tiled d=1%    T= 1:    51.6 GFLOP/s useful,    5.201 ms
+  rect M=4096 K=256 N=128 dense_tiled d=1%    T=12:   207.7 GFLOP/s useful,    1.292 ms
+  rect M=4096 K=256 N=128 dense_tiled d=10%   T= 1:    41.3 GFLOP/s useful,    6.493 ms
+  rect M=4096 K=256 N=128 dense_tiled d=10%   T=12:   211.7 GFLOP/s useful,    1.268 ms
+

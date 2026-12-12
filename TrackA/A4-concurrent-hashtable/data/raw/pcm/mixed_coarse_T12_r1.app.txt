@@ -1,0 +1,3 @@
+READY
+exp,tag,run,strategy,lock,stripes,pad,sizectr,stripe_bytes,buckets,workload,dist,theta,keys,threads,placement,smt,ccx_used,cpus,trials,ms,mops,mops_min,mops_max,ops_total,succ_rate,fair_min_max,lat_p50_ns,lat_p95_ns,lat_p99_ns,lat_p999_ns,lat_samples,prefill,final_size,check,tsc_ghz,sink
+counters,mixed_coarse_T12,1,coarse,srw,1,64,stripe,64,1048576,mixed,uniform,0,1000000,12,compact,0,4,0;2;4;6;8;10;12;14;16;18;20;22,1,9000,2.7739,2.7739,2.7739,24965952,0.4978,0.741,801.5,27902.3,71624.2,317905.5,402228,500000,500031,ok,3.4934,0

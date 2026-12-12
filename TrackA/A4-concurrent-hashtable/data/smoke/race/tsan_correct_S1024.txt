@@ -1,0 +1,7 @@
+stress: threads=4 ops/thread=20000 seed=12345  (srw lock = srw(shared_mutex fallback))
+PASS    striped-srw-S1024        seq       T=4  ops=40000       0.05 s  
+PASS    striped-srw-S1024        disjoint  T=4  ops=80000       0.13 s  
+PASS    striped-srw-S1024        hot       T=4  ops=80000       0.09 s  
+PASS    striped-srw-S1024        race      T=4  ops=102400      0.32 s  200 rounds
+PASS    striped-srw-S1024        snapshot  T=4  ops=60000       0.31 s  135 concurrent snapshots
+summary: 5 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected

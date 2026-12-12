@@ -1,0 +1,2 @@
+READY
+RESULT,filter,bbloom-t1,n,1000000,neg_share,50,bits_per_entry,9.9000,ns_per_query,10.8398,queries_total,645922816

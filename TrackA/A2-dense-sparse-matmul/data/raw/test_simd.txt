@@ -1,0 +1,9 @@
+build: simd(avx2+fma), micro-kernel 6x16, threads tested 1,3,12
+pinning: 12 threads -> 0 6 12 18 2 8 14 20 4 10 16 22
+density check uniform         target 0.050 actual 0.0499
+density check banded          target 0.050 actual 0.0498
+density check block           target 0.050 actual 0.0505
+density check powerlaw        target 0.050 actual 0.0500
+density check powerlaw_sorted target 0.050 actual 0.0500
+real-valued cases: 153, max error / fp32 bound: 0.993 (must be <= 1)
+ALL TESTS PASSED (51912 checks)

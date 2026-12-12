@@ -1,0 +1,480 @@
+src\kernels.cpp:63:31: optimized: loop vectorized using 8 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:376:17: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:377:47: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:523:18: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:547:42: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:547:42: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:191:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:391:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:542:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:115:13: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:450:11: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:63:31: optimized: loop vectorized using 8 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:376:17: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:377:47: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:523:18: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:547:42: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:547:42: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:191:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:391:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:542:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:115:13: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:450:11: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:63:31: optimized: loop vectorized using 8 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:376:17: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:377:47: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:524:18: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:550:46: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:550:46: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:191:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:391:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:544:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:115:13: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:450:11: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:63:31: optimized: loop vectorized using 8 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:376:17: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:377:47: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:524:18: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:550:46: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:550:46: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:191:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:391:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:544:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:115:13: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:450:11: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:63:31: optimized: loop vectorized using 8 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:79:41: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:146:31: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:89:27: optimized:  loop versioned for vectorization because of possible aliasing
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:90:48: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:376:17: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:377:47: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:401:45: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:422:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:524:18: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:550:46: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:550:46: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:316:49: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 32 byte vectors
+src\kernels.cpp:282:27: optimized: loop vectorized using 16 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:59:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:71:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:395:25: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:191:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:342:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:365:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:391:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:544:9: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_algobase.h:930:22: optimized: loop vectorized using 16 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/stl_vector.h:115:13: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+C:/msys64/ucrt64/include/c++/13.1.0/bits/vector.tcc:705:31: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:450:11: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors
+src\kernels.cpp:430:9: optimized: basic block part vectorized using 32 byte vectors

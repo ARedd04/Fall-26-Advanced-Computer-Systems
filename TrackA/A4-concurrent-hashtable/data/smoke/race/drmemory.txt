@@ -1,0 +1,339 @@
+~~Dr.M~~ Dr. Memory version 2.6.0
+~~Dr.M~~ Running "bin\stress.exe --threads 4 --ops 5000 --no-bugs --only striped-srw-S16"
+~~Dr.M~~ System call information is missing for this operating system: WinVer=105;Rel=2009;Build=19045;Edition=Core. Restarting to trigger auto-generation of system call information. Re-run with -ignore_kernel to attempt to continue instead.
+WARNING: System call information is missing for this operating system version. Attempting to auto-generate system call information...
+drsys_find_sysnum_libs: C:\WINDOWS\system32\ntdll.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\kernelbase.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\kernel32.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\gdi32.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\imm32.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\user32.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\win32u.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\ntdll.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\kernelbase.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\kernel32.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\gdi32.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\imm32.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\user32.dll is readable
+drsys_find_sysnum_libs: C:\WINDOWS\system32\win32u.dll is readable
+Symbol cache directory is "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache"
+Fetching symbols for "C:\WINDOWS\system32\ntdll.dll", attempt #0
+	Successfully fetched or found symbols at "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\symbols\ntdll.pdb\180BF1B90AA75697D0EFEA5E5630AC7E1\ntdll.pdb"
+Fetching symbols for "C:\WINDOWS\system32\kernelbase.dll", attempt #0
+	Successfully fetched or found symbols at "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\symbols\kernelbase.pdb\53B51385668728BA4297C9C78EEC92DD1\kernelbase.pdb"
+Fetching symbols for "C:\WINDOWS\system32\kernel32.dll", attempt #0
+	Successfully fetched or found symbols at "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\symbols\kernel32.pdb\E02F64ED8DA50EC6E7691C0AC0BC25781\kernel32.pdb"
+Fetching symbols for "C:\WINDOWS\system32\gdi32.dll", attempt #0
+	Successfully fetched or found symbols at "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\symbols\gdi32.pdb\B1B36EED1F78E369B1162B0B28CF38C51\gdi32.pdb"
+Fetching symbols for "C:\WINDOWS\system32\imm32.dll", attempt #0
+	Successfully fetched or found symbols at "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\symbols\imm32.pdb\B8715F28AF2DFE5549BFEBD75D06A2161\imm32.pdb"
+Fetching symbols for "C:\WINDOWS\system32\user32.dll", attempt #0
+	Successfully fetched or found symbols at "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\symbols\user32.pdb\F22CF1ECA5AD6A4F96F1B159F775795A1\user32.pdb"
+Fetching symbols for "C:\WINDOWS\system32\win32u.dll", attempt #0
+	Successfully fetched or found symbols at "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\symbols\win32u.pdb\48A53A638B50ADFA4C1794AE2056430F1\win32u.pdb"
+Searching for system calls in "C:\WINDOWS\system32\ntdll.dll"
+	Found 474 system calls (0 usercalls) in "C:\WINDOWS\system32\ntdll.dll"
+Searching for system calls in "C:\WINDOWS\system32\kernelbase.dll"
+	Found 0 system calls (0 usercalls) in "C:\WINDOWS\system32\kernelbase.dll"
+Searching for system calls in "C:\WINDOWS\system32\kernel32.dll"
+	Found 0 system calls (0 usercalls) in "C:\WINDOWS\system32\kernel32.dll"
+Searching for system calls in "C:\WINDOWS\system32\gdi32.dll"
+	Found 0 system calls (0 usercalls) in "C:\WINDOWS\system32\gdi32.dll"
+Searching for system calls in "C:\WINDOWS\system32\imm32.dll"
+	Found 0 system calls (0 usercalls) in "C:\WINDOWS\system32\imm32.dll"
+Searching for system calls in "C:\WINDOWS\system32\user32.dll"
+	Found 80 system calls (86 usercalls) in "C:\WINDOWS\system32\user32.dll"
+Searching for system calls in "C:\WINDOWS\system32\win32u.dll"
+	Found 1318 system calls (0 usercalls) in "C:\WINDOWS\system32\win32u.dll"
+Writing to "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\syscalls_x64.txt"
+Successfully wrote "C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\syscalls_x64.txt"
+~~Dr.M~~ Auto-generation succeeded.  Re-launching the application.
+~~Dr.M~~ Dr. Memory version 2.6.0
+~~Dr.M~~ Running "bin\stress.exe --threads 4 --ops 5000 --no-bugs --only striped-srw-S16"
+~~Dr.M~~ Using system call file C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\syscalls_x64.txt
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNADDRESSABLE ACCESS beyond top of stack: reading 0x000000d0b6fff800-0x000000d0b6fff808 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 _pei386_runtime_relocator
+~~Dr.M~~ # 2 __tmainCRTStartup
+~~Dr.M~~ # 3 .l_start  
+~~Dr.M~~ # 4 KERNEL32.dll!BaseThreadInitThunk
+~~Dr.M~~ Note: @0:00:00.595 in thread 26888
+~~Dr.M~~ Note: 0x000000d0b6fff800 refers to 776 byte(s) beyond the top of the stack 0x000000d0b6fffb08
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNADDRESSABLE ACCESS beyond top of stack: reading 0x000000d0b6fff680-0x000000d0b6fff688 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 main      
+~~Dr.M~~ Note: @0:00:01.529 in thread 26888
+~~Dr.M~~ Note: 0x000000d0b6fff680 refers to 8 byte(s) beyond the top of the stack 0x000000d0b6fff688
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+~~Dr.M~~ 
+~~Dr.M~~ Error #3: UNADDRESSABLE ACCESS beyond top of stack: reading 0x000000d0b6fff680-0x000000d0b6fff688 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 main      
+~~Dr.M~~ Note: @0:00:01.536 in thread 26888
+~~Dr.M~~ Note: 0x000000d0b6fff680 refers to 8 byte(s) beyond the top of the stack 0x000000d0b6fff688
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+~~Dr.M~~ 
+~~Dr.M~~ Error #4: UNADDRESSABLE ACCESS beyond top of stack: reading 0x000000d0b6fff4a0-0x000000d0b6fff4a8 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:02.303 in thread 26888
+~~Dr.M~~ Note: 0x000000d0b6fff4a0 refers to 8 byte(s) beyond the top of the stack 0x000000d0b6fff4a8
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+stress: threads=4 ops/thread=5000 seed=12345  (srw lock = srw)
+PASS    striped-srw-S16          seq       T=4  ops=10000       0.73 s  
+~~Dr.M~~ 
+~~Dr.M~~ Error #5: UNADDRESSABLE ACCESS beyond top of stack: reading 0x000000d0b6fff4a0-0x000000d0b6fff4a8 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:02.977 in thread 26888
+~~Dr.M~~ Note: 0x000000d0b6fff4a0 refers to 8 byte(s) beyond the top of the stack 0x000000d0b6fff4a8
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+PASS    striped-srw-S16          disjoint  T=4  ops=20000       0.62 s  
+~~Dr.M~~ 
+~~Dr.M~~ Error #6: UNADDRESSABLE ACCESS beyond top of stack: reading 0x000000d0b6fff4a0-0x000000d0b6fff4a8 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:03.427 in thread 26888
+~~Dr.M~~ Note: 0x000000d0b6fff4a0 refers to 8 byte(s) beyond the top of the stack 0x000000d0b6fff4a8
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+PASS    striped-srw-S16          hot       T=4  ops=20000       0.44 s  
+~~Dr.M~~ 
+~~Dr.M~~ Error #7: UNADDRESSABLE ACCESS beyond top of stack: reading 0x000000d0b6fff4a0-0x000000d0b6fff4a8 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:03.962 in thread 26888
+~~Dr.M~~ Note: 0x000000d0b6fff4a0 refers to 8 byte(s) beyond the top of the stack 0x000000d0b6fff4a8
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+PASS    striped-srw-S16          race      T=4  ops=25600       0.53 s  50 rounds
+~~Dr.M~~ 
+~~Dr.M~~ Error #8: UNADDRESSABLE ACCESS beyond top of stack: reading 0x000000d0b6fff4a0-0x000000d0b6fff4a8 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:05.471 in thread 26888
+~~Dr.M~~ Note: 0x000000d0b6fff4a0 refers to 8 byte(s) beyond the top of the stack 0x000000d0b6fff4a8
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+PASS    striped-srw-S16          snapshot  T=4  ops=15000       1.50 s  186 concurrent snapshots
+~~Dr.M~~ 
+~~Dr.M~~ Error #9: UNADDRESSABLE ACCESS beyond top of stack: reading 0x000000d0b6fff680-0x000000d0b6fff688 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 main      
+~~Dr.M~~ Note: @0:00:05.482 in thread 26888
+~~Dr.M~~ Note: 0x000000d0b6fff680 refers to 8 byte(s) beyond the top of the stack 0x000000d0b6fff688
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+summary: 5 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       9 unique,    32 total unaddressable access(es)
+~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total GDI usage error(s)
+~~Dr.M~~       0 unique,     0 total handle leak(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ ERRORS IGNORED:
+~~Dr.M~~       8 potential error(s) (suspected false positives)
+~~Dr.M~~          (details: C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\DrMemory-stress.exe.28360.000\potential_errors.txt)
+~~Dr.M~~       1 potential leak(s) (suspected false positives)
+~~Dr.M~~          (details: C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\DrMemory-stress.exe.28360.000\potential_errors.txt)
+~~Dr.M~~      58 unique,    76 total, 115802 byte(s) of still-reachable allocation(s)
+~~Dr.M~~          (re-run with "-show_reachable" for details)
+~~Dr.M~~ Details: C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\DrMemory-stress.exe.28360.000\results.txt
+~~Dr.M~~ Fetching 1 symbol files...
+~~Dr.M~~ [1/1] Fetching symbols for C:\Windows\System32\msvcrt.dll
+WARNING: drfront_sym_exit failed 6
+~~Dr.M~~ Fetched 0 symbol files successfully
+~~Dr.M~~ Dr. Memory version 2.6.0
+~~Dr.M~~ Running "bin\stress.exe --threads 4 --ops 5000 --no-bugs --only rw-srw-S16"
+~~Dr.M~~ Using system call file C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\symcache\syscalls_x64.txt
+~~Dr.M~~ 
+~~Dr.M~~ Error #1: UNADDRESSABLE ACCESS beyond top of stack: reading 0x00000049387ff760-0x00000049387ff768 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 _pei386_runtime_relocator
+~~Dr.M~~ # 2 __tmainCRTStartup
+~~Dr.M~~ # 3 .l_start  
+~~Dr.M~~ # 4 KERNEL32.dll!BaseThreadInitThunk
+~~Dr.M~~ Note: @0:00:00.158 in thread 25624
+~~Dr.M~~ Note: 0x00000049387ff760 refers to 776 byte(s) beyond the top of the stack 0x00000049387ffa68
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+~~Dr.M~~ 
+~~Dr.M~~ Error #2: UNADDRESSABLE ACCESS beyond top of stack: reading 0x00000049387ff5e0-0x00000049387ff5e8 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 main      
+~~Dr.M~~ Note: @0:00:01.023 in thread 25624
+~~Dr.M~~ Note: 0x00000049387ff5e0 refers to 8 byte(s) beyond the top of the stack 0x00000049387ff5e8
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+~~Dr.M~~ 
+~~Dr.M~~ Error #3: UNADDRESSABLE ACCESS beyond top of stack: reading 0x00000049387ff5e0-0x00000049387ff5e8 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 main      
+~~Dr.M~~ Note: @0:00:01.030 in thread 25624
+~~Dr.M~~ Note: 0x00000049387ff5e0 refers to 8 byte(s) beyond the top of the stack 0x00000049387ff5e8
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+~~Dr.M~~ 
+~~Dr.M~~ Error #4: UNADDRESSABLE ACCESS beyond top of stack: reading 0x00000049387ff400-0x00000049387ff408 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:01.784 in thread 25624
+~~Dr.M~~ Note: 0x00000049387ff400 refers to 8 byte(s) beyond the top of the stack 0x00000049387ff408
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+stress: threads=4 ops/thread=5000 seed=12345  (srw lock = srw)
+PASS    rw-srw-S16               seq       T=4  ops=10000       0.72 s  
+~~Dr.M~~ 
+~~Dr.M~~ Error #5: UNADDRESSABLE ACCESS beyond top of stack: reading 0x00000049387ff400-0x00000049387ff408 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:02.380 in thread 25624
+~~Dr.M~~ Note: 0x00000049387ff400 refers to 8 byte(s) beyond the top of the stack 0x00000049387ff408
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+PASS    rw-srw-S16               disjoint  T=4  ops=20000       0.54 s  
+~~Dr.M~~ 
+~~Dr.M~~ Error #6: UNADDRESSABLE ACCESS beyond top of stack: reading 0x00000049387ff400-0x00000049387ff408 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:02.740 in thread 25624
+~~Dr.M~~ Note: 0x00000049387ff400 refers to 8 byte(s) beyond the top of the stack 0x00000049387ff408
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+PASS    rw-srw-S16               hot       T=4  ops=20000       0.35 s  
+~~Dr.M~~ 
+~~Dr.M~~ Error #7: UNADDRESSABLE ACCESS beyond top of stack: reading 0x00000049387ff400-0x00000049387ff408 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:03.221 in thread 25624
+~~Dr.M~~ Note: 0x00000049387ff400 refers to 8 byte(s) beyond the top of the stack 0x00000049387ff408
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+PASS    rw-srw-S16               race      T=4  ops=25600       0.48 s  50 rounds
+~~Dr.M~~ 
+~~Dr.M~~ Error #8: UNADDRESSABLE ACCESS beyond top of stack: reading 0x00000049387ff400-0x00000049387ff408 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 (anonymous namespace)::report
+~~Dr.M~~ # 6 (anonymous namespace)::run_one<>
+~~Dr.M~~ # 7 (anonymous namespace)::suite<>
+~~Dr.M~~ # 8 main      
+~~Dr.M~~ Note: @0:00:04.395 in thread 25624
+~~Dr.M~~ Note: 0x00000049387ff400 refers to 8 byte(s) beyond the top of the stack 0x00000049387ff408
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+PASS    rw-srw-S16               snapshot  T=4  ops=15000       1.17 s  155 concurrent snapshots
+~~Dr.M~~ 
+~~Dr.M~~ Error #9: UNADDRESSABLE ACCESS beyond top of stack: reading 0x00000049387ff5e0-0x00000049387ff5e8 8 byte(s)
+~~Dr.M~~ # 0 .text     
+~~Dr.M~~ # 1 __pformat_int.isra.0
+~~Dr.M~~ # 2 __mingw_pformat
+~~Dr.M~~ # 3 __mingw_vfprintf
+~~Dr.M~~ # 4 printf    
+~~Dr.M~~ # 5 main      
+~~Dr.M~~ Note: @0:00:04.404 in thread 25624
+~~Dr.M~~ Note: 0x00000049387ff5e0 refers to 8 byte(s) beyond the top of the stack 0x00000049387ff5e8
+~~Dr.M~~ Note: instruction: or     $0x0000000000000000 (%rcx) -> (%rcx)
+summary: 5 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected
+~~Dr.M~~ 
+~~Dr.M~~ ERRORS FOUND:
+~~Dr.M~~       9 unique,    32 total unaddressable access(es)
+~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+~~Dr.M~~       0 unique,     0 total GDI usage error(s)
+~~Dr.M~~       0 unique,     0 total handle leak(s)
+~~Dr.M~~       0 unique,     0 total warning(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+~~Dr.M~~ ERRORS IGNORED:
+~~Dr.M~~       8 potential error(s) (suspected false positives)
+~~Dr.M~~          (details: C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\DrMemory-stress.exe.14708.000\potential_errors.txt)
+~~Dr.M~~       1 potential leak(s) (suspected false positives)
+~~Dr.M~~          (details: C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\DrMemory-stress.exe.14708.000\potential_errors.txt)
+~~Dr.M~~      58 unique,    77 total, 115840 byte(s) of still-reachable allocation(s)
+~~Dr.M~~          (re-run with "-show_reachable" for details)
+~~Dr.M~~ Details: C:\Users\ReddA\Desktop\Advanced Comp Sys\TrackA\A4-concurrent-hashtable\data\smoke\race\drmemory\DrMemory-stress.exe.14708.000\results.txt
+~~Dr.M~~ Fetching 1 symbol files...
+~~Dr.M~~ [1/1] Fetching symbols for C:\Windows\System32\msvcrt.dll
+~~Dr.M~~ Fetched 1 symbol files successfully

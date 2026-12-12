@@ -1,0 +1,3 @@
+READY
+exp,tag,run,strategy,lock,stripes,pad,sizectr,stripe_bytes,buckets,workload,dist,theta,keys,threads,placement,smt,ccx_used,cpus,trials,ms,mops,mops_min,mops_max,ops_total,succ_rate,fair_min_max,lat_p50_ns,lat_p95_ns,lat_p99_ns,lat_p999_ns,lat_samples,prefill,final_size,check,tsc_ghz,sink
+counters,mixed_striped_T4,1,striped,srw,1024,64,stripe,64,1048576,mixed,uniform,0,1000000,4,compact,0,2,0;2;4;6,1,9000,28.7336,28.7336,28.7336,258602560,0.4998,0.929,210.4,521.0,1242.3,1943.6,4138581,500000,500716,ok,3.4934,0

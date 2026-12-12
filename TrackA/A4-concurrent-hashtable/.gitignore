@@ -1,0 +1,2 @@
+# Linux ThreadSanitizer build (rebuild with tsan.sh)
+bin/stress_tsan_linux

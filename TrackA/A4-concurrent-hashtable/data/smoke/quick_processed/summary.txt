@@ -1,0 +1,113 @@
+== Environment (env.txt) ==
+  date: 2026-12-11T15:48:00.3433592-05:00
+  cpu: AMD Ryzen Threadripper 2920X 12-Core Processor, 12 cores / 24 threads (SMT on if threads > cores)
+  power plan: Power Scheme GUID: 421aeedd-c60d-4a73-8935-1f2bd679880d  (Ultimate Performance)
+  hypervisor present: False
+  cpu load before start (%): 8.5
+  measured core clock at start: 4.139 GHz (dependent-add calibration on cpu 2)
+  repetitions: 1 fresh processes x 1 trials of 50 ms (+ 20 ms warm-up); row = median trial
+  measured core clock at end: 4.124 GHz
+  wall time: 1.4 min, failed processes: 0
+== Scaling (N = 1e6; Mops/s, median over runs) ==
+  lookup  uniform coarse   T1    6.04  T12    2.31  T24    0.54  speedup12  0.38  best T=1   Amdahl f=1.000 (R2 -0.93)  USL sigma=0.457 kappa=0.1925 (R2 1.00, peak T~1.7)
+  lookup  uniform striped  T1    6.17  T12   52.36  T24   17.56  speedup12  8.49  best T=12  Amdahl f=0.037 (R2 1.00)  USL sigma=0.020 kappa=0.0014 (R2 1.00, peak T~26.2)
+  lookup  uniform rw       T1    5.75  T12   59.13  T24   18.32  speedup12 10.28  best T=12  Amdahl f=0.015 (R2 1.00)  USL sigma=0.009 kappa=0.0005 (R2 1.00, peak T~44.3)
+  lookup  uniform striped/coarse at T1  1.02x, at T12 22.70x; rw/striped at T12  1.13x
+  lookup  zipf    coarse   T1    9.39  T12    2.97  T24    0.51  speedup12  0.32  best T=1   Amdahl f=1.000 (R2 -0.76)  USL sigma=0.052 kappa=0.2752 (R2 1.00, peak T~1.9)
+  lookup  zipf    striped  T1    9.45  T12   71.24  T24   32.71  speedup12  7.54  best T=12  Amdahl f=0.054 (R2 1.00)  USL sigma=0.050 kappa=0.0003 (R2 1.00, peak T~52.3)
+  lookup  zipf    rw       T1    8.79  T12   76.40  T24   24.08  speedup12  8.69  best T=12  Amdahl f=0.035 (R2 1.00)  USL sigma=0.028 kappa=0.0006 (R2 1.00, peak T~42.0)
+  lookup  zipf    striped/coarse at T1  1.01x, at T12 23.97x; rw/striped at T12  1.07x
+  insert  uniform coarse   T1    6.23  T12    2.46  T24    1.85  speedup12  0.40  best T=1   Amdahl f=1.000 (R2 -0.96)  USL sigma=0.517 kappa=0.1793 (R2 1.00, peak T~1.6)
+  insert  uniform striped  T1    6.31  T12   30.64  T24   20.99  speedup12  4.85  best T=12  Amdahl f=0.127 (R2 0.95)  USL sigma=0.010 kappa=0.0103 (R2 1.00, peak T~9.8)
+  insert  uniform rw       T1    6.23  T12   31.09  T24   19.35  speedup12  4.99  best T=12  Amdahl f=0.123 (R2 0.98)  USL sigma=0.040 kappa=0.0073 (R2 1.00, peak T~11.5)
+  insert  uniform striped/coarse at T1  1.01x, at T12 12.45x; rw/striped at T12  1.01x
+  update  uniform coarse   T1    5.78  T12    2.50  T24    0.54  speedup12  0.43  best T=1   Amdahl f=1.000 (R2 -0.93)  USL sigma=0.593 kappa=0.1532 (R2 1.00, peak T~1.6)
+  update  uniform striped  T1    5.20  T12   42.79  T24   15.79  speedup12  8.23  best T=12  Amdahl f=0.042 (R2 1.00)  USL sigma=0.042 kappa=0.0000 (R2 1.00, peak T~inf)
+  update  uniform rw       T1    5.07  T12   44.97  T24   36.97  speedup12  8.87  best T=12  Amdahl f=0.032 (R2 1.00)  USL sigma=0.023 kappa=0.0007 (R2 1.00, peak T~36.4)
+  update  uniform striped/coarse at T1  0.90x, at T12 17.11x; rw/striped at T12  1.05x
+  update  zipf    coarse   T1    8.42  T12    2.01  T24    0.51  speedup12  0.24  best T=1   Amdahl f=1.000 (R2 -0.78)  USL sigma=0.000 kappa=0.3730 (R2 0.93, peak T~1.6)
+  update  zipf    striped  T1    8.03  T12   21.17  T24   15.08  speedup12  2.64  best T=4   Amdahl f=0.284 (R2 0.77)  USL sigma=0.059 kappa=0.0220 (R2 1.00, peak T~6.5)
+  update  zipf    rw       T1    8.24  T12   19.98  T24    9.57  speedup12  2.43  best T=4   Amdahl f=0.320 (R2 0.81)  USL sigma=0.117 kappa=0.0201 (R2 1.00, peak T~6.6)
+  update  zipf    striped/coarse at T1  0.95x, at T12 10.55x; rw/striped at T12  0.94x
+  erase   uniform coarse   T1    7.64  T12    1.46  T24    0.99  speedup12  0.19  best T=1   Amdahl f=1.000 (R2 -0.69)  USL sigma=0.000 kappa=0.4656 (R2 0.77, peak T~1.5)
+  erase   uniform striped  T1    7.55  T12   42.14  T24   16.92  speedup12  5.58  best T=12  Amdahl f=0.104 (R2 1.00)  USL sigma=0.087 kappa=0.0015 (R2 1.00, peak T~25.1)
+  erase   uniform rw       T1    6.27  T12   51.40  T24   16.81  speedup12  8.20  best T=12  Amdahl f=0.042 (R2 1.00)  USL sigma=0.016 kappa=0.0022 (R2 1.00, peak T~21.2)
+  erase   uniform striped/coarse at T1  0.99x, at T12 28.80x; rw/striped at T12  1.22x
+  erase   zipf    coarse   T1   13.12  T12    2.09  T24    0.89  speedup12  0.16  best T=1   Amdahl f=1.000 (R2 -1.37)  USL sigma=0.000 kappa=0.5631 (R2 0.96, peak T~1.3)
+  erase   zipf    striped  T1   13.47  T12   20.83  T24    5.94  speedup12  1.55  best T=4   Amdahl f=0.512 (R2 0.51)  USL sigma=0.193 kappa=0.0351 (R2 1.00, peak T~4.8)
+  erase   zipf    rw       T1   12.73  T12   20.82  T24    6.48  speedup12  1.64  best T=4   Amdahl f=0.470 (R2 0.48)  USL sigma=0.130 kappa=0.0372 (R2 1.00, peak T~4.8)
+  erase   zipf    striped/coarse at T1  1.03x, at T12  9.99x; rw/striped at T12  1.00x
+  mixed   uniform coarse   T1    7.59  T12    2.69  T24    0.58  speedup12  0.35  best T=1   Amdahl f=1.000 (R2 -1.13)  USL sigma=0.540 kappa=0.2039 (R2 1.00, peak T~1.5)
+  mixed   uniform striped  T1    7.52  T12   38.41  T24   20.84  speedup12  5.11  best T=12  Amdahl f=0.116 (R2 0.95)  USL sigma=0.000 kappa=0.0102 (R2 1.00, peak T~9.9)
+  mixed   uniform rw       T1    7.42  T12   63.12  T24   21.48  speedup12  8.51  best T=12  Amdahl f=0.037 (R2 1.00)  USL sigma=0.029 kappa=0.0007 (R2 1.00, peak T~36.8)
+  mixed   uniform striped/coarse at T1  0.99x, at T12 14.27x; rw/striped at T12  1.64x
+  mixed   zipf    coarse   T1   14.47  T12    2.79  T24    0.59  speedup12  0.19  best T=1   Amdahl f=1.000 (R2 -1.39)  USL sigma=0.000 kappa=0.4642 (R2 1.00, peak T~1.5)
+  mixed   zipf    striped  T1   11.65  T12   31.49  T24   15.02  speedup12  2.70  best T=4   Amdahl f=0.279 (R2 0.81)  USL sigma=0.075 kappa=0.0198 (R2 1.00, peak T~6.8)
+  mixed   zipf    rw       T1   13.84  T12   35.94  T24   10.05  speedup12  2.60  best T=12  Amdahl f=0.304 (R2 0.90)  USL sigma=0.156 kappa=0.0145 (R2 1.00, peak T~7.6)
+  mixed   zipf    striped/coarse at T1  0.81x, at T12 11.30x; rw/striped at T12  1.14x
+  p50 / p95 / p99 latency (ns), mixed, T12:
+    uniform coarse        751    30698     85390   fairness min/max ops per thread 0.51
+    uniform striped       240      651      1573   fairness min/max ops per thread 0.65
+    uniform rw            240      621      1503   fairness min/max ops per thread 0.70
+    zipf    coarse        691    28213     91892   fairness min/max ops per thread 0.63
+    zipf    striped       240      771      5971   fairness min/max ops per thread 0.62
+    zipf    rw            240      671      4839   fairness min/max ops per thread 0.74
+
+== Stripe-count sweep (striped, mixed, N = 1e6) ==
+  uniform T1 : S1=7.7  S16=7.8  S256=7.7  S4096=7.5   -> 90% of best at S=1
+  uniform T4 : S1=6.7  S16=15.8  S256=22.3  S4096=27.6   -> 90% of best at S=4096
+  uniform T12: S1=1.7  S16=12.7  S256=53.1  S4096=64.8   -> 90% of best at S=4096
+  zipf    T1 : S1=13.8  S16=13.6  S256=13.5  S4096=12.9   -> 90% of best at S=1
+  zipf    T4 : S1=9.8  S16=19.2  S256=32.1  S4096=34.0   -> 90% of best at S=256
+  zipf    T12: S1=2.7  S16=11.8  S256=30.3  S4096=31.9   -> 90% of best at S=256
+
+== Dataset size (mixed, uniform) ==
+  coarse   N=10000    T1   42.51  T12    3.18  speedup  0.07
+  coarse   N=1000000  T1    7.86  T12    3.36  speedup  0.43
+  striped  N=10000    T1   41.31  T12   47.58  speedup  1.15
+  striped  N=1000000  T1    8.19  T12   58.55  speedup  7.14
+  rw       N=10000    T1   40.82  T12   77.78  speedup  1.91
+  rw       N=1000000  T1    6.93  T12   57.47  speedup  8.30
+
+== Skew (Zipf theta), T12, N = 1e6 ==
+  mixed  coarse   theta0=2.4  theta0.99=2.6
+  mixed  striped  theta0=57.2  theta0.99=16.3
+  mixed  rw       theta0=54.5  theta0.99=36.1
+  update coarse   theta0=2.2  theta0.99=2.3
+  update striped  theta0=36.1  theta0.99=21.2
+  update rw       theta0=32.7  theta0.99=14.1
+
+== False sharing: per-thread counters ==
+  T1  packed     493.6  pad64     492.5  pad128     492.4  shared-rmw    181.5 M/s   pad64/packed    1.0x  pad128/pad64  1.00x
+  T4  packed     190.1  pad64    1971.7  pad128    1972.7  shared-rmw     99.5 M/s   pad64/packed   10.4x  pad128/pad64  1.00x
+  T12 packed     336.1  pad64    5773.1  pad128    5812.3  shared-rmw     74.4 M/s   pad64/packed   17.2x  pad128/pad64  1.01x
+  placement packed T3: compact    143.4  spread    314.9  smtpack    179.5
+  placement shared T3: compact    101.5  spread    121.5  smtpack    114.3
+
+== False sharing inside the table (striped, SRW, N = 1e4) ==
+  S64 update T12: packed   20.6  pad64   25.2  pad128   25.8   pad64/packed  1.22x
+  S64 lookup T12: packed   62.9  pad64   36.9  pad128   56.1   pad64/packed  0.59x
+  S16    update T12: packed    9.4  pad64   12.5  pad128   13.2
+  S64    update T12: packed   20.6  pad64   25.2  pad128   25.8
+  S256   update T12: packed   24.6  pad64   37.6  pad128   39.5
+  S4096  update T12: packed   48.1  pad64   51.7  pad128   33.8
+
+== Coherence hot spot: global std::atomic size counter (striped, erase-heavy) ==
+  N=10000    T1  per-stripe   35.86  atomic   37.99  atomic/per-stripe  1.06x
+  N=10000    T4  per-stripe   29.99  atomic   22.57  atomic/per-stripe  0.75x
+  N=10000    T12 per-stripe   48.03  atomic   29.09  atomic/per-stripe  0.61x
+  N=1000000  T1  per-stripe    5.43  atomic    7.01  atomic/per-stripe  1.29x
+  N=1000000  T4  per-stripe   22.77  atomic   18.45  atomic/per-stripe  0.81x
+  N=1000000  T12 per-stripe   47.62  atomic   29.55  atomic/per-stripe  0.62x
+
+== Placement (Mops/s) ==
+  coarse_update_1e4            T3: compact   37.25  spread    9.60  smtpack   38.98   compact/spread  3.88x
+  striped_lookup_1e6           T3: compact   17.61  spread   15.85  smtpack   11.73   compact/spread  1.11x
+  striped_update_zipf1.2_1e4   T3: compact   45.70  spread    9.71  smtpack   46.72   compact/spread  4.70x
+
+== Lock implementation (mixed, uniform, N = 1e6) ==
+  coarse   T12: srw    2.56  std    2.54  T1: srw   7.92  std   7.25
+  striped  T12: srw   61.32  std   39.70  T1: srw   7.92  std   7.68
+  rw       T12: srw   64.77  std    0.97  T1: srw   7.57  std   4.34
+
+== Stress tests (stress.txt) ==

@@ -1,0 +1,151 @@
+source: data\raw | date: 2026-12-11T19:43:56.3397956-05:00 | measured core clock at start: 4.2828 GHz (dependent-add calibration on CPU 2) | runs: 3 fresh process(es) per experiment/size; quick mode: False | measured core clock at end: 4.2640 GHz
+[space] n = 10M
+  target 5%: bbloom=6.35 bpe (bbloom-t5, fpr 0.04937); sbloom=6.24 bpe (sbloom-t5, fpr 0.05016); xor=9.84 bpe (xor8, fpr 0.00392); cuckoo=8.42 bpe (cuckoo8, fpr 0.02936)
+  target 1%: bbloom=9.90 bpe (bbloom-t1, fpr 0.01004); sbloom=9.59 bpe (sbloom-t1, fpr 0.01003); xor=9.84 bpe (xor8, fpr 0.00392); cuckoo=12.63 bpe (cuckoo12, fpr 0.00187)
+  target 0.1%: bbloom=15.50 bpe (bbloom-t0.1, fpr 0.00100); sbloom=14.38 bpe (sbloom-t0.1, fpr 0.00100); xor=14.76 bpe (xor12, fpr 0.00025); cuckoo=16.84 bpe (cuckoo16, fpr 0.00012)
+  bbloom-t0.1  bpe  15.50  fpr 0.001003  theory 0.000996  build 11.8 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  bbloom-t1    bpe   9.90  fpr 0.010043  theory 0.009983  build 21.2 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  bbloom-t5    bpe   6.35  fpr 0.049366  theory 0.049131  build 45.5 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  cuckoo12     bpe  12.63  fpr 0.001868  theory 0.001854  build 7.9 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  cuckoo16     bpe  16.84  fpr 0.000120  theory 0.000116  build 7.0 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  cuckoo8      bpe   8.42  fpr 0.029356  theory 0.029421  build 11.8 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  sbloom-t0.1  bpe  14.38  fpr 0.000996  theory 0.001000  build 8.4 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  sbloom-t1    bpe   9.59  fpr 0.010032  theory 0.010039  build 12.3 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  sbloom-t5    bpe   6.24  fpr 0.050164  theory 0.050270  build 40.5 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  xor12        bpe  14.76  fpr 0.000246  theory 0.000244  build 4.4 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  xor16        bpe  19.68  fpr 0.000015  theory 0.000015  build 4.9 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  xor8         bpe   9.84  fpr 0.003924  theory 0.003906  build 5.0 Mkeys/s  retries(max) 0  insert_fail(max) 0
+  false negatives over all space rows: 0
+  blocked-Bloom penalty at 5%: +0.11 bits/entry (+1.8%)
+  blocked-Bloom penalty at 1%: +0.31 bits/entry (+3.3%)
+  blocked-Bloom penalty at 0.1%: +1.12 bits/entry (+7.8%)
+[lookup] median Mops/s at negative share 0% / 50% / 90%, and p50/p99 ns at 50%
+  n=1M   bbloom-t1     94.1 /    94.1 /    93.8 Mops/s   p50   40.1  p99   40.1  p99.9   60.1 ns  batched  10.63 ns/q
+  n=1M   sbloom-t1     88.6 /    68.0 /    56.0 Mops/s   p50   40.1  p99   50.1  p99.9   60.1 ns  batched  14.70 ns/q
+  n=1M   xor8         257.0 /   256.6 /   256.9 Mops/s   p50   30.1  p99   40.1  p99.9   70.1 ns  batched   3.90 ns/q
+  n=1M   xor12        167.2 /   167.4 /   167.4 Mops/s   p50   40.1  p99   40.1  p99.9   50.1 ns  batched   5.97 ns/q
+  n=1M   xor16        244.1 /   244.0 /   243.6 Mops/s   p50   40.1  p99   40.1  p99.9  117.3 ns  batched   4.10 ns/q
+  n=1M   cuckoo8      155.8 /   155.9 /   155.9 Mops/s   p50   40.1  p99   40.1  p99.9   60.1 ns  batched   6.41 ns/q
+  n=1M   cuckoo12     136.8 /   136.9 /   136.8 Mops/s   p50   40.1  p99   50.1  p99.9   60.1 ns  batched   7.31 ns/q
+  n=1M   cuckoo16     149.8 /   149.6 /   149.5 Mops/s   p50   40.1  p99   50.1  p99.9   60.1 ns  batched   6.68 ns/q
+  n=5M   bbloom-t1     80.7 /    81.4 /    81.1 Mops/s   p50   40.1  p99  180.3  p99.9  420.8 ns  batched  12.28 ns/q
+  n=5M   sbloom-t1     82.2 /    60.8 /    50.5 Mops/s   p50   40.1  p99  180.3  p99.9  320.6 ns  batched  16.46 ns/q
+  n=5M   xor8         231.4 /   230.7 /   233.5 Mops/s   p50   40.1  p99  180.3  p99.9  380.7 ns  batched   4.33 ns/q
+  n=5M   xor12         29.9 /    29.8 /    29.7 Mops/s   p50   40.1  p99  370.7  p99.9  511.0 ns  batched  33.54 ns/q
+  n=5M   xor16         33.5 /    33.4 /    33.4 Mops/s   p50  120.2  p99  430.8  p99.9  511.0 ns  batched  29.97 ns/q
+  n=5M   cuckoo8      143.6 /   144.0 /   144.1 Mops/s   p50   40.1  p99  180.3  p99.9  360.7 ns  batched   6.94 ns/q
+  n=5M   cuckoo12      54.7 /    54.9 /    53.2 Mops/s   p50   40.1  p99  210.4  p99.9  480.9 ns  batched  18.21 ns/q
+  n=5M   cuckoo16      28.3 /    28.2 /    28.1 Mops/s   p50  110.2  p99  370.7  p99.9  511.0 ns  batched  35.45 ns/q
+  n=10M  bbloom-t1     22.7 /    22.8 /    22.7 Mops/s   p50   40.1  p99  340.6  p99.9  500.9 ns  batched  43.86 ns/q
+  n=10M  sbloom-t1     12.9 /    16.3 /    19.9 Mops/s   p50  170.3  p99  440.8  p99.9  521.0 ns  batched  61.27 ns/q
+  n=10M  xor8          33.5 /    33.5 /    33.4 Mops/s   p50  110.2  p99  430.8  p99.9  511.0 ns  batched  29.84 ns/q
+  n=10M  xor12         20.0 /    20.0 /    19.9 Mops/s   p50  170.3  p99  440.8  p99.9  521.0 ns  batched  49.96 ns/q
+  n=10M  xor16         29.7 /    29.7 /    29.6 Mops/s   p50  170.3  p99  450.8  p99.9  521.0 ns  batched  33.71 ns/q
+  n=10M  cuckoo8       28.3 /    28.2 /    28.1 Mops/s   p50  110.2  p99  370.7  p99.9  511.0 ns  batched  35.45 ns/q
+  n=10M  cuckoo12      21.4 /    21.4 /    21.3 Mops/s   p50  120.2  p99  430.8  p99.9  511.0 ns  batched  46.81 ns/q
+  n=10M  cuckoo16      21.0 /    20.9 /    21.0 Mops/s   p50  170.3  p99  440.8  p99.9  511.0 ns  batched  47.82 ns/q
+  timer overhead (empty RDTSC pair) p50 20.0 ns, p99 20.0 ns
+  rows where a positive query was missed (fn_ok=0): 0
+[dynamic] cuckoo, per table size and fingerprint width (median of runs)
+  1.04858M slots, 8-bit: @0.50: ins 43.9 M/s, kicks/ins 0.02, del 69.3 M/s | @0.90: ins 16.6 M/s, kicks/ins 3.11, del 59.4 M/s | @0.95: ins 4.1 M/s, kicks/ins 20.12, del 59.2 M/s | first failure at load 0.9607
+  1.04858M slots, 12-bit: @0.50: ins 42.4 M/s, kicks/ins 0.02, del 65.1 M/s | @0.90: ins 15.0 M/s, kicks/ins 3.07, del 57.0 M/s | @0.95: ins 3.6 M/s, kicks/ins 19.95, del 56.9 M/s | first failure at load 0.9619
+  1.04858M slots, 16-bit: @0.50: ins 43.1 M/s, kicks/ins 0.02, del 65.0 M/s | @0.90: ins 15.1 M/s, kicks/ins 3.05, del 56.9 M/s | @0.95: ins 3.7 M/s, kicks/ins 19.29, del 57.2 M/s | first failure at load 0.9630
+  16.7772M slots, 8-bit: @0.50: ins 15.8 M/s, kicks/ins 0.02, del 21.0 M/s | @0.90: ins 3.1 M/s, kicks/ins 3.12, del 18.4 M/s | @0.95: ins 0.6 M/s, kicks/ins 20.01, del 18.5 M/s | first failure at load 0.9591
+  16.7772M slots, 12-bit: @0.50: ins 14.2 M/s, kicks/ins 0.02, del 19.2 M/s | @0.90: ins 2.5 M/s, kicks/ins 3.09, del 16.3 M/s | @0.95: ins 0.5 M/s, kicks/ins 19.54, del 16.2 M/s | first failure at load 0.9581
+  16.7772M slots, 16-bit: @0.50: ins 13.8 M/s, kicks/ins 0.02, del 18.7 M/s | @0.90: ins 2.3 M/s, kicks/ins 3.08, del 16.1 M/s | @0.95: ins 0.5 M/s, kicks/ins 19.52, del 16.1 M/s | first failure at load 0.9579
+  delete failures (deleting present keys): 0; positives missing in lookups: 0
+[maxload] load at first failure (median), by slots / fp bits / max kicks
+  262.144k slots pow2=1 f= 8 kicks=   50: 0.8828  (0.28 kicks/insert overall)
+  262.144k slots pow2=1 f= 8 kicks=  500: 0.9613  (1.32 kicks/insert overall)
+  262.144k slots pow2=1 f= 8 kicks= 5000: 0.9760  (4.34 kicks/insert overall)
+  262.144k slots pow2=1 f=12 kicks=   50: 0.8813  (0.27 kicks/insert overall)
+  262.144k slots pow2=1 f=12 kicks=  500: 0.9650  (1.49 kicks/insert overall)
+  262.144k slots pow2=1 f=12 kicks= 5000: 0.9770  (4.49 kicks/insert overall)
+  262.144k slots pow2=1 f=16 kicks=   50: 0.8917  (0.31 kicks/insert overall)
+  262.144k slots pow2=1 f=16 kicks=  500: 0.9630  (1.42 kicks/insert overall)
+  262.144k slots pow2=1 f=16 kicks= 5000: 0.9773  (4.58 kicks/insert overall)
+  4.19429M slots pow2=0 f= 8 kicks=   50: 0.8677  (0.23 kicks/insert overall)
+  4.19429M slots pow2=0 f= 8 kicks=  500: 0.9604  (1.27 kicks/insert overall)
+  4.19429M slots pow2=0 f= 8 kicks= 5000: 0.9761  (3.98 kicks/insert overall)
+  4.19429M slots pow2=0 f=12 kicks=   50: 0.8660  (0.22 kicks/insert overall)
+  4.19429M slots pow2=0 f=12 kicks=  500: 0.9606  (1.27 kicks/insert overall)
+  4.19429M slots pow2=0 f=12 kicks= 5000: 0.9761  (3.82 kicks/insert overall)
+  4.19429M slots pow2=0 f=16 kicks=   50: 0.8690  (0.23 kicks/insert overall)
+  4.19429M slots pow2=0 f=16 kicks=  500: 0.9575  (1.14 kicks/insert overall)
+  4.19429M slots pow2=0 f=16 kicks= 5000: 0.9756  (3.69 kicks/insert overall)
+  4.1943M slots pow2=1 f= 8 kicks=   50: 0.8589  (0.20 kicks/insert overall)
+  4.1943M slots pow2=1 f= 8 kicks=  500: 0.9584  (1.20 kicks/insert overall)
+  4.1943M slots pow2=1 f= 8 kicks= 5000: 0.9757  (3.90 kicks/insert overall)
+  4.1943M slots pow2=1 f=12 kicks=   50: 0.8619  (0.21 kicks/insert overall)
+  4.1943M slots pow2=1 f=12 kicks=  500: 0.9589  (1.20 kicks/insert overall)
+  4.1943M slots pow2=1 f=12 kicks= 5000: 0.9762  (3.97 kicks/insert overall)
+  4.1943M slots pow2=1 f=16 kicks=   50: 0.8607  (0.21 kicks/insert overall)
+  4.1943M slots pow2=1 f=16 kicks=  500: 0.9582  (1.16 kicks/insert overall)
+  4.1943M slots pow2=1 f=16 kicks= 5000: 0.9759  (3.76 kicks/insert overall)
+  33.5544M slots pow2=1 f= 8 kicks=   50: 0.8504  (0.18 kicks/insert overall)
+  33.5544M slots pow2=1 f= 8 kicks=  500: 0.9551  (1.07 kicks/insert overall)
+  33.5544M slots pow2=1 f= 8 kicks= 5000: 0.9749  (3.41 kicks/insert overall)
+  33.5544M slots pow2=1 f=12 kicks=   50: 0.8492  (0.18 kicks/insert overall)
+  33.5544M slots pow2=1 f=12 kicks=  500: 0.9562  (1.08 kicks/insert overall)
+  33.5544M slots pow2=1 f=12 kicks= 5000: 0.9752  (3.44 kicks/insert overall)
+  33.5544M slots pow2=1 f=16 kicks=   50: 0.8418  (0.16 kicks/insert overall)
+  33.5544M slots pow2=1 f=16 kicks=  500: 0.9548  (1.03 kicks/insert overall)
+  33.5544M slots pow2=1 f=16 kicks= 5000: 0.9753  (3.42 kicks/insert overall)
+[threads] aggregate Mops/s at 1 / 12 / max threads (speedup at 12, at max)
+  n=1M   bbloom-t1      92.8 /   1043.0 /   1102.3 (T=24)  speedup 11.24x @12, 11.88x @24
+  n=1M   sbloom-t1      66.6 /    759.6 /   1056.1 (T=24)  speedup 11.41x @12, 15.86x @24
+  n=1M   xor8          250.3 /   2551.1 /   2844.7 (T=24)  speedup 10.19x @12, 11.36x @24
+  n=1M   cuckoo12      135.0 /   1524.9 /   1663.9 (T=24)  speedup 11.30x @12, 12.33x @24
+  n=10M  bbloom-t1      22.5 /    222.7 /    318.9 (T=24)  speedup 9.92x @12, 14.20x @24
+  n=10M  sbloom-t1      16.4 /    169.1 /    169.6 (T=24)  speedup 10.34x @12, 10.37x @24
+  n=10M  xor8           33.4 /    328.5 /    327.4 (T=24)  speedup 9.85x @12, 9.82x @24
+  n=10M  cuckoo12       21.3 /    219.3 /    225.0 (T=24)  speedup 10.31x @12, 10.57x @24
+[xorbuild] success rate by n and capacity factor
+  n=10k   factor 1.15: success   0.0%  mean retries 11.00
+  n=10k   factor 1.20: success   0.0%  mean retries 11.00
+  n=10k   factor 1.22: success 100.0%  mean retries 2.73
+  n=10k   factor 1.23: success 100.0%  mean retries 0.07
+  n=10k   factor 1.25: success 100.0%  mean retries 0.00
+  n=10k   factor 1.30: success 100.0%  mean retries 0.00
+  n=100k  factor 1.15: success   0.0%  mean retries 11.00
+  n=100k  factor 1.20: success   0.0%  mean retries 11.00
+  n=100k  factor 1.22: success  93.3%  mean retries 3.67
+  n=100k  factor 1.23: success 100.0%  mean retries 0.00
+  n=100k  factor 1.25: success 100.0%  mean retries 0.00
+  n=100k  factor 1.30: success 100.0%  mean retries 0.00
+  n=1M    factor 1.15: success   0.0%  mean retries 11.00
+  n=1M    factor 1.20: success   0.0%  mean retries 11.00
+  n=1M    factor 1.22: success   6.7%  mean retries 10.67
+  n=1M    factor 1.23: success 100.0%  mean retries 0.00
+  n=1M    factor 1.25: success 100.0%  mean retries 0.00
+  n=1M    factor 1.30: success 100.0%  mean retries 0.00
+[pitfalls]
+  overlap bbloom-t1: naive FPR 0.01993 vs true 0.01006 (contamination 0.0100)
+  overlap xor8: naive FPR 0.01390 vs true 0.00390 (contamination 0.0100)
+  bad delete cuckoo16: 104 of 1M bogus deletes 'succeeded', 104 inserted keys lost (0.010%)
+  bad delete cuckoo8: 27444 of 1M bogus deletes 'succeeded', 27074 inserted keys lost (2.707%)
+  duplicates: cuckoo12 accepts 9 copies of one key; xor8 with 0.1% duplicates build_ok=0 (retries 21); with dedup build_ok=1
+  timer: TSC median step 35 ticks = 10.0 ns; empty RDTSC pair p50 20.0 ns; QPC distinct lookup values 23; lookup p50 rdtsc 40.1 / qpc 100.0 ns vs batched 43.6 ns/query
+  hash bbloom-t1/identity/random        build_ok 1  fpr 0.01001  insert_fail 0  fn 0
+  hash bbloom-t1/identity/sequential    build_ok 1  fpr 1.00000  insert_fail 0  fn 0
+  hash bbloom-t1/mix64/random           build_ok 1  fpr 0.01003  insert_fail 0  fn 0
+  hash bbloom-t1/mix64/sequential       build_ok 1  fpr 0.01004  insert_fail 0  fn 0
+  hash cuckoo12/identity/random         build_ok 1  fpr 0.00187  insert_fail 0  fn 0
+  hash cuckoo12/identity/sequential     build_ok 1  fpr 1.00000  insert_fail 999992  fn 0
+  hash cuckoo12/mix64/random            build_ok 1  fpr 0.00184  insert_fail 0  fn 0
+  hash cuckoo12/mix64/sequential        build_ok 1  fpr 0.00185  insert_fail 0  fn 0
+  hash xor8/identity/random             build_ok 1  fpr 0.00394  insert_fail 0  fn 0
+  hash xor8/identity/sequential         build_ok 0  fpr nan  insert_fail 0  fn 0
+  hash xor8/mix64/random                build_ok 1  fpr 0.00397  insert_fail 0  fn 0
+  hash xor8/mix64/sequential            build_ok 1  fpr 0.00390  insert_fail 0  fn 0
+[counters] per lookup (uProf PCM, 50% negatives)
+  n=1M   bbloom-t1  ns/lookup  10.84  L1D refills 1.292  L2 misses 0.838  refills from L3/other CCX 0.832  L2 DTLB misses 0.000  IPC 3.04
+  n=1M   sbloom-t1  ns/lookup  15.07  L1D refills 8.179  L2 misses 4.839  refills from L3/other CCX 4.757  L2 DTLB misses 0.000  IPC 1.33
+  n=1M   xor8       ns/lookup   3.93  L1D refills 3.775  L2 misses 2.332  refills from L3/other CCX 2.373  L2 DTLB misses 0.000  IPC 2.37
+  n=1M   xor16      ns/lookup   4.14  L1D refills 3.839  L2 misses 3.114  refills from L3/other CCX 3.154  L2 DTLB misses 0.000  IPC 2.21
+  n=1M   cuckoo12   ns/lookup   7.38  L1D refills 2.831  L2 misses 2.166  refills from L3/other CCX 1.978  L2 DTLB misses 0.000  IPC 2.29
+  n=10M  bbloom-t1  ns/lookup  44.38  L1D refills 1.309  L2 misses 1.263  refills from L3/other CCX 0.772  L2 DTLB misses 0.000  IPC 0.73
+  n=10M  sbloom-t1  ns/lookup  61.53  L1D refills 8.340  L2 misses 8.055  refills from L3/other CCX 5.271  L2 DTLB misses 0.001  IPC 0.32
+  n=10M  xor8       ns/lookup  30.01  L1D refills 3.928  L2 misses 3.784  refills from L3/other CCX 2.366  L2 DTLB misses 0.000  IPC 0.31
+  n=10M  xor16      ns/lookup  34.07  L1D refills 3.950  L2 misses 3.912  refills from L3/other CCX 1.203  L2 DTLB misses 0.055  IPC 0.27
+  n=10M  cuckoo12   ns/lookup  46.91  L1D refills 2.931  L2 misses 3.214  refills from L3/other CCX 1.373  L2 DTLB misses 0.001  IPC 0.35

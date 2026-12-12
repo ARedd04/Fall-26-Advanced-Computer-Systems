@@ -1,0 +1,30 @@
+{
+    "aggregate-level": [
+        "system"
+    ],
+    "boostfrequency": 3493.0,
+    "collectCommand": "AMDuProfPcm -i C:\\Users\\ReddA\\Desktop\\Advanced Comp Sys\\TrackA\\A4-concurrent-hashtable\\tools\\pcm_events.conf -a -d 3 -C -q -O C:\\Users\\ReddA\\Desktop\\Advanced Comp Sys\\TrackA\\A4-concurrent-hashtable\\data\\raw\\pcm\\mixed_striped_T1_r1",
+    "elapsedTime": 3304,
+    "is-cumulative": true,
+    "is-kpi-report": false,
+    "is-profile": false,
+    "is-roofline": false,
+    "is-roofline-collected": false,
+    "is-timeseries": false,
+    "maxMemoryBandwidth": 0.0,
+    "metric": [
+        "coherence",
+        "default"
+    ],
+    "nbrMemChannels": 8,
+    "outputDirectory": "C:\\Users\\ReddA\\Desktop\\Advanced Comp Sys\\TrackA\\A4-concurrent-hashtable\\data\\raw\\pcm\\mixed_striped_T1_r1\\AMDuProfPcm-Cumulative_Dec-11-2026_20-33-04\\",
+    "p0frequency": 3500.0,
+    "packageCount": 1,
+    "percentile": 95.0,
+    "precision": 2,
+    "profile-end-time": "11-Dec-2026 20:33:08",
+    "profile-start-time": "11-Dec-2026 20:33:05",
+    "psi-data-available": false,
+    "sessionVersion": "1.1",
+    "tool": "AMDuProfPcm"
+}

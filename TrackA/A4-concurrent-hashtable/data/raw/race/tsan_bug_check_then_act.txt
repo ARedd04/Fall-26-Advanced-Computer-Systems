@@ -1,0 +1,4 @@
+stress: threads=4 ops/thread=20000 seed=12345  (srw lock = srw(shared_mutex fallback))
+MISSED  bug_check_then_act-S16   hot       T=4  ops=80000       0.08 s  (attempt 5) 
+CAUGHT  bug_check_then_act-S16   race      T=4  ops=102400      0.13 s  (attempt 1) 1425 keys inserted != once, 1425 erased != once, 199 wrong size() checks
+summary: 0 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected

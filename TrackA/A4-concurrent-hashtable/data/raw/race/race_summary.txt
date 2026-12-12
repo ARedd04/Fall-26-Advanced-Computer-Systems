@@ -1,0 +1,42 @@
+race_check 2026-12-11T20:07:44.2021913-05:00
+1. MinGW TSan: not supported - C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/13.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot find -ltsan: No such file or directory
+2. WSL TSan (tsan_summary.txt):
+     compiler: g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0
+     kernel: 4.4.0-19041-Microsoft
+     correct: exit=0 tsan_warnings=0 data_races=0 stress_caught=0 | summary: 50 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected
+     correct_S1024: exit=0 tsan_warnings=0 data_races=0 stress_caught=0 | summary: 5 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected
+     bug_racy_size: exit=66 tsan_warnings=1 data_races=1 stress_caught=2 | summary: 0 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected
+     bug_check_then_act: exit=0 tsan_warnings=0 data_races=0 stress_caught=1 | summary: 0 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected
+3. Dr. Memory (drmemory.txt; per-process results in drmemory\*\results.txt):
+     PASS    striped-srw-S16          seq       T=4  ops=10000       0.68 s
+     PASS    striped-srw-S16          disjoint  T=4  ops=20000       0.51 s
+     PASS    striped-srw-S16          hot       T=4  ops=20000       0.34 s
+     PASS    striped-srw-S16          race      T=4  ops=25600       0.46 s  50 rounds
+     PASS    striped-srw-S16          snapshot  T=4  ops=15000       1.22 s  170 concurrent snapshots
+     summary: 5 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected
+     ~~Dr.M~~       9 unique,    32 total unaddressable access(es)
+     ~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+     ~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+     ~~Dr.M~~       0 unique,     0 total GDI usage error(s)
+     ~~Dr.M~~       0 unique,     0 total handle leak(s)
+     ~~Dr.M~~       0 unique,     0 total warning(s)
+     ~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+     ~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+     ~~Dr.M~~      59 unique,    77 total, 113497 byte(s) of still-reachable allocation(s)
+     PASS    rw-srw-S16               seq       T=4  ops=10000       0.67 s
+     PASS    rw-srw-S16               disjoint  T=4  ops=20000       0.51 s
+     PASS    rw-srw-S16               hot       T=4  ops=20000       0.33 s
+     PASS    rw-srw-S16               race      T=4  ops=25600       0.44 s  50 rounds
+     PASS    rw-srw-S16               snapshot  T=4  ops=15000       1.17 s  162 concurrent snapshots
+     summary: 5 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected
+     ~~Dr.M~~       9 unique,    32 total unaddressable access(es)
+     ~~Dr.M~~       0 unique,     0 total uninitialized access(es)
+     ~~Dr.M~~       0 unique,     0 total invalid heap argument(s)
+     ~~Dr.M~~       0 unique,     0 total GDI usage error(s)
+     ~~Dr.M~~       0 unique,     0 total handle leak(s)
+     ~~Dr.M~~       0 unique,     0 total warning(s)
+     ~~Dr.M~~       0 unique,     0 total,      0 byte(s) of leak(s)
+     ~~Dr.M~~       0 unique,     0 total,      0 byte(s) of possible leak(s)
+     ~~Dr.M~~      57 unique,    76 total, 113334 byte(s) of still-reachable allocation(s)
+     reporting frames (caller of the flagged instruction): __pformat_int.isra.0, _pei386_runtime_relocator
+4. std::shared_mutex lazy-init repro: no prewarm -> 'HANG in repetition 13: 0 of 8 threads finished'; prewarm -> 'ok (20 repetitions, no hang)'
