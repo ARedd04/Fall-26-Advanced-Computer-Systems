@@ -3,7 +3,7 @@
 | Project | Folder | Topic |
 |---|---|---|
 | A1 | [`A1-os-features/`](A1-os-features/) | OS/CPU features: two mechanisms plus their interaction, and an AI-resilience benchmark pitfall |
-| A2 | [`A2-dense-sparse-matmul/`](A2-dense-sparse-matmul/) | Dense GEMM vs. CSR SpMM: SIMD/threading speedups, density break-even, roofline, conversion cost |
+| A2 | [`A2-dense-sparse-mtxmul/`](A2-dense-sparse-mtxmul/) | Dense GEMM vs. CSR SpMM: SIMD/threading speedups, density break-even, roofline, conversion cost |
 | A3 | [`A3-membership-filters/`](A3-membership-filters/) | Blocked Bloom, XOR and Cuckoo filters: bits per entry vs. FPR, throughput, tail latency, load factor |
 | A4 | [`A4-concurrent-hashtable/`](A4-concurrent-hashtable/) | Concurrent hash table: coarse lock vs. lock striping, stress tests, false sharing, Amdahl/coherence |
 

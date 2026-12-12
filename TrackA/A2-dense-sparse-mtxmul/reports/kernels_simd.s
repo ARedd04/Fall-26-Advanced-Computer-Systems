@@ -3,7 +3,7 @@
 	.text
 .Ltext0:
 	.cfi_sections	.debug_frame
-	.file 0 "C:/Users/ReddA/Desktop/Advanced Comp Sys/TrackA/A2-dense-sparse-matmul" "src/kernels.cpp"
+	.file 0 "C:/Users/ReddA/Desktop/Advanced Comp Sys/TrackA/A2-dense-sparse-mtxmul" "src/kernels.cpp"
 	.p2align 4
 	.def	_Z10gemm_naiveiiiPKfS0_Pfi._omp_fn.0;	.scl	3;	.type	32;	.endef
 	.seh_proc	_Z10gemm_naiveiiiPKfS0_Pfi._omp_fn.0
@@ -96407,7 +96407,7 @@ g_kernel_sink:
 .LASF0:
 	.ascii "src\\kernels.cpp\0"
 .LASF1:
-	.ascii "C:\\Users\\ReddA\\Desktop\\Advanced Comp Sys\\TrackA\\A2-dense-sparse-matmul\0"
+	.ascii "C:\\Users\\ReddA\\Desktop\\Advanced Comp Sys\\TrackA\\A2-dense-sparse-mtxmul\0"
 	.ident	"GCC: (Rev6, Built by MSYS2 project) 13.1.0"
 	.def	omp_get_num_threads;	.scl	2;	.type	32;	.endef
 	.def	omp_get_thread_num;	.scl	2;	.type	32;	.endef
