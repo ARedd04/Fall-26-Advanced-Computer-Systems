@@ -28,20 +28,44 @@ if ((Get-CimInstance Win32_ComputerSystem).HypervisorPresent) {
 }
 $vc = @()
 if ($VictimCpu -ge 0) { $vc = @("--victim-cpu", $VictimCpu) }
-$vcpu = ((& $exe topo @vc | Select-String "^victim CPU: (\d+)").Matches[0].Groups[1].Value)
+$topo = & $exe topo @vc
+$vcpu = [int](($topo | Select-String "^victim CPU: (\d+)").Matches[0].Groups[1].Value)
 $pages = @("4k")
-if ((& $exe topo | Select-String "large pages usable: yes")) { $pages += "2m" } else { Write-Warning "large pages unavailable; 4K rows only" }
+if (($topo | Select-String "large pages usable: yes")) { $pages += "2m" } else { Write-Warning "large pages unavailable; 4K rows only" }
 $tmp = Join-Path $PSScriptRoot "data\pcm"
 New-Item -ItemType Directory -Force $tmp | Out-Null
-Write-Host "== counters (AMDuProfPcm on victim CPU $vcpu, window $Window s)"
+
+# Keep the measurement tools off the victim's die. AMDuProfPcm counts everything that runs on the
+# victim CPU, so an unpinned PCM process or this script's polling loop landing there would be
+# counted (and would lower the victim's cpu_share; the first counter run lost 7 of 60 rows that way).
+# Child processes inherit the parent's affinity, and a1bench pins its threads with
+# SetThreadGroupAffinity, which fails outside the process mask. So a1bench is started with the full
+# mask, and only afterwards is this script (and with it PCM) restricted to the other die.
+$dieOf = @{}
+foreach ($m in ($topo | Select-String "^core\s+\d+: CPUs ([\d,]+)\s+L3 group \d+\s+die (\d+)").Matches) {
+    foreach ($c in $m.Groups[1].Value -split ",") { $dieOf[[int]$c] = [int]$m.Groups[2].Value }
+}
+$self = [System.Diagnostics.Process]::GetCurrentProcess()
+$fullMask = $self.ProcessorAffinity
+$toolMask = [int64]0
+foreach ($c in $dieOf.Keys) { if ($dieOf[$c] -ne $dieOf[$vcpu]) { $toolMask = $toolMask -bor ([int64]1 -shl $c) } }
+if ($dieOf.Count -eq 0 -or $toolMask -eq 0) {
+    Write-Warning "could not derive a second die from 'a1bench topo'; tools stay unpinned"
+    $toolMask = [int64]$fullMask
+}
+$toolCpus = ($dieOf.Keys | Where-Object { ([int64]$toolMask -shr $_) -band 1 } | Sort-Object) -join ","
+Write-Host "== counters (AMDuProfPcm on victim CPU $vcpu, window $Window s; PCM + this script pinned to CPUs $toolCpus)"
 
 $rows = @()
+try {
 foreach ($run in 1..$R) { foreach ($span in $spans) { foreach ($pg in $pages) { foreach ($st in $states) {
     $tag = "c_${span}MB_${pg}_$($st[0])_$($st[1])_r$run" -replace "-", "none"
     $appOut = Join-Path $tmp "$tag.app.txt"
     $argLine = "one --span-mb $span --page $pg --aggr $($st[0]) --place $($st[1]) --seconds $($Window + 3) --run $run $($vc -join ' ')"
+    $self.ProcessorAffinity = $fullMask            # a1bench must inherit the full mask
     $p = Start-Process -FilePath $exe -ArgumentList $argLine -NoNewWindow -PassThru `
                        -RedirectStandardOutput $appOut -RedirectStandardError "$appOut.err"
+    $self.ProcessorAffinity = [IntPtr]$toolMask    # polling loop and PCM stay off the victim's die
     while (-not ((Test-Path $appOut) -and (Select-String -Path $appOut -Pattern READY -Quiet))) {
         if ($p.HasExited) { break }
         Start-Sleep -Milliseconds 100
@@ -49,9 +73,11 @@ foreach ($run in 1..$R) { foreach ($span in $spans) { foreach ($pg in $pages) { 
     if ($p.HasExited) { Write-Warning "$tag exited before READY (see $appOut.err)"; continue }
     $pcmDir = Join-Path $tmp $tag
     if (Test-Path $pcmDir) { Remove-Item -Recurse -Force $pcmDir }
-    $old = $ErrorActionPreference; $ErrorActionPreference = "Continue"
-    & $pcm -i $conf -c "core=$vcpu" -d $Window -C -q -O $pcmDir *> $null
-    $ErrorActionPreference = $old
+    # PCM inherits $toolMask from this script; set it explicitly too, in case it resets its own affinity.
+    $q = Start-Process -FilePath $pcm -ArgumentList "-i `"$conf`" -c core=$vcpu -d $Window -C -q -O `"$pcmDir`"" `
+                       -NoNewWindow -PassThru -RedirectStandardOutput "$pcmDir.pcm.txt" -RedirectStandardError "$pcmDir.pcm.err"
+    try { $q.ProcessorAffinity = [IntPtr]$toolMask } catch { }
+    $q.WaitForExit()
     $p.WaitForExit()
     $line = Get-Content $appOut | Where-Object { $_ -like "RESULT,*" } | Select-Object -First 1
     $csv = Get-ChildItem $pcmDir -Recurse -Filter "report-cumulative.csv" -ErrorAction SilentlyContinue | Select-Object -First 1
@@ -59,7 +85,16 @@ foreach ($run in 1..$R) { foreach ($span in $spans) { foreach ($pg in $pages) { 
     $row = [ordered]@{ run = $run }
     $f = $line -split ","
     for ($i = 1; $i + 1 -lt $f.Count; $i += 2) { $row[$f[$i]] = $f[$i + 1] }
+    # Hops in PCM's actual window, from its own cycle count. PCM counts ~10% longer than -d, so
+    # hops = window x 1e9 / ns_per_hop would make every per-hop value ~10% too high.
     $hops = $Window * 1e9 / [double]$row["ns_per_hop"]
+    $cyc = (Get-Content $csv.FullName | Where-Object { $_ -match "^cycles," } | Select-Object -First 1)
+    if ($cyc) {
+        $cv = 0.0
+        if ([double]::TryParse(($cyc -split ",")[1], [ref]$cv) -and $cv -gt 0) {
+            $hops = $cv / ([double]$row["ns_per_hop"] * [double]$row["ghz"])
+        }
+    }
     foreach ($l in Get-Content $csv.FullName) {
         $c = $l -split ","; $v = 0.0
         if ($c.Count -ge 2 -and $c[0] -match "^[a-z0-9_]+$" -and [double]::TryParse($c[1], [ref]$v)) {
@@ -72,6 +107,9 @@ foreach ($run in 1..$R) { foreach ($span in $spans) { foreach ($pg in $pages) { 
         $tag, [double]$row["ns_per_hop"], $row["l1_dtlb_misses_per_hop"], $row["l2_dtlb_misses_per_hop"], $row["dc_page_walks_per_hop"],
         $row["l1d_refills_from_dram_per_hop"], $row["cpu_share"])
 }}}}
+} finally {
+    $self.ProcessorAffinity = $fullMask
+}
 if ($rows.Count -eq 0) { Write-Warning "no counter rows collected"; return }
 $rows | Export-Csv -NoTypeInformation -Encoding ascii (Join-Path $PSScriptRoot $Out)
 Write-Host "wrote $Out"

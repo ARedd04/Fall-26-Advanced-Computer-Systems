@@ -155,6 +155,12 @@
   fs_shared_T12                      75.11 M/s  cycles/op     825.5  IPC 0.01  own-CCX fills/op 0.475  remote-CCX fills/op 0.043  DRAM fills/op 0.006
 
 == Stress tests (stress.txt) ==
+  stress: threads=12 ops/thread=200000 seed=12345  (srw lock = srw)
+  CAUGHT  bug_racy_size-S16        hot       T=12 ops=2400000     0.32 s  (attempt 1) size() = 327 but table holds 5
+  CAUGHT  bug_racy_size-S16        race      T=12 ops=3072000     0.25 s  (attempt 1) 0 keys inserted != once, 0 erased != once, 3993 wrong size() checks
+  MISSED  bug_check_then_act-S16   hot       T=12 ops=2400000     0.32 s  (attempt 5)
+  CAUGHT  bug_check_then_act-S16   race      T=12 ops=3072000     0.25 s  (attempt 1) 4879 keys inserted != once, 4879 erased != once, 1838 wrong size() checks
+  summary: 55 passed, 0 failed (correct variants); CAUGHT = deliberate bug detected
 == Race / memory tools (race/race_summary.txt) ==
   race_check 2026-12-11T20:07:44.2021913-05:00
   1. MinGW TSan: not supported - C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/13.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot find -ltsan: No such file or directory

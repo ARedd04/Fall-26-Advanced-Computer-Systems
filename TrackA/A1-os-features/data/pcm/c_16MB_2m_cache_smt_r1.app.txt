@@ -1,2 +1,2 @@
 READY
-RESULT,page,2M,span_kb,16384,aggr,cache,place,smt,victim_cpu,2,aggr_cpu,3,hops,663879680,ns_per_hop,9.0378,aggr_rate_M,117.849,large_frac,1.000,ghz,4.1724,cpu_share,0.907
+RESULT,page,2M,span_kb,16384,aggr,cache,place,smt,victim_cpu,2,aggr_cpu,3,hops,742653952,ns_per_hop,8.0792,aggr_rate_M,118.310,large_frac,1.000,ghz,4.1773,cpu_share,0.997

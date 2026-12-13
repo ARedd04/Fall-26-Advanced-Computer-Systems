@@ -43,7 +43,7 @@ powershell -ExecutionPolicy Bypass -File .\run_all.ps1
 py -3.12 plots\make_plots.py           # plots\*.png, data\processed\*.csv, data\processed\summary.txt
 ```
 
-Then read `data\processed\summary.txt`. It ends with a **Sanity checks** list; every line should be `PASS` (`INFO` lines are informational). Fill in the `TODO(final run)` markers in `REPORT.md` from that file and the figures.
+Then read `data\processed\summary.txt`. It ends with a **Sanity checks** list; every line should be `PASS` (`INFO` lines are informational). Every number in `REPORT.md` comes from that file and the figures.
 
 Options for `run_all.ps1`: `-Runs 10` (fresh processes per experiment), `-Trials 11`, `-TargetMs 40`, `-Only "place,inter"`, `-Quick` (smoke test, ~1 min), and `-VictimCpu N` (move the victim off a busy CPU; aggressor CPUs are re-derived from the topology). `run_counters.ps1` runs at the end of `run_all.ps1` and can also run alone. If AMDuProfPcm is missing, the hypervisor is on, or PCM fails, it prints a warning and skips (on this PC it worked from a normal shell; if it reports an MSR/driver access error, run it from an Administrator shell).
 

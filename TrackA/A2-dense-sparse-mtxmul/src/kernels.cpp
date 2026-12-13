@@ -383,10 +383,12 @@ NOINLINE void spmm_csr_bcol(const CSR& A, int N, const float* Bc, float* C, int 
 
 // CSC: for every column k of A, scatter val * B[k, j0:j0+w] into the C rows it touches.
 // Writes to arbitrary C rows, so threads split the COLUMNS of C instead of the rows of A;
-// each thread then walks all of A. Chunk width = N / threads rounded up to 8.
+// each thread then walks all of A. Chunk width = N / threads rounded up to 16 floats
+// (64 B), so chunk edges fall on cache-line boundaries (C is 64 B aligned) and two
+// threads never write the same line (rounding to 8 gave 96 B chunks: false sharing).
 NOINLINE void spmm_csc(const CSC& A, int N, const float* B, float* C, int threads) {
     const int M = A.M, K = A.K;
-    const int cw = std::min(N, round_up((N + threads - 1) / threads, 8));
+    const int cw = std::min(N, round_up((N + threads - 1) / threads, 16));
     const int nch = cw > 0 ? (N + cw - 1) / cw : 0;
 #pragma omp parallel for num_threads(threads) schedule(dynamic, 1)
     for (int ch = 0; ch < nch; ++ch) {

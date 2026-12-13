@@ -561,10 +561,12 @@ def stress_summary():
     p = os.path.join(ARGS.data, "stress.txt")
     if os.path.exists(p):
         say("== Stress tests (stress.txt) ==")
-        with open(p) as f:
-            for line in f:
-                if line.startswith(("FAIL", "CAUGHT", "MISSED", "TIMEOUT", "summary", "stress:")):
-                    say("  " + line.rstrip())
+        # Windows PowerShell 5.1's Tee-Object writes UTF-16 LE with a BOM.
+        raw = open(p, "rb").read()
+        enc = "utf-16" if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig"
+        for line in raw.decode(enc, errors="replace").splitlines():
+            if line.startswith(("FAIL", "CAUGHT", "MISSED", "TIMEOUT", "summary", "stress:")):
+                say("  " + line.rstrip())
     p = os.path.join(ARGS.data, "race", "race_summary.txt")
     if os.path.exists(p):
         say("== Race / memory tools (race/race_summary.txt) ==")
