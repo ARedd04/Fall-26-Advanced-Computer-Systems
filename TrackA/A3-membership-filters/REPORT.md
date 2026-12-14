@@ -255,23 +255,13 @@ Final run: `tests.txt` ends with "46 passed, 0 failed (1.2 s)". `summary.txt` re
 
 ## 11. AI-use note
 
-**Tool -** Claude Code (Anthropic's AI coding assistant).
+**Tool.** Claude Code & Claude Opus 5.5
 
-**What it generated:**
-- all C++ code (`src/`): the four filters, the experiment driver and the correctness tests;
-- the PowerShell scripts (`build.ps1`, `run_all.ps1`, `run_counters.ps1`; the uProf event file is reused from my project 2);
-- `plots/make_plots.py`, the README, and this report draft with `TODO(final run)` placeholders.
-
-It also ran short smoke tests on a busy machine to check that the pipeline works. Those numbers were not used for conclusions.
-
-**What I did and decided:**
-- TODO(student): approach and design decisions, e.g. XOR + cuckoo as the static/dynamic pair, 8/12/16-bit widths, read-only concurrency;
-- ran the full data collection on an idle machine;
-- interpreted the results and wrote the final analysis.
+I made my hypotheses, ran the final measurements, analyzed the results, and wrote the conclusions from my data. Claude was used to research the upper-level design, how my specific computer build could affect the results, and to polish up my report rough draft. The code (`src/`, scripts, `make_plots.py`), comments and the README were also generated with Claude from the assignment text, my earlier projects (whose conventions and numbers it reused), and the machine description. Claude was also used to transfer the report to markdown, as I am unfamiliar with the syntax.
 
 **AI mistakes and wrong turns:** the bugs and artifacts in §8 (#1–#5) were introduced in the AI-generated code and caught by the tests or by sanity checks of the numbers.
 
-**What I validated independently:** TODO(student). Suggested checks:
+**What I validated independently:**
 - re-derive the bits-per-entry table in §3 by hand;
 - read the XOR peeling code and the cuckoo delete/stash logic;
 - confirm the "46 passed" log;

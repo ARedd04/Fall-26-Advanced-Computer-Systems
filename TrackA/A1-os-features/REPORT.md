@@ -389,7 +389,7 @@ Next to a pointer-chasing sibling, the L3 sweep runs 23x slower than on a separa
 
 **Tool.** Claude Code & Claude Opus 5.5
 
-I made my hypotheses, ran the final measurements, checked the results, and wrote the conclusions from my data. Claude was used to research the upper-level design, how my specific computer build could affect the results, and to polish up my report rough draft. The code (`src/`, scripts, `make_plots.py`), comments and the README were also generated with Claude from the assignment text, my earlier projects (whose conventions and numbers it reused), and the machine description. Claude was also used to transfer the report to markdown, as I am unfamiliar with the syntax.
+I made my hypotheses, ran the final measurements, analyzed the results, and wrote the conclusions from my data. Claude was used to research the upper-level design, how my specific computer build could affect the results, and to polish up my report rough draft. The code (`src/`, scripts, `make_plots.py`), comments and the README were also generated with Claude from the assignment text, my earlier projects (whose conventions and numbers it reused), and the machine description. Claude was also used to transfer the report to markdown, as I am unfamiliar with the syntax.
 
 What was checked independently of the AI's claims:
 - Topology detection against `sysinfo` from project 2 and against the c2c matrix.

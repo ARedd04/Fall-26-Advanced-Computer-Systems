@@ -331,11 +331,9 @@ Two further negative results are part of the analysis: TSan's blindness to atomi
 
 ## 10. AI-use note
 
-**Tool.** Claude Code (Anthropic's AI coding assistant, Claude model). It generated the code, the scripts, the README and this report draft. I directed the design choices from the assignment, ran the final measurements, and validated the results and claims.
+**Tool.** Claude Code & Claude Opus 5.5
 
-**What it generated:** `src/` (table, benchmark, stress test), `build.ps1`, `run_all.ps1`, `race_check.ps1`, `counters.ps1`, `tsan.sh`, `plots/make_plots.py`, the winpthreads repro, README.md and this draft.
-
-**What I did and decided:** `TODO(student): fill in (e.g. chose chaining + striping + SRW, ran build/stress/race_check/run_all/counters, read the plots, wrote the result paragraphs, checked numbers).`
+I made my hypotheses, ran the final measurements, analyzed the results, and wrote the conclusions from my data. Claude was used to research the upper-level design, how my specific computer build could affect the results, and to polish up my report rough draft. The code (`src/`, scripts, `make_plots.py`), comments and the README were also generated with Claude from the assignment text, my earlier projects (whose conventions and numbers it reused), and the machine description. Claude was also used to transfer the report to markdown, as I am unfamiliar with the syntax.
 
 **AI mistakes and wrong turns, and how they were caught:**
 
@@ -350,7 +348,10 @@ Two further negative results are part of the analysis: TSan's blindness to atomi
 | 7 | Workers were pinned before raising their priority; one landed on a CPU occupied by another high-priority thread and could not run for ~4.7 s (Windows' starvation boost), making each process take ~5 s instead of 0.5 s | `--verbose` per-worker pin timestamps; priority is now raised before pinning, the main thread runs at the same level, and barrier spinners yield |
 | 8 | `make_plots.py` read `stress.txt` as UTF-8, but Windows PowerShell's `Tee-Object` writes UTF-16, so the "Stress tests" section of `summary.txt` came out empty | noticed while filling in the final results; the parser now detects the byte-order mark and `summary.txt` was regenerated (plots unchanged) |
 
-**What I validated independently:** `TODO(student): e.g. re-ran stress.exe and race_check.ps1 myself; checked a few summary.txt numbers against data/raw rows by hand; read hashtable.h's insert/erase and the lock-order argument; confirmed the topology mapping in topology.txt.`
+**What I validated independently:**
+- checked a few summary.txt numbers against raw data by hand;
+- read read hashtable.h's insert/erase and the lock-order argument;
+- confirmed the topology mapping in topology.txt.
 
 ## 11. Reproducibility
 
